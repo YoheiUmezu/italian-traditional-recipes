@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "bagna-cauda",
+    "title_ja": "バーニャ・カウダ",
+    "title_it": "Bagna cauda",
+    "region": "ピエモンテ（Piemonte）",
+    "category": "antipasto",
+    "source_url": "https://it.wikipedia.org/wiki/Bagna_c%C3%A0uda",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Salsa tradizionale piemontese a base di aglio, acciughe e olio extravergine, servita calda con verdure.",
+    "ingredients": [
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "4片"
+      },
+      {
+        "name": "acciughe sotto sale",
+        "required": true,
+        "amount_label": "8枚"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "200 ml"
+      },
+      {
+        "name": "burro",
+        "required": false,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "cardi",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "peperoni",
+        "required": false,
+        "amount_label": "2個"
+      },
+      {
+        "name": "patate",
+        "required": false,
+        "amount_label": "2個"
+      }
+    ],
+    "steps_ja": [
+      "にんにくの芯を除き、薄切りにして牛乳（または水）で軽く煮て和らげる。",
+      "アンチョビの塩を洗い、骨を取って細かく刻む。",
+      "土鍋ににんにくとアンチョビ、オリーブオイルを入れ、弱火で溶かして滑らかにする。",
+      "テーブルの火にかけ、熱いまま野菜にからめる。"
+    ],
+    "notes_alt": [
+      "バターを加えると口当たりがまろやかになります（家庭の流儀）。"
+    ]
+  },
+  {
+    "slug": "panna-cotta",
+    "title_ja": "パンナコッタ",
+    "title_it": "Panna cotta",
+    "region": "ピエモンテ（Piemonte）",
+    "category": "dolce",
+    "source_url": "https://it.wikipedia.org/wiki/Panna_cotta",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Dolce al cucchiaio piemontese della tradizione: panna, zucchero, vaniglia e gelatina.",
+    "ingredients": [
+      {
+        "name": "panna fresca",
+        "required": true,
+        "amount_label": "500 ml"
+      },
+      {
+        "name": "zucchero",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "bacca di vaniglia",
+        "required": true,
+        "amount_label": "1/2本"
+      },
+      {
+        "name": "gelatina in fogli",
+        "required": true,
+        "amount_label": "6 g"
+      },
+      {
+        "name": "latte",
+        "required": false,
+        "amount_label": "100 ml"
+      }
+    ],
+    "steps_ja": [
+      "板ゼラチンを冷水で戻す。",
+      "鍋に生クリーム、砂糖、バニラのさやと種を入れて加熱し、沸騰直前で火を止める。",
+      "水気を絞ったゼラチンを加えて溶かす。",
+      "型に流し入れ、冷蔵庫で4時間以上冷やし固める。",
+      "型から外し、お好みのソースを添える。"
+    ],
+    "notes_alt": [
+      "フルーツソースやカラメルは地域・家庭によってさまざまです。"
+    ],
+    "authenticity_score": 3
+  },
+  {
+    "slug": "vitello-tonnato",
+    "title_ja": "ヴィテッロ・トンナート",
+    "title_it": "Vitello tonnato",
+    "region": "ピエモンテ（Piemonte）",
+    "category": "antipasto",
+    "source_url": "https://it.wikipedia.org/wiki/Vitello_tonnato",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Antipasto tradizionale piemontese: vitello bollito con salsa tonnata di tonno, acciughe e capperi.",
+    "ingredients": [
+      {
+        "name": "girello di vitello",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "tonno sott'olio",
+        "required": true,
+        "amount_label": "160 g"
+      },
+      {
+        "name": "acciughe",
+        "required": true,
+        "amount_label": "4枚"
+      },
+      {
+        "name": "capperi",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "tuorli",
+        "required": true,
+        "amount_label": "2個"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "150 ml"
+      },
+      {
+        "name": "limone",
+        "required": true,
+        "amount_label": "1/2個"
+      },
+      {
+        "name": "sedano",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "carota",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "cipolla",
+        "required": true,
+        "amount_label": "1個"
+      },
+      {
+        "name": "vino bianco",
+        "required": true,
+        "amount_label": "200 ml"
+      },
+      {
+        "name": "alloro",
+        "required": false,
+        "amount_label": "2枚"
+      }
+    ],
+    "steps_ja": [
+      "仔牛もも肉を紐で縛り、野菜、白ワイン、ローリエと共に水からゆっくり茹で、そのまま冷ます。",
+      "マヨネーズを卵黄、オリーブオイル、レモン汁で作る。",
+      "ツナ、アンチョビ、ケッパーを滑らかになるまで混ぜ、マヨネーズと合わせる。",
+      "仔牛肉を薄くスライスして皿に並べ、ソースをたっぷりかける。",
+      "ケッパーを飾り、冷やして供する。"
+    ],
+    "notes_alt": [
+      "伝統では冷製で供し、ツナ入りのソースを使うのは後世の発展とされます。"
+    ],
+    "authenticity_score": 4
+  },
+  {
+    "slug": "ragu-alla-bolognese",
+    "title_ja": "ラグー・アッラ・ボロネーゼ",
+    "title_it": "Ragù alla bolognese",
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Rag%C3%B9_alla_bolognese",
+    "source_name": "Accademia Italiana della Cucina（ricetta depositata）",
+    "source_tier": "reference",
+    "text_it": "Ricetta tradizionale codificata da Accademia Italiana della Cucina: carne, soffritto, pomodoro e latte, con tagliatelle.",
+    "ingredients": [
+      {
+        "name": "macinato di manzo",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "pancetta",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "cipolla",
+        "required": true,
+        "amount_label": "1個"
+      },
+      {
+        "name": "carota",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "sedano",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "concentrato di pomodoro",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "vino rosso",
+        "required": true,
+        "amount_label": "100 ml"
+      },
+      {
+        "name": "latte intero",
+        "required": true,
+        "amount_label": "100 ml"
+      },
+      {
+        "name": "brodo di carne",
+        "required": true,
+        "amount_label": "約300 ml"
+      },
+      {
+        "name": "tagliatelle all'uovo",
+        "required": true,
+        "amount_label": "400 g"
+      }
+    ],
+    "steps_ja": [
+      "パンチェッタを細かく刻み、鍋でゆっくり脂を出す。",
+      "玉ねぎ、人参、セロリをみじん切りにしてソフリットを作る。",
+      "牛挽き肉を加えてほぐし、水分が飛ぶまで炒める。",
+      "赤ワインを加えて煮詰め、トマトペーストとブロードを加える。",
+      "牛乳を加え、弱火で2〜3時間、時々混ぜながら煮込む。",
+      "茹でたタリアテッレをラグーで和え、すぐに供する。"
+    ],
+    "notes_alt": [
+      "ボローニャでは伝統的にスパゲッティではなくタリアテッレを合わせます。"
+    ],
+    "authenticity_score": 5
+  },
+  {
+    "slug": "tiramisu",
+    "title_ja": "ティラミス",
+    "title_it": "Tiramisù",
+    "region": "ヴェネト（Veneto）",
+    "category": "dolce",
+    "source_url": "https://it.wikipedia.org/wiki/Tiramis%C3%B9",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Dolce al cucchiaio veneto: savoiardi, caffè, mascarpone, uova e cacao amaro.",
+    "ingredients": [
+      {
+        "name": "mascarpone",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "uova",
+        "required": true,
+        "amount_label": "4個"
+      },
+      {
+        "name": "zucchero",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "savoiardi",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "caffè espresso",
+        "required": true,
+        "amount_label": "約300 ml"
+      },
+      {
+        "name": "cacao amaro",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "marsala",
+        "required": false,
+        "amount_label": "大さじ2"
+      }
+    ],
+    "steps_ja": [
+      "卵を卵黄と卵白に分け、卵黄に砂糖の半量を加えて白っぽくなるまで混ぜる。",
+      "マスカルポーネを加えて滑らかにする。",
+      "卵白を残りの砂糖で固く泡立て、マスカルポーネ生地にさっくり混ぜる。",
+      "サヴォイアルディをエスプレッソにさっと浸して容器に敷き、クリームを重ねる。",
+      "これを繰り返し、冷蔵庫で6時間以上冷やして、仕上げにビターココアをふる。"
+    ],
+    "notes_alt": [
+      "卵を加熱殺菌する流儀もあります。マルサラ酒を加える家庭も多いです。"
+    ],
+    "authenticity_score": 4
+  }
+]

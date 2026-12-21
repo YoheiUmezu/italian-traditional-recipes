@@ -1,0 +1,5 @@
+{
+  "https://fixtures.example/ricette/carbonara": { "html": "carbonara.html", "images": { "https://fixtures.example/img/carbonara.jpg": "images/carbonara.jpg" } },
+  "https://fixtures.example/ricette/cacio-e-pepe": { "html": "cacio-e-pepe.html", "images": { "https://fixtures.example/img/cacio.jpg": "images/cacio.jpg" } },
+  "https://fixtures.example/ricette/pasta-alla-gricia": { "html": "gricia.html", "images": {} }
+}

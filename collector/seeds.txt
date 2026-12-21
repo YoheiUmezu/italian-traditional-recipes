@@ -1,0 +1,67 @@
+# =============================================================================
+# seeds.txt — INITIAL SEEDS (curated starting list, NOT exhaustive, NOT yet verified live)
+#
+# Format
+#   - one URL per line; blank lines and lines starting with "#" are ignored
+#   - "#! key=value ..." sets metadata for the URLs that follow it, until the next "#!"
+#       source = human readable source name       tier = reference | editorial | blog
+# Notes
+#   - These are plausible starting points for authentic Italian traditional recipes.
+#     Every URL must be re-checked at collection time (pages move; some sites restrict
+#     access by country, which is why collection runs through an Italian VPN exit).
+#   - Respect each site's terms and robots.txt (the collector checks robots.txt and waits
+#     between requests). Collect once; re-runs skip URLs already present in raw/manifest.json.
+#   - Add more seeds by appending lines; only new URLs will be fetched.
+# =============================================================================
+
+# ---- Accademia Italiana della Cucina (codified traditional recipes) ----------
+#! source=Accademia Italiana della Cucina tier=reference
+https://www.accademiaitalianadellacucina.it/it/ricette
+https://www.accademiaitalianadellacucina.it/it/ricetta/ragu-alla-bolognese
+https://www.accademiaitalianadellacucina.it/it/ricetta/tortellini-in-brodo
+
+# ---- Il Cucchiaio d'Argento (editorial, regional classics) ------------------
+#! source=Il Cucchiaio d'Argento tier=editorial
+https://www.cucchiaio.it/ricetta/pasta-alla-gricia/
+https://www.cucchiaio.it/ricetta/spaghetti-alla-carbonara/
+https://www.cucchiaio.it/ricetta/cacio-e-pepe/
+https://www.cucchiaio.it/ricetta/bucatini-all-amatriciana/
+https://www.cucchiaio.it/ricetta/risotto-alla-milanese/
+https://www.cucchiaio.it/ricetta/ossobuco-alla-milanese/
+https://www.cucchiaio.it/ricetta/pesto-alla-genovese/
+https://www.cucchiaio.it/ricetta/pasta-alla-norma/
+https://www.cucchiaio.it/ricetta/ribollita/
+https://www.cucchiaio.it/ricetta/saltimbocca-alla-romana/
+
+# ---- GialloZafferano: traditional classics ----------------------------------
+#! source=GialloZafferano tier=editorial
+https://ricette.giallozafferano.it/Pasta-alla-Gricia.html
+https://ricette.giallozafferano.it/Spaghetti-alla-Carbonara.html
+https://ricette.giallozafferano.it/Cacio-e-pepe.html
+https://ricette.giallozafferano.it/Bucatini-all-Amatriciana.html
+https://ricette.giallozafferano.it/Ragu-alla-bolognese.html
+https://ricette.giallozafferano.it/Risotto-alla-milanese.html
+https://ricette.giallozafferano.it/Pesto-alla-genovese.html
+https://ricette.giallozafferano.it/Pasta-alla-Norma.html
+https://ricette.giallozafferano.it/Ribollita.html
+https://ricette.giallozafferano.it/Saltimbocca-alla-romana.html
+https://ricette.giallozafferano.it/Ossobuco-alla-milanese.html
+https://ricette.giallozafferano.it/Caponata-siciliana.html
+https://ricette.giallozafferano.it/Orecchiette-alle-cime-di-rapa.html
+https://ricette.giallozafferano.it/Spaghetti-alle-vongole.html
+https://ricette.giallozafferano.it/Focaccia-genovese.html
+https://ricette.giallozafferano.it/Tiramisu.html
+https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html
+https://ricette.giallozafferano.it/Pappa-al-pomodoro.html
+https://ricette.giallozafferano.it/Bagna-cauda.html
+https://ricette.giallozafferano.it/Vitello-tonnato.html
+
+# ---- Regional / consortium sources (DOP/IGP, regional traditions) -----------
+#! source=Parmigiano Reggiano (Consorzio) tier=reference
+https://www.parmigianoreggiano.com/it/ricette
+#! source=Consorzio del Pecorino Romano tier=reference
+https://www.pecorinoromano.com/it/ricette/
+#! source=Regione Liguria – cucina tradizionale tier=reference
+https://www.lamialiguria.it/it/cucina
+#! source=Regione Puglia – ricette tipiche tier=reference
+https://www.viaggiareinpuglia.it/it/gusto

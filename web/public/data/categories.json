@@ -1,0 +1,29 @@
+{
+  "ingredient_categories": {
+    "carne": "肉類",
+    "dispensa": "保存食・出汁",
+    "erbe": "ハーブ",
+    "farine": "粉・パン・生地",
+    "formaggio": "チーズ",
+    "frutta": "果実",
+    "latticini-uova": "卵・乳製品",
+    "legumi": "豆類",
+    "olio-aceto": "油・酢",
+    "pasta-riso": "パスタ・米",
+    "pasticceria": "製菓・甘味",
+    "pesce": "魚介",
+    "salumi": "サルーミ・加工肉",
+    "spezie": "香辛料・塩",
+    "verdura": "野菜",
+    "vino": "ワイン・酒"
+  },
+  "recipe_categories": {
+    "antipasto": "前菜",
+    "contorno": "付け合わせ",
+    "dolce": "ドルチェ",
+    "lievitato": "パン・生地もの",
+    "primo": "第一の皿（パスタ・米）",
+    "secondo": "第二の皿（肉・魚）",
+    "zuppa": "スープ"
+  }
+}

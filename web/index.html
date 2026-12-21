@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4ecdb">
+  <title>Dizionario di cucina — イタリア伝統料理 食材逆引き辞典</title>
+  <meta name="description" content="手持ちの食材から、本場イタリアの伝統料理を逆引きできる個人用の辞典。">
+  <link rel="preload" href="./fonts/cormorant-garamond-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="./config.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results">検索結果へ移動</a>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <div>
+        <h1 class="wordmark" lang="it">Dizionario di cucina</h1>
+        <p class="masthead__sub">本場イタリア伝統料理・食材逆引き辞典</p>
+      </div>
+      <p class="masthead__count" id="catalog-count" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="pantry" aria-labelledby="pantry-title">
+      <h2 id="pantry-title" class="section-title">手持ちの食材</h2>
+
+      <div class="combo" role="search">
+        <label class="sr-only" for="ing-input">食材名で検索</label>
+        <svg class="combo__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input id="ing-input" class="combo__input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"
+               role="combobox" aria-expanded="false" aria-controls="ing-list" aria-autocomplete="list"
+               placeholder="食材名（例: 卵・guanciale）">
+        <ul id="ing-list" class="combo__list" role="listbox" aria-label="食材の候補" hidden></ul>
+      </div>
+
+      <div class="selected" aria-live="polite">
+        <p class="selected__label" id="selected-label">選択中の食材 <span id="selected-count" class="num"></span></p>
+        <ul id="selected-chips" class="chips" aria-labelledby="selected-label"></ul>
+        <p id="selected-empty" class="hint">食材を入力するか、下のカテゴリから選んでください。</p>
+        <button id="clear-all" class="linkbtn" type="button" hidden>すべて解除</button>
+      </div>
+
+      <details id="browse" class="browse" open>
+        <summary class="browse__summary"><span>カテゴリから選ぶ</span>
+          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div id="cat-tabs" class="cat-tabs" role="group" aria-label="食材カテゴリ"></div>
+        <ul id="cat-chips" class="pick-grid" aria-live="polite"></ul>
+      </details>
+    </aside>
+
+    <main class="results" id="results" tabindex="-1">
+      <div class="toolbar">
+        <h2 class="section-title toolbar__title">料理 <span id="result-count" class="num"></span></h2>
+        <details class="filters" id="filters" open>
+          <summary class="filters__summary"><span>絞り込み・並び替え</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="toolbar__filters">
+            <label class="field"><span>地域</span><select id="f-region"></select></label>
+            <label class="field"><span>区分</span><select id="f-category"></select></label>
+            <label class="field"><span>並び順</span><select id="f-sort"></select></label>
+          </div>
+        </details>
+      </div>
+      <p id="match-note" class="match-note"></p>
+      <div id="status" class="status" role="status"></div>
+      <ol id="cards" class="cards"></ol>
+    </main>
+  </div>
+
+  <footer class="colophon"><p>伝統度は出典・地域性・工程の典型性から付けた 1〜5 の目安です。レシピの分量は目安としてご利用ください。</p></footer>
+  <noscript><p class="status">この辞典の表示には JavaScript が必要です。</p></noscript>
+</body>
+</html>

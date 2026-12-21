@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "ribollita",
+    "title_ja": "リボッリータ",
+    "title_it": "Ribollita",
+    "region": "トスカーナ（Toscana）",
+    "category": "zuppa",
+    "source_url": "https://it.wikipedia.org/wiki/Ribollita",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Zuppa contadina toscana della tradizione: cavolo nero, fagioli cannellini e pane raffermo.",
+    "ingredients": [
+      {
+        "name": "cavolo nero",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "fagioli cannellini",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "pane toscano raffermo",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "cipolla",
+        "required": true,
+        "amount_label": "1個"
+      },
+      {
+        "name": "carota",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "sedano",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "patate",
+        "required": false,
+        "amount_label": "1個"
+      },
+      {
+        "name": "pomodori pelati",
+        "required": false,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "適量"
+      }
+    ],
+    "steps_ja": [
+      "白インゲン豆を一晩水に浸けて柔らかく下茹でし、半量を潰す。",
+      "玉ねぎ、人参、セロリをソフリットにする。",
+      "黒キャベツを加え、トマトと豆、茹で汁を入れて約1時間煮込む。",
+      "硬くなったパンを薄切りにして鍋に重ね、一晩寝かせる。",
+      "翌日に再び温め直し（リボッリータ）、オリーブオイルをかけて供する。"
+    ],
+    "notes_alt": [
+      "「再び煮る」が名前の由来で、翌日に温め直すのが伝統です。"
+    ]
+  },
+  {
+    "slug": "pappa-al-pomodoro",
+    "title_ja": "パッパ・アル・ポモドーロ",
+    "title_it": "Pappa al pomodoro",
+    "region": "トスカーナ（Toscana）",
+    "category": "zuppa",
+    "source_url": "https://it.wikipedia.org/wiki/Pappa_al_pomodoro",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Zuppa toscana di pane raffermo e pomodoro maturo, con basilico e olio extravergine.",
+    "ingredients": [
+      {
+        "name": "pane raffermo",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "pomodori maturi",
+        "required": true,
+        "amount_label": "600 g"
+      },
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "2片"
+      },
+      {
+        "name": "basilico",
+        "required": true,
+        "amount_label": "ひとつかみ"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "60 ml"
+      },
+      {
+        "name": "brodo vegetale",
+        "required": true,
+        "amount_label": "約700 ml"
+      },
+      {
+        "name": "peperoncino",
+        "required": false,
+        "amount_label": "少々"
+      },
+      {
+        "name": "sale",
+        "required": false,
+        "amount_label": "適量"
+      }
+    ],
+    "steps_ja": [
+      "鍋にオリーブオイルとにんにく、唐辛子を入れて弱火で香りを出す。",
+      "皮を湯むきして刻んだ完熟トマトを加え、10分ほど煮る。",
+      "ちぎった硬いパンとブロードを加えて混ぜ、弱火で約30分煮る。",
+      "バジルを加え、木べらで混ぜてとろりとした粥状にする。",
+      "仕上げに生のオリーブオイルを回しかけ、常温で供してもよい。"
+    ],
+    "notes_alt": [
+      "温かくても冷たくても食べられるのがトスカーナの流儀です。"
+    ]
+  },
+  {
+    "slug": "orecchiette-alle-cime-di-rapa",
+    "title_ja": "オレキエッテ・アッレ・チーメ・ディ・ラーパ",
+    "title_it": "Orecchiette alle cime di rapa",
+    "region": "プーリア（Puglia）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Orecchiette",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Primo tradizionale pugliese di orecchiette e cime di rapa con acciughe, aglio e peperoncino.",
+    "ingredients": [
+      {
+        "name": "orecchiette",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "cime di rapa",
+        "required": true,
+        "amount_label": "600 g"
+      },
+      {
+        "name": "acciughe sotto sale",
+        "required": true,
+        "amount_label": "4枚"
+      },
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "2片"
+      },
+      {
+        "name": "peperoncino",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "60 ml"
+      },
+      {
+        "name": "sale grosso",
+        "required": false,
+        "amount_label": "湯の塩分用"
+      }
+    ],
+    "steps_ja": [
+      "チーマ・ディ・ラーパの葉と花蕾を洗い、硬い茎は除く。",
+      "塩を入れた湯でオレキエッテを茹で、途中で野菜を同じ鍋に加えて一緒に茹でる。",
+      "フライパンにオリーブオイル、にんにく、唐辛子、アンチョビを入れ、弱火でアンチョビを溶かす。",
+      "茹で上がったパスタと野菜をフライパンに移し、茹で汁を少し加えて煽る。",
+      "オリーブオイルを回しかけて仕上げる。"
+    ],
+    "notes_alt": [
+      "チーズは使わない（または香り程度）のがプーリアの家庭の流儀です。"
+    ]
+  },
+  {
+    "slug": "spaghetti-alle-vongole",
+    "title_ja": "スパゲッティ・アッレ・ヴォンゴレ",
+    "title_it": "Spaghetti alle vongole",
+    "region": "カンパニア（Campania）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Spaghetti_alle_vongole",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Primo napoletano della tradizione: vongole veraci, aglio, prezzemolo e peperoncino.",
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "vongole veraci",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "2片"
+      },
+      {
+        "name": "prezzemolo",
+        "required": true,
+        "amount_label": "ひとつかみ"
+      },
+      {
+        "name": "peperoncino",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "60 ml"
+      },
+      {
+        "name": "vino bianco",
+        "required": false,
+        "amount_label": "60 ml"
+      }
+    ],
+    "steps_ja": [
+      "アサリを塩水に数時間浸けて砂抜きする。",
+      "フライパンにオリーブオイルとにんにく、唐辛子を入れて弱火で香りを出す。",
+      "アサリを加え、白ワインを注いで蓋をし、貝が開くまで加熱する。",
+      "スパゲッティをアルデンテの手前で茹で上げ、アサリのフライパンに移す。",
+      "イタリアンパセリを加え、茹で汁を少しずつ足しながら煽って乳化させる。"
+    ],
+    "notes_alt": [
+      "伝統的には粉チーズをかけません。トマトを入れる家庭もあります（ロッソ）。"
+    ]
+  },
+  {
+    "slug": "parmigiana-di-melanzane",
+    "title_ja": "パルミジャーナ・ディ・メランツァーネ",
+    "title_it": "Parmigiana di melanzane",
+    "region": "カンパニア（Campania）",
+    "category": "secondo",
+    "source_url": "https://it.wikipedia.org/wiki/Parmigiana",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Piatto del Sud, a strati: melanzane fritte, salsa di pomodoro, mozzarella, parmigiano e basilico.",
+    "ingredients": [
+      {
+        "name": "melanzane",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "passata di pomodoro",
+        "required": true,
+        "amount_label": "600 ml"
+      },
+      {
+        "name": "mozzarella fior di latte",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "basilico",
+        "required": true,
+        "amount_label": "ひとつかみ"
+      },
+      {
+        "name": "cipolla",
+        "required": false,
+        "amount_label": "1/2個"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "適量"
+      }
+    ],
+    "steps_ja": [
+      "なすを縦に5mm厚さにスライスし、塩をして水気を出し拭き取る。",
+      "油で揚げて油を切る。",
+      "玉ねぎとオリーブオイルでトマトソースを作り、バジルを加える。",
+      "耐熱皿にソース、なす、モッツァレラ、パルミジャーノの順に重ねる。",
+      "これを繰り返し、180℃のオーブンで約30分、表面に焼き色がつくまで焼く。"
+    ],
+    "notes_alt": [
+      "エミリア地方ではなすを焼き、卵を使わない流儀があります。"
+    ],
+    "authenticity_score": 4
+  },
+  {
+    "slug": "spaghetti-aglio-olio-e-peperoncino",
+    "title_ja": "スパゲッティ・アーリオ・オーリオ・エ・ペペロンチーノ",
+    "title_it": "Spaghetti aglio, olio e peperoncino",
+    "region": "カンパニア（Campania）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Spaghetti_aglio,_olio_e_peperoncino",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Primo della tradizione napoletana: aglio, olio extravergine e peperoncino.",
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "3片"
+      },
+      {
+        "name": "peperoncino",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "60 ml"
+      },
+      {
+        "name": "prezzemolo",
+        "required": false,
+        "amount_label": "少々"
+      },
+      {
+        "name": "sale grosso",
+        "required": false,
+        "amount_label": "湯の塩分用"
+      }
+    ],
+    "steps_ja": [
+      "にんにくを薄切りにし、冷たいフライパンにオリーブオイルと唐辛子と共に入れる。",
+      "弱火でゆっくり加熱し、にんにくが薄く色づいたら火を止める。",
+      "スパゲッティをアルデンテに茹で、フライパンに移す。",
+      "茹で汁を加えて強火で煽り、マンテカーレして乳化させる。",
+      "イタリアンパセリを散らして供する。"
+    ],
+    "notes_alt": [
+      "家庭によってはパルミジャーノを使いません。"
+    ],
+    "authenticity_score": 4
+  }
+]

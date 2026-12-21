@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "carbonara-veloce-light",
+    "title_ja": "時短ライトカルボナーラ",
+    "title_it": "Carbonara veloce e leggera in 10 minuti",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "source_url": "https://example.invalid/shortcut/carbonara-veloce",
+    "source_name": "例（除外テスト用）",
+    "source_tier": "blog",
+    "text_it": "Carbonara furba senza guanciale, al microonde.",
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "pancetta",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "uova",
+        "required": true,
+        "amount_label": "2個"
+      }
+    ],
+    "steps_ja": [
+      "電子レンジで加熱する。"
+    ],
+    "notes_alt": []
+  },
+  {
+    "slug": "lasagne-surgelate-10-minuti",
+    "title_ja": "冷凍ラザニア簡単アレンジ",
+    "title_it": "Lasagne surgelate in padella veloce",
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "category": "primo",
+    "source_url": "https://example.invalid/shortcut/lasagne",
+    "source_name": "例（除外テスト用）",
+    "source_tier": "blog",
+    "text_it": "Sostituti rapidi per la besciamella.",
+    "ingredients": [
+      {
+        "name": "tagliatelle",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "burro",
+        "required": true,
+        "amount_label": "30 g"
+      }
+    ],
+    "steps_ja": [
+      "冷凍のまま加熱する。"
+    ],
+    "notes_alt": []
+  }
+]

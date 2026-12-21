@@ -1,0 +1,257 @@
+[
+  {
+    "slug": "pesto-alla-genovese",
+    "title_ja": "ペスト・アッラ・ジェノヴェーゼ",
+    "title_it": "Pesto alla genovese",
+    "region": "リグーリア（Liguria）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Pesto",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Salsa tradizionale ligure: basilico genovese, pinoli, aglio, parmigiano reggiano, pecorino sardo e olio extravergine.",
+    "ingredients": [
+      {
+        "name": "basilico genovese",
+        "required": true,
+        "amount_label": "50 g（約2束）"
+      },
+      {
+        "name": "pinoli",
+        "required": true,
+        "amount_label": "20 g"
+      },
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "1/2片"
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "fiore sardo",
+        "required": true,
+        "amount_label": "20 g"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "80 ml"
+      },
+      {
+        "name": "sale grosso",
+        "required": true,
+        "amount_label": "ひとつまみ"
+      },
+      {
+        "name": "spaghetti",
+        "required": false,
+        "amount_label": "320 g"
+      }
+    ],
+    "steps_ja": [
+      "バジルの葉を冷水で手早く洗い、水気を完全に拭き取る。",
+      "大理石の乳鉢ににんにくと粗塩を入れ、潰してペースト状にする。",
+      "バジルを少しずつ加え、乳棒で円を描くようにすり潰す。",
+      "松の実を加えて潰し、パルミジャーノとペコリーノ・サルドを混ぜる。",
+      "オリーブオイルを細く垂らしながら混ぜて乳化させる。",
+      "茹で上げたパスタを茹で汁少々でソースと和える。"
+    ],
+    "notes_alt": [
+      "ミキサーを使うと刃の熱でバジルが変色します。乳鉢が伝統の道具です。"
+    ]
+  },
+  {
+    "slug": "focaccia-genovese",
+    "title_ja": "フォカッチャ・ジェノヴェーゼ",
+    "title_it": "Focaccia genovese",
+    "region": "リグーリア（Liguria）",
+    "category": "lievitato",
+    "source_url": "https://it.wikipedia.org/wiki/Focaccia_genovese",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Focaccia ligure alta e morbida, con salamoia d'acqua, olio extravergine e sale grosso.",
+    "ingredients": [
+      {
+        "name": "farina 00",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "lievito di birra fresco",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "100 ml"
+      },
+      {
+        "name": "sale",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "sale grosso",
+        "required": true,
+        "amount_label": "仕上げ用"
+      }
+    ],
+    "steps_ja": [
+      "小麦粉、溶いたイースト、水約300ml、塩、オリーブオイルをこねて滑らかな生地にし、常温で約2時間発酵させる。",
+      "オイルを塗った天板に生地を広げ、30分休ませる。",
+      "生地に指でくぼみ（ディンプル）を押し付ける。",
+      "オリーブオイルと水、粗塩を合わせたサラモイアを全体に注ぐ。",
+      "220℃のオーブンで約20分、表面が黄金色になるまで焼く。"
+    ],
+    "notes_alt": [
+      "湿度やオーブンで水分量は微調整が必要です。"
+    ],
+    "authenticity_score": 4
+  },
+  {
+    "slug": "pasta-alla-norma",
+    "title_ja": "パスタ・アッラ・ノルマ",
+    "title_it": "Pasta alla Norma",
+    "region": "シチリア（Sicilia）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Pasta_alla_Norma",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Primo tradizionale catanese: melanzane fritte, pomodoro, basilico e ricotta salata.",
+    "ingredients": [
+      {
+        "name": "rigatoni",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "melanzane",
+        "required": true,
+        "amount_label": "2本"
+      },
+      {
+        "name": "pomodori pelati",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "ricotta salata",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "basilico",
+        "required": true,
+        "amount_label": "数枚"
+      },
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "1片"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "sale",
+        "required": false,
+        "amount_label": "適量"
+      }
+    ],
+    "steps_ja": [
+      "なすを1cm角に切って塩をふり、水気を出して拭き取る。",
+      "180℃の油で揚げて、キッチンペーパーで油を切る。",
+      "オリーブオイルでにんにくを炒め、ホールトマトを潰して加え、約15分煮る。",
+      "リガトーニを茹で、ソースと和え、なすの半量とバジルを加える。",
+      "皿に盛り、残りのなす、バジル、リコッタ・サラータを削って仕上げる。"
+    ],
+    "notes_alt": [
+      "リコッタ・サラータがなければ、塩気のあるハードタイプの羊乳チーズを使うことが多いです。"
+    ]
+  },
+  {
+    "slug": "caponata-siciliana",
+    "title_ja": "カポナータ・シチリアーナ",
+    "title_it": "Caponata siciliana",
+    "region": "シチリア（Sicilia）",
+    "category": "contorno",
+    "source_url": "https://it.wikipedia.org/wiki/Caponata",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Antipasto agrodolce siciliano di melanzane, sedano, olive e capperi.",
+    "ingredients": [
+      {
+        "name": "melanzane",
+        "required": true,
+        "amount_label": "3本"
+      },
+      {
+        "name": "sedano",
+        "required": true,
+        "amount_label": "2本"
+      },
+      {
+        "name": "cipolla",
+        "required": true,
+        "amount_label": "1個"
+      },
+      {
+        "name": "pomodoro fresco",
+        "required": true,
+        "amount_label": "3個"
+      },
+      {
+        "name": "olive verdi snocciolate",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "capperi dissalati",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "aceto di vino",
+        "required": true,
+        "amount_label": "80 ml"
+      },
+      {
+        "name": "zucchero",
+        "required": true,
+        "amount_label": "大さじ2"
+      },
+      {
+        "name": "pinoli",
+        "required": false,
+        "amount_label": "20 g"
+      },
+      {
+        "name": "uvetta",
+        "required": false,
+        "amount_label": "20 g"
+      },
+      {
+        "name": "olio extravergine di oliva",
+        "required": true,
+        "amount_label": "適量"
+      }
+    ],
+    "steps_ja": [
+      "なすを角切りにして揚げ、油を切っておく。",
+      "セロリを下茹でし、玉ねぎは薄切りにしてオリーブオイルで炒める。",
+      "トマトを加えて少し煮詰め、オリーブとケッパーを加える。",
+      "酢に砂糖を溶かしてアグロドルチェの味付けとし、全体に回して煮詰める。",
+      "揚げたなすを戻し、軽く混ぜて冷ます。一晩置くとなじむ。"
+    ],
+    "notes_alt": [
+      "シチリア西部では松の実と干しぶどうを入れる地域があります。"
+    ],
+    "authenticity_score": 4
+  }
+]

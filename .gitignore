@@ -1,0 +1,36 @@
+# secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.claude/settings.local.json
+
+# raw collection output (kept out of dist/ and git)
+raw/
+
+# dependencies & build artefacts
+node_modules/
+web/dist/
+dist/
+.vite/
+.cache/
+build/
+*.tsbuildinfo
+
+# python (if used for ad-hoc tooling)
+.venv/
+venv/
+__pycache__/
+
+# OS / editor
+.DS_Store
+
+# local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# generated extraction drafts (need human/LLM review before entering data/source)
+data/extracted/

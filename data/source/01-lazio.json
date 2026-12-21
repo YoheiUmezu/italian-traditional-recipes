@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "pasta-alla-gricia",
+    "title_ja": "パスタ・アッラ・グリーチャ",
+    "title_it": "Pasta alla gricia",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Pasta_alla_gricia",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Ricetta tradizionale laziale, detta anche amatriciana in bianco: guanciale, pecorino romano e pepe nero.",
+    "ingredients": [
+      {
+        "name": "Rigatoni",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Guanciale",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Pecorino Romano DOP",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "pepe nero macinato fresco",
+        "required": true,
+        "amount_label": "適量"
+      },
+      {
+        "name": "sale grosso",
+        "required": false,
+        "amount_label": "湯の塩分用"
+      }
+    ],
+    "steps_ja": [
+      "グアンチャーレを皮を除いて5mm角の拍子木に切る。",
+      "冷たいフライパンにグアンチャーレを入れ、弱火でゆっくり脂を出しながらカリッとなるまで炒める。粗挽きの黒胡椒を加えて香りを立てる。",
+      "多めの湯に粗塩を入れ、リガトーニを表示時間より1分短く茹でてアルデンテの手前で上げる。",
+      "フライパンに茹で汁をお玉1杯ほど加え、パスタを移して強火で煽りながら乳化させる。",
+      "火を止めてペコリーノ・ロマーノをすりおろして加え、マンテカーレして全体をクリーム状に仕上げる。"
+    ],
+    "notes_alt": [
+      "グアンチャーレが手に入らない場合はパンチェッタで代用されることがありますが、風味は別物になります。"
+    ]
+  },
+  {
+    "slug": "spaghetti-alla-carbonara",
+    "title_ja": "スパゲッティ・アッラ・カルボナーラ",
+    "title_it": "Spaghetti alla carbonara",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Spaghetti_alla_carbonara",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Piatto romano della tradizione: guanciale croccante, uova e pecorino romano.",
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "guanciale",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "uova",
+        "required": true,
+        "amount_label": "全卵1個＋卵黄3個"
+      },
+      {
+        "name": "pecorino romano",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "pepe nero",
+        "required": true,
+        "amount_label": "たっぷり"
+      },
+      {
+        "name": "sale grosso",
+        "required": false,
+        "amount_label": "湯の塩分用"
+      }
+    ],
+    "steps_ja": [
+      "グアンチャーレを1cm幅の拍子木に切り、冷たいフライパンで弱火にかけ、脂が透き通りカリッとするまで炒める。火を止める。",
+      "ボウルに卵と卵黄、すりおろしたペコリーノ・ロマーノ、黒胡椒を入れて練り、クリーム状のクレマにする。",
+      "スパゲッティを粗塩を入れた湯でアルデンテに茹でる。",
+      "茹で上がったパスタをグアンチャーレのフライパンに移し、火から外した状態で手早く和える。",
+      "クレマを加え、パスタの茹で汁を少しずつ足しながら、卵に火を入れすぎないようにマンテカーレして、すぐに供する。"
+    ],
+    "notes_alt": [
+      "伝統的なレシピではクリームは使いません。パンチェッタで代用する家庭もありますが、ローマの伝統はグアンチャーレです。"
+    ]
+  },
+  {
+    "slug": "cacio-e-pepe",
+    "title_ja": "カーチョ・エ・ペーペ",
+    "title_it": "Cacio e pepe",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Cacio_e_pepe",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Il più semplice dei primi romani della tradizione pastorale: solo pecorino romano e pepe nero.",
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Pecorino Romano",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "pepe nero in grani",
+        "required": true,
+        "amount_label": "小さじ2"
+      }
+    ],
+    "steps_ja": [
+      "黒胡椒の粒を乾いたフライパンで軽く炒って香りを出し、粗く砕く。",
+      "ペコリーノ・ロマーノを細かくすりおろし、ぬるま湯少量を加えて練り、ペースト状のクレマにする。",
+      "スパゲッティを少なめの塩気の湯でアルデンテの手前まで茹でる。",
+      "フライパンに胡椒と茹で汁を入れ、パスタを移して煽る。",
+      "火から外してクレマを加え、茹で汁を足しながらマンテカーレし、とろりと絡めて仕上げる。"
+    ],
+    "notes_alt": [
+      "チーズが固まりやすいので、必ず火から外して乳化させます。"
+    ]
+  },
+  {
+    "slug": "bucatini-all-amatriciana",
+    "title_ja": "ブカティーニ・アッラマトリチャーナ",
+    "title_it": "Bucatini all'amatriciana",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Bucatini_all%27amatriciana",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Ricetta tradizionale originaria di Amatrice: guanciale, pomodoro, pecorino romano e peperoncino.",
+    "ingredients": [
+      {
+        "name": "bucatini",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "guanciale",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "pomodori pelati",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Pecorino Romano",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "peperoncino",
+        "required": true,
+        "amount_label": "少々"
+      },
+      {
+        "name": "vino bianco secco",
+        "required": false,
+        "amount_label": "50 ml"
+      },
+      {
+        "name": "sale",
+        "required": false,
+        "amount_label": "適量"
+      }
+    ],
+    "steps_ja": [
+      "グアンチャーレを厚めに切り、冷たいフライパンで弱火にかけて脂を出し、カリッとしたら一旦取り出す。",
+      "残った脂に唐辛子を入れ、白ワインを加えてアルコールを飛ばす。",
+      "手で潰したホールトマトを加え、塩を少々入れて15分ほど煮詰める。",
+      "グアンチャーレを戻し、ブカティーニをアルデンテの手前で茹で上げてソースに移す。",
+      "茹で汁を少し足して煽り、ペコリーノ・ロマーノをふって仕上げる。"
+    ],
+    "notes_alt": [
+      "アマトリーチェの原型には玉ねぎを入れません。ローマでは玉ねぎ入りの家庭もあります。"
+    ]
+  },
+  {
+    "slug": "saltimbocca-alla-romana",
+    "title_ja": "サルティンボッカ・アッラ・ロマーナ",
+    "title_it": "Saltimbocca alla romana",
+    "region": "ラツィオ（Lazio）",
+    "category": "secondo",
+    "source_url": "https://it.wikipedia.org/wiki/Saltimbocca",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Secondo della tradizione romana: fettine di vitello, prosciutto crudo e salvia.",
+    "ingredients": [
+      {
+        "name": "fettine di vitello",
+        "required": true,
+        "amount_label": "8枚（約400g）"
+      },
+      {
+        "name": "prosciutto crudo",
+        "required": true,
+        "amount_label": "8枚"
+      },
+      {
+        "name": "salvia",
+        "required": true,
+        "amount_label": "8枚"
+      },
+      {
+        "name": "burro",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "vino bianco",
+        "required": false,
+        "amount_label": "60 ml"
+      },
+      {
+        "name": "farina",
+        "required": false,
+        "amount_label": "打ち粉用"
+      }
+    ],
+    "steps_ja": [
+      "仔牛薄切り肉を肉叩きで薄く伸ばす。",
+      "各肉の上に生ハムとセージを1枚ずつのせ、爪楊枝で留める。生ハムの面にだけ軽く打ち粉をする。",
+      "フライパンにバターを溶かし、生ハムの面を下にして強めの火で手早く焼く。",
+      "裏返して数十秒焼き、肉を取り出して保温する。",
+      "同じフライパンに白ワインを注いで煮詰め、バターでモンテして肉にかける。"
+    ],
+    "notes_alt": [
+      "生ハムの塩分が強いため、肉自体にはほとんど塩をしません。"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+# One-off collection. Nothing here runs on a schedule; start it by hand and stop it afterwards.
+#
+# Mode (a) — host NordVPN (Italy) is connected first; the container egresses through the host's route.
+#   nordvpn connect Italy        # on the host (check that Tailscale is unaffected, see docs/pre-live-checklist.md)
+#   docker compose -f collector/docker-compose.yml --profile host run --rm collector-host
+#
+# Mode (b) — gluetun container holds the NordVPN WireGuard tunnel; the collector shares ITS network namespace
+#            (network_mode: service:gluetun). The host's routes, default gateway and Tailscale are never touched.
+#   cp collector/.env.example collector/.env   # fill in WIREGUARD_PRIVATE_KEY (file is gitignored)
+#   docker compose -f collector/docker-compose.yml --profile gluetun up --abort-on-container-exit collector-gluetun
+#   docker compose -f collector/docker-compose.yml --profile gluetun down
+#
+# In both modes the collector verifies the egress country == IT (collector/src/vpn-check.mjs) BEFORE any request.
+# Offline smoke test of the container (no VPN, no network): add  --dry-run --skip-vpn  to the run command.
+
+x-collector: &collector
+  build: { context: . }
+  image: italian-recipes-collector:local
+  volumes:
+    - ../raw:/data/raw
+    - ./seeds.txt:/app/seeds.txt:ro
+  environment:
+    COLLECT_DELAY_MS: ${COLLECT_DELAY_MS:-5000}
+    COLLECT_JITTER_MS: ${COLLECT_JITTER_MS:-2500}
+    COLLECT_LIMIT: ${COLLECT_LIMIT:-}
+  restart: "no"
+  init: true
+  read_only: false
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  # ---- mode (a): host NordVPN ----
+  collector-host:
+    <<: *collector
+    profiles: ["host"]
+
+  # ---- mode (b): gluetun + NordVPN WireGuard ----
+  gluetun:
+    image: qmcgaw/gluetun:v3
+    profiles: ["gluetun"]
+    cap_add: [NET_ADMIN]
+    devices: ["/dev/net/tun:/dev/net/tun"]
+    env_file: [.env]            # WIREGUARD_PRIVATE_KEY lives here (gitignored); see .env.example
+    environment:
+      VPN_SERVICE_PROVIDER: nordvpn
+      VPN_TYPE: wireguard
+      SERVER_COUNTRIES: ${SERVER_COUNTRIES:-Italy}
+      TZ: Europe/Rome
+    restart: "no"
+    # no published ports: the collector does not need inbound traffic
+
+  collector-gluetun:
+    <<: *collector
+    profiles: ["gluetun"]
+    network_mode: "service:gluetun"
+    depends_on:
+      gluetun:
+        condition: service_healthy

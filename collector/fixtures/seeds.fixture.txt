@@ -1,0 +1,8 @@
+# Offline fixtures for `collect.mjs --dry-run` (hosts are reserved .example names; nothing is fetched).
+#! source=Fixture Accademia tier=reference
+https://fixtures.example/ricette/carbonara
+#! source=Fixture Editorial tier=editorial
+https://fixtures.example/ricette/cacio-e-pepe
+https://fixtures.example/ricette/pasta-alla-gricia
+https://fixtures.example/ricette/carbonara
+https://fixtures.example/ricette/non-esiste

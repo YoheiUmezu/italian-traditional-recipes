@@ -1,0 +1,945 @@
+{
+  "acciughe": {
+    "aliases": [
+      "acciuga",
+      "alici",
+      "alice",
+      "filetti di acciughe",
+      "acciughe sotto sale",
+      "acciughe sott'olio",
+      "アンチョビフィレ",
+      "アンチョビー",
+      "アンチョビ（塩漬け）"
+    ],
+    "category": "pesce",
+    "label_it": "acciughe",
+    "label_ja": "アンチョビ"
+  },
+  "aceto-di-vino": {
+    "aliases": [
+      "aceto",
+      "aceto di vino bianco",
+      "aceto di vino rosso",
+      "aceto bianco",
+      "白ワインビネガー",
+      "酢",
+      "ビネガー"
+    ],
+    "category": "olio-aceto",
+    "label_it": "aceto di vino",
+    "label_ja": "ワインビネガー"
+  },
+  "aglio": {
+    "aliases": [
+      "spicchio d'aglio",
+      "spicchi d'aglio",
+      "agli",
+      "ニンニク",
+      "ガーリック"
+    ],
+    "category": "verdura",
+    "label_it": "aglio",
+    "label_ja": "にんにく"
+  },
+  "alloro": {
+    "aliases": [
+      "foglia di alloro",
+      "foglie di alloro",
+      "月桂樹の葉",
+      "ベイリーフ",
+      "ローレル"
+    ],
+    "category": "erbe",
+    "label_it": "alloro",
+    "label_ja": "ローリエ"
+  },
+  "basilico": {
+    "aliases": [
+      "foglie di basilico",
+      "basilico genovese",
+      "basilico fresco",
+      "バジリコ",
+      "バジルの葉"
+    ],
+    "category": "erbe",
+    "label_it": "basilico",
+    "label_ja": "バジル"
+  },
+  "brodo-di-carne": {
+    "aliases": [
+      "brodo",
+      "brodo di manzo",
+      "brodo di carne caldo",
+      "brodo bollente",
+      "ブイヨン",
+      "肉のブロード",
+      "スープストック"
+    ],
+    "category": "dispensa",
+    "label_it": "brodo di carne",
+    "label_ja": "ブロード（肉出汁）"
+  },
+  "brodo-vegetale": {
+    "aliases": [
+      "brodo di verdure",
+      "brodo di verdura",
+      "野菜ブイヨン",
+      "野菜出汁"
+    ],
+    "category": "dispensa",
+    "label_it": "brodo vegetale",
+    "label_ja": "野菜ブロード"
+  },
+  "bucatini": {
+    "aliases": [
+      "bucatino",
+      "perciatelli",
+      "ブカティーニ（中空パスタ）"
+    ],
+    "category": "pasta-riso",
+    "label_it": "bucatini",
+    "label_ja": "ブカティーニ"
+  },
+  "burro": {
+    "aliases": [
+      "burro freddo",
+      "burro di centrifuga",
+      "burro chiarificato",
+      "無塩バター",
+      "バター（無塩）"
+    ],
+    "category": "latticini-uova",
+    "label_it": "burro",
+    "label_ja": "バター"
+  },
+  "cacao-amaro": {
+    "aliases": [
+      "cacao",
+      "cacao in polvere",
+      "cacao amaro in polvere",
+      "ココア",
+      "純ココア",
+      "ココアパウダー"
+    ],
+    "category": "pasticceria",
+    "label_it": "cacao amaro",
+    "label_ja": "ビターココア"
+  },
+  "caffe-espresso": {
+    "aliases": [
+      "caffe",
+      "caffè",
+      "caffe espresso",
+      "caffè lungo",
+      "caffè della moka",
+      "moka",
+      "コーヒー",
+      "エスプレッソコーヒー"
+    ],
+    "category": "pasticceria",
+    "label_it": "caffè espresso",
+    "label_ja": "エスプレッソ"
+  },
+  "capperi": {
+    "aliases": [
+      "cappero",
+      "capperi sotto sale",
+      "capperi sotto aceto",
+      "capperi dissalati",
+      "ケイパー",
+      "ケッパー（塩漬け）"
+    ],
+    "category": "dispensa",
+    "label_it": "capperi",
+    "label_ja": "ケッパー"
+  },
+  "cardo": {
+    "aliases": [
+      "cardi",
+      "cardo gobbo",
+      "cardone",
+      "カルドン",
+      "アーティチョークの仲間"
+    ],
+    "category": "verdura",
+    "label_it": "cardo",
+    "label_ja": "カルド（カルドン）"
+  },
+  "carota": {
+    "aliases": [
+      "carote",
+      "ニンジン",
+      "にんじん",
+      "人参（にんじん）"
+    ],
+    "category": "verdura",
+    "label_it": "carota",
+    "label_ja": "人参"
+  },
+  "cavolo-nero": {
+    "aliases": [
+      "cavolo nero toscano",
+      "cavolo lacinato",
+      "カーボロネロ",
+      "黒キャベツ",
+      "ケール"
+    ],
+    "category": "verdura",
+    "label_it": "cavolo nero",
+    "label_ja": "黒キャベツ（カーボロネロ）"
+  },
+  "cime-di-rapa": {
+    "aliases": [
+      "cima di rapa",
+      "broccoletti di rapa",
+      "friarielli",
+      "チーマディラーパ",
+      "菜花",
+      "なばな"
+    ],
+    "category": "verdura",
+    "label_it": "cime di rapa",
+    "label_ja": "チーマ・ディ・ラーパ（菜花に似た葉野菜）"
+  },
+  "cipolla": {
+    "aliases": [
+      "cipolle",
+      "cipolla bianca",
+      "cipolla dorata",
+      "cipolla rossa",
+      "タマネギ",
+      "たまねぎ",
+      "玉葱"
+    ],
+    "category": "verdura",
+    "label_it": "cipolla",
+    "label_ja": "玉ねぎ"
+  },
+  "concentrato-di-pomodoro": {
+    "aliases": [
+      "concentrato",
+      "doppio concentrato",
+      "doppio concentrato di pomodoro",
+      "トマト濃縮",
+      "トマトペースト（濃縮）"
+    ],
+    "category": "verdura",
+    "label_it": "concentrato di pomodoro",
+    "label_ja": "トマトペースト"
+  },
+  "fagioli-cannellini": {
+    "aliases": [
+      "fagioli",
+      "fagiolo cannellino",
+      "cannellini",
+      "fagioli bianchi",
+      "fagioli toscani",
+      "白いんげん豆",
+      "カンネリーニ",
+      "白インゲン"
+    ],
+    "category": "legumi",
+    "label_it": "fagioli cannellini",
+    "label_ja": "白インゲン豆（カンネッリーニ）"
+  },
+  "farina-00": {
+    "aliases": [
+      "farina",
+      "farina di grano tenero",
+      "farina tipo 00",
+      "farina manitoba",
+      "farina bianca",
+      "薄力粉",
+      "強力粉",
+      "小麦粉",
+      "tipo 00",
+      "00粉"
+    ],
+    "category": "farine",
+    "label_it": "farina 00",
+    "label_ja": "小麦粉（00番）"
+  },
+  "gelatina": {
+    "aliases": [
+      "colla di pesce",
+      "gelatina",
+      "fogli di gelatina",
+      "板ゼラチン",
+      "ゼラチンシート"
+    ],
+    "category": "dispensa",
+    "label_it": "gelatina in fogli",
+    "label_ja": "ゼラチン"
+  },
+  "guanciale": {
+    "aliases": [
+      "guanciale di maiale",
+      "guanciale stagionato",
+      "豚ほほ肉の塩漬け",
+      "豚頬肉",
+      "豚ほほ肉"
+    ],
+    "category": "salumi",
+    "label_it": "guanciale",
+    "label_ja": "グアンチャーレ"
+  },
+  "latte": {
+    "aliases": [
+      "latte intero",
+      "latte fresco",
+      "ミルク",
+      "全乳"
+    ],
+    "category": "latticini-uova",
+    "label_it": "latte",
+    "label_ja": "牛乳"
+  },
+  "lievito-di-birra": {
+    "aliases": [
+      "lievito di birra fresco",
+      "lievito fresco",
+      "lievito",
+      "イースト",
+      "ドライイースト",
+      "酵母"
+    ],
+    "category": "farine",
+    "label_it": "lievito di birra",
+    "label_ja": "生イースト"
+  },
+  "limone": {
+    "aliases": [
+      "limoni",
+      "scorza di limone",
+      "scorza di limone non trattato",
+      "succo di limone",
+      "レモン果汁",
+      "レモンの皮"
+    ],
+    "category": "frutta",
+    "label_it": "limone",
+    "label_ja": "レモン"
+  },
+  "manzo-macinato": {
+    "aliases": [
+      "carne macinata di manzo",
+      "macinato di manzo",
+      "macinato",
+      "牛ミンチ",
+      "ひき肉",
+      "ビーフミンチ",
+      "carne macinata",
+      "cartella di manzo"
+    ],
+    "category": "carne",
+    "label_it": "manzo macinato",
+    "label_ja": "牛挽き肉"
+  },
+  "marsala": {
+    "aliases": [
+      "marsala secco",
+      "marsala dolce",
+      "マルサラワイン"
+    ],
+    "category": "vino",
+    "label_it": "Marsala",
+    "label_ja": "マルサラ酒"
+  },
+  "mascarpone": {
+    "aliases": [
+      "mascarpone fresco",
+      "マスカルポーネチーズ",
+      "マスカルポネ"
+    ],
+    "category": "formaggio",
+    "label_it": "mascarpone",
+    "label_ja": "マスカルポーネ"
+  },
+  "melanzane": {
+    "aliases": [
+      "melanzane",
+      "melanzana",
+      "petonciane",
+      "ナス",
+      "茄子",
+      "なすび",
+      "aubergine"
+    ],
+    "category": "verdura",
+    "label_it": "melanzana",
+    "label_ja": "なす"
+  },
+  "midollo": {
+    "aliases": [
+      "midollo",
+      "midollo di manzo",
+      "midollo osseo",
+      "牛骨髄"
+    ],
+    "category": "carne",
+    "label_it": "midollo di bue",
+    "label_ja": "骨髄"
+  },
+  "mozzarella": {
+    "aliases": [
+      "fior di latte",
+      "mozzarella di bufala",
+      "mozzarella fior di latte",
+      "bufala",
+      "モッツァレッラ",
+      "フィオルディラッテ"
+    ],
+    "category": "formaggio",
+    "label_it": "mozzarella",
+    "label_ja": "モッツァレラ"
+  },
+  "olio-evo": {
+    "aliases": [
+      "olio",
+      "olio evo",
+      "olio extravergine",
+      "olio extra vergine di oliva",
+      "olio d'oliva",
+      "olio di oliva",
+      "olio extravergine d'oliva",
+      "EVOオイル",
+      "オリーブオイル",
+      "エキストラバージンオリーブオイル"
+    ],
+    "category": "olio-aceto",
+    "label_it": "olio extravergine di oliva",
+    "label_ja": "エクストラバージン・オリーブオイル"
+  },
+  "olive": {
+    "aliases": [
+      "oliva",
+      "olive verdi",
+      "olive nere",
+      "olive taggiasche",
+      "olive verdi snocciolate",
+      "オリーブ"
+    ],
+    "category": "verdura",
+    "label_it": "olive",
+    "label_ja": "オリーブの実"
+  },
+  "orecchiette": {
+    "aliases": [
+      "orecchietta",
+      "orecchiette fresche",
+      "orecchiette pugliesi",
+      "オレッキエッテ"
+    ],
+    "category": "pasta-riso",
+    "label_it": "orecchiette",
+    "label_ja": "オレキエッテ"
+  },
+  "ossobuco": {
+    "aliases": [
+      "ossibuchi",
+      "ossobuchi",
+      "stinco di vitello",
+      "garretto di vitello",
+      "オッソブーコ",
+      "仔牛のすね肉"
+    ],
+    "category": "carne",
+    "label_it": "ossobuco",
+    "label_ja": "仔牛すね肉（骨付き）"
+  },
+  "pancetta": {
+    "aliases": [
+      "pancetta tesa",
+      "pancetta dolce",
+      "pancetta affumicata",
+      "豚バラ塩漬け",
+      "ベーコン"
+    ],
+    "category": "salumi",
+    "label_it": "pancetta",
+    "label_ja": "パンチェッタ"
+  },
+  "pane-raffermo": {
+    "aliases": [
+      "pane toscano",
+      "pane toscano raffermo",
+      "pane casereccio",
+      "pane di ieri",
+      "pane secco",
+      "pane sciocco",
+      "トスカーナパン",
+      "パン（硬くなったもの）",
+      "バゲット（古いもの）"
+    ],
+    "category": "farine",
+    "label_it": "pane raffermo",
+    "label_ja": "固くなったパン"
+  },
+  "pangrattato": {
+    "aliases": [
+      "pan grattato",
+      "mollica di pane",
+      "pane grattugiato",
+      "パン粉（細挽き）",
+      "ブレッドクラム"
+    ],
+    "category": "farine",
+    "label_it": "pangrattato",
+    "label_ja": "パン粉"
+  },
+  "panna": {
+    "aliases": [
+      "panna fresca",
+      "panna fresca liquida",
+      "crema di latte",
+      "クリーム",
+      "生クリーム（乳脂肪35%前後）"
+    ],
+    "category": "latticini-uova",
+    "label_it": "panna",
+    "label_ja": "生クリーム"
+  },
+  "parmigiano": {
+    "aliases": [
+      "parmigiano reggiano",
+      "parmigiano reggiano dop",
+      "parmigiano grattugiato",
+      "grana padano",
+      "grana",
+      "parmesan",
+      "パルメザン",
+      "パルミジャーノ",
+      "パルミジャーノ・レッジャーノDOP"
+    ],
+    "category": "formaggio",
+    "label_it": "Parmigiano Reggiano",
+    "label_ja": "パルミジャーノ・レッジャーノ"
+  },
+  "passata": {
+    "aliases": [
+      "passata",
+      "salsa di pomodoro",
+      "purea di pomodoro",
+      "トマトソース",
+      "パッサータ",
+      "ピューレ"
+    ],
+    "category": "verdura",
+    "label_it": "passata di pomodoro",
+    "label_ja": "トマトピューレ"
+  },
+  "patate": {
+    "aliases": [
+      "patata",
+      "patate",
+      "ジャガイモ",
+      "馬鈴薯"
+    ],
+    "category": "verdura",
+    "label_it": "patata",
+    "label_ja": "じゃがいも"
+  },
+  "pecorino-romano": {
+    "aliases": [
+      "pecorino",
+      "pecorino romano dop",
+      "pecorino romano grattugiato",
+      "pecorino grattugiato",
+      "ペコリーノ",
+      "ペコリーノ・ロマーノDOP",
+      "ペコリーノチーズ"
+    ],
+    "category": "formaggio",
+    "label_it": "Pecorino Romano",
+    "label_ja": "ペコリーノ・ロマーノ"
+  },
+  "pecorino-sardo": {
+    "aliases": [
+      "fiore sardo",
+      "pecorino sardo dop",
+      "フィオーレサルド",
+      "フィオーレ・サルド",
+      "ペコリーノサルド"
+    ],
+    "category": "formaggio",
+    "label_it": "Pecorino Sardo",
+    "label_ja": "ペコリーノ・サルド（フィオーレ・サルド）"
+  },
+  "pepe-nero": {
+    "aliases": [
+      "pepe",
+      "pepe nero macinato",
+      "pepe nero in grani",
+      "pepe nero macinato fresco",
+      "pepe macinato",
+      "黒こしょう",
+      "ブラックペッパー",
+      "粒胡椒",
+      "黒コショウ"
+    ],
+    "category": "spezie",
+    "label_it": "pepe nero",
+    "label_ja": "黒胡椒"
+  },
+  "peperoncino": {
+    "aliases": [
+      "peperoncini",
+      "peperoncino fresco",
+      "peperoncino secco",
+      "peperoncino piccante",
+      "赤唐辛子",
+      "鷹の爪",
+      "トウガラシ"
+    ],
+    "category": "spezie",
+    "label_it": "peperoncino",
+    "label_ja": "唐辛子"
+  },
+  "peperone": {
+    "aliases": [
+      "peperoni",
+      "peperone rosso",
+      "peperone giallo",
+      "パプリカ",
+      "ピーマン"
+    ],
+    "category": "verdura",
+    "label_it": "peperone",
+    "label_ja": "パプリカ・ピーマン"
+  },
+  "pinoli": {
+    "aliases": [
+      "pinolo",
+      "pinoli italiani",
+      "松の実（ピニョーリ）",
+      "パインナッツ"
+    ],
+    "category": "dispensa",
+    "label_it": "pinoli",
+    "label_ja": "松の実"
+  },
+  "pomodoro-fresco": {
+    "aliases": [
+      "pomodoro",
+      "pomodori",
+      "pomodori freschi",
+      "pomodoro maturo",
+      "pomodori maturi",
+      "pomodori ramati",
+      "トマト",
+      "完熟トマト"
+    ],
+    "category": "verdura",
+    "label_it": "pomodoro fresco",
+    "label_ja": "生トマト"
+  },
+  "pomodoro-pelato": {
+    "aliases": [
+      "pomodoro pelato",
+      "pomodori pelati",
+      "pelati",
+      "pomodoro san marzano",
+      "pomodori san marzano",
+      "san marzano",
+      "トマト缶",
+      "ホールトマト缶",
+      "トマトホール"
+    ],
+    "category": "verdura",
+    "label_it": "pomodori pelati",
+    "label_ja": "ホールトマト"
+  },
+  "prezzemolo": {
+    "aliases": [
+      "prezzemolo fresco",
+      "prezzemolo tritato",
+      "パセリ",
+      "flat-leaf parsley"
+    ],
+    "category": "erbe",
+    "label_it": "prezzemolo",
+    "label_ja": "イタリアンパセリ"
+  },
+  "prosciutto-crudo": {
+    "aliases": [
+      "prosciutto",
+      "prosciutto di parma",
+      "prosciutto crudo di parma",
+      "prosciutto di san daniele",
+      "プロシュット",
+      "プロシュット・クルード",
+      "生ハム（プロシュット）"
+    ],
+    "category": "salumi",
+    "label_it": "prosciutto crudo",
+    "label_ja": "生ハム"
+  },
+  "ricotta-salata": {
+    "aliases": [
+      "ricotta salata grattugiata",
+      "ricotta stagionata",
+      "ricotta infornata",
+      "リコッタサラータ",
+      "塩漬け熟成リコッタ"
+    ],
+    "category": "formaggio",
+    "label_it": "ricotta salata",
+    "label_ja": "リコッタ・サラータ"
+  },
+  "rigatoni": {
+    "aliases": [
+      "rigatone",
+      "mezze maniche",
+      "maccheroni",
+      "マッケローニ",
+      "メッツェマニケ",
+      "リガトーニ（筒状パスタ）"
+    ],
+    "category": "pasta-riso",
+    "label_it": "rigatoni",
+    "label_ja": "リガトーニ"
+  },
+  "riso-carnaroli": {
+    "aliases": [
+      "riso",
+      "carnaroli",
+      "riso arborio",
+      "arborio",
+      "riso vialone nano",
+      "イタリア米",
+      "リゾット米",
+      "アルボリオ米"
+    ],
+    "category": "pasta-riso",
+    "label_it": "riso carnaroli",
+    "label_ja": "カルナローリ米"
+  },
+  "sale": {
+    "aliases": [
+      "sale fino",
+      "sale marino",
+      "sale q.b.",
+      "食塩",
+      "塩（適量）",
+      "salt"
+    ],
+    "category": "spezie",
+    "label_it": "sale",
+    "label_ja": "塩"
+  },
+  "sale-grosso": {
+    "aliases": [
+      "sale marino grosso",
+      "粗塩（岩塩）",
+      "sale in cristalli",
+      "岩塩"
+    ],
+    "category": "spezie",
+    "label_it": "sale grosso",
+    "label_ja": "粗塩"
+  },
+  "salvia": {
+    "aliases": [
+      "foglie di salvia",
+      "salvia fresca",
+      "サルヴィア",
+      "サルビア"
+    ],
+    "category": "erbe",
+    "label_it": "salvia",
+    "label_ja": "セージ"
+  },
+  "savoiardi": {
+    "aliases": [
+      "savoiardo",
+      "biscotti savoiardi",
+      "フィンガービスケット",
+      "サボイアルディ",
+      "レディフィンガー"
+    ],
+    "category": "farine",
+    "label_it": "savoiardi",
+    "label_ja": "サヴォイアルディ（フィンガービスケット）"
+  },
+  "sedano": {
+    "aliases": [
+      "costa di sedano",
+      "coste di sedano",
+      "gambo di sedano",
+      "セロリの茎",
+      "セルリー"
+    ],
+    "category": "verdura",
+    "label_it": "sedano",
+    "label_ja": "セロリ"
+  },
+  "spaghetti": {
+    "aliases": [
+      "spaghetto",
+      "spaghettoni",
+      "スパゲティ",
+      "スパゲッティーニ",
+      "spaghetti di gragnano",
+      "tonnarelli",
+      "トンナレッリ"
+    ],
+    "category": "pasta-riso",
+    "label_it": "spaghetti",
+    "label_ja": "スパゲッティ"
+  },
+  "tagliatelle": {
+    "aliases": [
+      "tagliatella",
+      "tagliatelle all'uovo",
+      "tagliatelle fresche",
+      "tagliolini",
+      "タリアテッレ（卵入り平打ち麺）"
+    ],
+    "category": "pasta-riso",
+    "label_it": "tagliatelle",
+    "label_ja": "タリアテッレ"
+  },
+  "tonno": {
+    "aliases": [
+      "tonno",
+      "tonno sott olio",
+      "tonno in olio d'oliva",
+      "ツナ",
+      "ツナ缶",
+      "マグロのオイル漬け"
+    ],
+    "category": "pesce",
+    "label_it": "tonno sott'olio",
+    "label_ja": "ツナ（オイル漬けマグロ）"
+  },
+  "uova": {
+    "aliases": [
+      "uovo",
+      "uova fresche",
+      "tuorlo",
+      "tuorli",
+      "tuorlo d'uovo",
+      "albume",
+      "albumi",
+      "uova intere",
+      "卵黄",
+      "全卵",
+      "玉子",
+      "たまご",
+      "鶏卵"
+    ],
+    "category": "latticini-uova",
+    "label_it": "uova",
+    "label_ja": "卵"
+  },
+  "uvetta": {
+    "aliases": [
+      "uva passa",
+      "uva sultanina",
+      "uvetta sultanina",
+      "干しぶどう",
+      "レーズン（干しぶどう）"
+    ],
+    "category": "frutta",
+    "label_it": "uvetta",
+    "label_ja": "レーズン"
+  },
+  "vaniglia": {
+    "aliases": [
+      "bacca di vaniglia",
+      "baccello di vaniglia",
+      "stecca di vaniglia",
+      "vaniglia in bacca",
+      "バニラビーンズ",
+      "バニラの鞘"
+    ],
+    "category": "spezie",
+    "label_it": "vaniglia",
+    "label_ja": "バニラ"
+  },
+  "vino-bianco": {
+    "aliases": [
+      "vino bianco secco",
+      "vino bianco fermo",
+      "白ワイン（辛口）",
+      "ヴィーノ・ビアンコ"
+    ],
+    "category": "vino",
+    "label_it": "vino bianco",
+    "label_ja": "白ワイン"
+  },
+  "vino-rosso": {
+    "aliases": [
+      "vino rosso secco",
+      "vino rosso corposo",
+      "赤ワイン（ミディアム）",
+      "ヴィーノ・ロッソ"
+    ],
+    "category": "vino",
+    "label_it": "vino rosso",
+    "label_ja": "赤ワイン"
+  },
+  "vitello": {
+    "aliases": [
+      "fesa di vitello",
+      "girello di vitello",
+      "fettine di vitello",
+      "scaloppine di vitello",
+      "girello",
+      "fesa",
+      "noce di vitello",
+      "仔牛もも肉",
+      "仔牛薄切り肉",
+      "子牛肉",
+      "costata di vitello",
+      "costoletta di vitello",
+      "仔牛ロース（骨付き）",
+      "仔牛骨付きロース"
+    ],
+    "category": "carne",
+    "label_it": "vitello",
+    "label_ja": "仔牛肉"
+  },
+  "vongole": {
+    "aliases": [
+      "vongola",
+      "vongole veraci",
+      "vongole verace",
+      "arselle",
+      "アサリ",
+      "あさり",
+      "ヴォンゴレ",
+      "ボンゴレ"
+    ],
+    "category": "pesce",
+    "label_it": "vongole",
+    "label_ja": "アサリ（ヴォンゴレ）"
+  },
+  "zafferano": {
+    "aliases": [
+      "pistilli di zafferano",
+      "zafferano in pistilli",
+      "zafferano in polvere",
+      "bustina di zafferano",
+      "サフラン（ひとつまみ）",
+      "サフランの雌しべ"
+    ],
+    "category": "spezie",
+    "label_it": "zafferano",
+    "label_ja": "サフラン"
+  },
+  "zucchero": {
+    "aliases": [
+      "zucchero semolato",
+      "zucchero a velo",
+      "zucchero di canna",
+      "上白糖",
+      "グラニュー糖",
+      "砂糖（グラニュー糖）",
+      "sugar"
+    ],
+    "category": "pasticceria",
+    "label_it": "zucchero",
+    "label_ja": "砂糖"
+  }
+}

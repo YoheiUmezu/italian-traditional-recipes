@@ -1,0 +1,197 @@
+[
+  {
+    "slug": "risotto-alla-milanese",
+    "title_ja": "リゾット・アッラ・ミラネーゼ",
+    "title_it": "Risotto alla milanese",
+    "region": "ロンバルディア（Lombardia）",
+    "category": "primo",
+    "source_url": "https://it.wikipedia.org/wiki/Risotto_alla_milanese",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Ricetta tradizionale milanese: riso carnaroli, zafferano, burro e parmigiano reggiano.",
+    "ingredients": [
+      {
+        "name": "riso carnaroli",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "zafferano in pistilli",
+        "required": true,
+        "amount_label": "ひとつまみ"
+      },
+      {
+        "name": "burro",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "cipolla",
+        "required": true,
+        "amount_label": "1/2個"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "brodo di carne",
+        "required": true,
+        "amount_label": "約1.2 L"
+      },
+      {
+        "name": "vino bianco secco",
+        "required": false,
+        "amount_label": "80 ml"
+      },
+      {
+        "name": "midollo di bue",
+        "required": false,
+        "amount_label": "20 g"
+      }
+    ],
+    "steps_ja": [
+      "玉ねぎをみじん切りにし、バター半量（と骨髄）で透き通るまで弱火で炒める（ソフリット）。",
+      "カルナローリ米を加え、油脂を絡めながら米が熱くなって透き通るまで炒める（トスタトゥーラ）。",
+      "白ワインを注いで煮詰め、熱いブロードをお玉で少しずつ足しながら約16分混ぜ続ける。",
+      "仕上げの数分前にサフランをブロードで溶いて加える。",
+      "火を止め、冷たいバターとパルミジャーノ・レッジャーノを加え、マンテカーレして少し置いてから供する。"
+    ],
+    "notes_alt": [
+      "骨髄は昔ながらの製法で、現代では省くことも多いです。"
+    ]
+  },
+  {
+    "slug": "ossobuco-alla-milanese",
+    "title_ja": "オッソブーコ・アッラ・ミラネーゼ",
+    "title_it": "Ossobuco alla milanese",
+    "region": "ロンバルディア（Lombardia）",
+    "category": "secondo",
+    "source_url": "https://it.wikipedia.org/wiki/Ossobuco",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Piatto tradizionale lombardo di stinco di vitello brasato, servito con gremolata.",
+    "ingredients": [
+      {
+        "name": "ossobuchi",
+        "required": true,
+        "amount_label": "4切れ"
+      },
+      {
+        "name": "burro",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "cipolla",
+        "required": true,
+        "amount_label": "1個"
+      },
+      {
+        "name": "carota",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "sedano",
+        "required": true,
+        "amount_label": "1本"
+      },
+      {
+        "name": "vino bianco secco",
+        "required": true,
+        "amount_label": "150 ml"
+      },
+      {
+        "name": "brodo di carne",
+        "required": true,
+        "amount_label": "約500 ml"
+      },
+      {
+        "name": "farina",
+        "required": true,
+        "amount_label": "打ち粉用"
+      },
+      {
+        "name": "prezzemolo",
+        "required": true,
+        "amount_label": "ひとつかみ"
+      },
+      {
+        "name": "scorza di limone",
+        "required": true,
+        "amount_label": "1個分"
+      },
+      {
+        "name": "aglio",
+        "required": true,
+        "amount_label": "1片"
+      },
+      {
+        "name": "passata di pomodoro",
+        "required": false,
+        "amount_label": "大さじ3"
+      }
+    ],
+    "steps_ja": [
+      "オッソブーコの周囲の膜に切り込みを入れて形崩れを防ぎ、小麦粉をまぶす。",
+      "バターで両面をしっかり焼き付けて取り出す。",
+      "同じ鍋で玉ねぎ、人参、セロリのソフリットを炒める。",
+      "肉を戻して白ワインを注いで煮詰め、ブロードを加えて蓋をし、弱火で約1時間半、返しながら煮込む。",
+      "イタリアンパセリ、レモンの皮、にんにくを刻んでグレモラータを作り、仕上げに散らす。"
+    ],
+    "notes_alt": [
+      "トマトを加えるのはより後世の家庭的な作り方です。リゾット・アッラ・ミラネーゼを添えるのが定番です。"
+    ],
+    "authenticity_score": 4
+  },
+  {
+    "slug": "cotoletta-alla-milanese",
+    "title_ja": "コトレッタ・アッラ・ミラネーゼ",
+    "title_it": "Cotoletta alla milanese",
+    "region": "ロンバルディア（Lombardia）",
+    "category": "secondo",
+    "source_url": "https://it.wikipedia.org/wiki/Cotoletta_alla_milanese",
+    "source_name": "Wikipedia IT（voce enciclopedica）",
+    "source_tier": "reference",
+    "text_it": "Cotoletta di vitello con osso, impanata e dorata nel burro chiarificato: classico lombardo della tradizione.",
+    "ingredients": [
+      {
+        "name": "costata di vitello",
+        "required": true,
+        "amount_label": "2枚（骨付き）"
+      },
+      {
+        "name": "uova",
+        "required": true,
+        "amount_label": "2個"
+      },
+      {
+        "name": "pangrattato",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "burro chiarificato",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "sale",
+        "required": false,
+        "amount_label": "適量"
+      }
+    ],
+    "steps_ja": [
+      "骨付き仔牛ロースの周囲の脂身に数か所切り込みを入れ、軽く叩いて厚さを均一にする。",
+      "溶き卵に浸し、パン粉をしっかりと押し付けてまぶす。",
+      "澄ましバターを熱し、中火で肉を入れて片面約4分ずつ、黄金色になるまで焼く。",
+      "キッチンペーパーで余分な脂を切り、塩をふって熱いうちに供する。"
+    ],
+    "notes_alt": [
+      "レモンを添える家庭もありますが、伝統的なミラノ流では何も添えないのが基本です。"
+    ],
+    "authenticity_score": 4
+  }
+]

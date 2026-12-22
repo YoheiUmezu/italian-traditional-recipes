@@ -1,0 +1,489 @@
+[
+  {
+    "slug": "arancini-di-riso",
+    "title_ja": "アランチーニ（シチリア風ライスコロッケ）",
+    "title_it": "Arancini di riso",
+    "region": "シチリア（Sicilia）",
+    "category": "antipasto",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Arancini-di-riso.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Gli arancini di riso sono un vanto della cucina siciliana, tipico street food con ripieno al ragù e al prosciutto.",
+    "ingredients": [
+      {
+        "name": "Riso vialone nano",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "1,2 l"
+      },
+      {
+        "name": "Caciocavallo stagionato",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Zafferano",
+        "required": true,
+        "amount_label": "0,15 g"
+      },
+      {
+        "name": "Sale grosso",
+        "required": true,
+        "amount_label": "1 cucchiaio"
+      },
+      {
+        "name": "Macinato di maiale",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Pisellini",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Vino rosso",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Caciocavallo fresco",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Prosciutto cotto in una sola fetta",
+        "required": true,
+        "amount_label": "120 g"
+      },
+      {
+        "name": "Mozzarella",
+        "required": true,
+        "amount_label": "120 g"
+      },
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "1 pizzico"
+      },
+      {
+        "name": "Pangrattato",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Olio di semi",
+        "required": true,
+        "amount_label": "3 l"
+      }
+    ],
+    "steps_ja": [
+      "米を沸騰した湯1.2リットルと粗塩で約15分ゆでる（湯は完全に吸わせて米をしっかり乾いた状態に仕上げる）。時々混ぜ、終了の数分前にサフラン（zafferano）を加える。",
+      "水分がなくなったら火を止め、小さく切ったバターとすりおろしたチーズを加えてよく混ぜる。広く浅いバットに広げ、ラップかオーブンペーパーで覆って常温で2時間ほど完全に冷ます。",
+      "ラグーのフィリングを作る。玉ねぎを薄切りにして油で炒め、豚ひき肉を加えて塩・胡椒し、強火で焼き付けて赤ワインで風味付け（sfumare）する。トマトピューレを加えて塩・胡椒で調え、蓋をして弱火で20分以上煮る。途中でグリーンピースを加え、ラグーは汁気のない固めの状態に仕上げる。",
+      "モッツァレッラ、加熱ハム、フレッシュのカチョカヴァッロをさいの目に切る。",
+      "冷めた米を約120gずつ取り、手のひらにのせてくぼませる。半量は「バター風（al burro）」としてモッツァレッラとハムを詰め、米で覆って丸く成形する。",
+      "残り半量はラグー小さじ1とカチョカヴァッロを詰め、米で覆って先の尖った形に成形する。",
+      "小麦粉をふるい、塩ひとつまみと水を少しずつ加え、泡立て器でダマなく混ぜて衣液を作る。アランチーニを1つずつ衣液にくぐらせ、全体を覆い、パン粉をまぶす。",
+      "種子油を160〜170℃に熱し、油温が下がらないよう1〜2個ずつ揚げる。こんがり色づいたら取り出し、キッチンペーパーを敷いたバットで油を切り、熱いうちに食べる。"
+    ],
+    "notes_alt": [
+      "丸い形はバター風（ハムとモッツァレッラ）、尖った形はラグー入りという地域の習慣があります。"
+    ],
+    "image_key": "recipes/arancini-di-riso.webp",
+    "image_source": "images/ricette-giallozafferano-it-arancini-di-riso-html-0076877b/1.jpg"
+  },
+  {
+    "slug": "cannoli-siciliani",
+    "title_ja": "カンノーリ・シチリアーニ",
+    "title_it": "Cannoli siciliani",
+    "region": "シチリア（Sicilia）",
+    "category": "dolce",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Cannoli-siciliani.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I cannoli siciliani sono dolci tipici della pasticceria siciliana, fritti e farciti con crema di ricotta.",
+    "ingredients": [
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Zucchero",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Strutto",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Marsala",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Uova medio",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Aceto di vino bianco",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "1 pizzico"
+      },
+      {
+        "name": "Scorza d'arancia",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Cannella in polvere",
+        "required": true,
+        "amount_label": "2 g"
+      },
+      {
+        "name": "Ricotta di pecora",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Zucchero",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Gocce di cioccolato fondente",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Tuorli",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio di semi",
+        "required": true,
+        "amount_label": "1 l"
+      },
+      {
+        "name": "Zucchero a velo",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Granella di pistacchi",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Arancia candita",
+        "required": false,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "前夜にリコッタを水切り用のザルに入れ、一晩ホエイを切っておく。",
+      "生地を作る。小さなボウルで塩を酢に溶かす。小麦粉をふるってシナモンを加え、ラード（strutto）を加えて手で混ぜ、砂糖を加える。オレンジの皮で香りをつけ、卵とマルサラ（Marsala）を加え、最後に塩を溶かした酢を注ぐ。",
+      "手でこねてまとめ、軽く打ち粉をした台に移して丸め、ラップをかけて冷蔵庫で2時間休ませる。",
+      "水切りしたリコッタに砂糖を加え、ヘラで混ぜて、ザルで裏ごしして、なめらかなクリームにする。ダークチョコレートチップを混ぜ込み、ラップをかけて使うまで冷蔵する。",
+      "生地の1/3を取り（残りはラップで乾燥を防ぐ）、パスタマシンで最大の厚さから通し、折りたたみながら少しずつ薄くし、1.5mmにする。",
+      "直径10cmの抜き型で円形に抜き、カンノーリ用の筒に巻き付ける。重なる端に少量の卵黄を刷毛で塗り（筒に付けない）、軽く押して閉じる。",
+      "175℃の種子油で、片方の先端を下にして入れてから離し、きつね色になるまで揚げる。途中で時々返すと、特有の気泡ができる。キッチンペーパーで油を切る。",
+      "完全に冷めたら筒を抜き、絞り袋でリコッタクリームを詰める。両端にピスタチオを散らし、オレンジの砂糖漬けを飾り、粉砂糖をふって、すぐに食べる。"
+    ],
+    "notes_alt": [
+      "詰め物は食べる直前に入れると、殻のパリパリ感が保たれます。",
+      "装飾のピスタチオやオレンジピールはお好みで。"
+    ],
+    "image_key": "recipes/cannoli-siciliani.webp",
+    "image_source": "images/ricette-giallozafferano-it-cannoli-siciliani-html-5b8e4ef8/1.jpg"
+  },
+  {
+    "slug": "caponata",
+    "title_ja": "カポナータ（シチリア風ナスの甘酢煮）",
+    "title_it": "Caponata",
+    "region": "シチリア（Sicilia）",
+    "category": "contorno",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Caponata.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La caponata è uno dei più noti contorni siciliani, composto da melanzane fritte, sedano, pomodori, olive e la tipica salsa agrodolce.",
+    "ingredients": [
+      {
+        "name": "Melanzane",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Pomodori ramati",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Olive verdi in salamoia da denocciolare",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Capperi sotto sale dissalati",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Pinoli",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Zucchero",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Aceto di vino bianco",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Basilico",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Concentrato di pomodoro",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "玉ねぎを薄切りにし、セロリは輪切りにする。グリーンオリーブは半分に切って種を除く。ナスは洗って水気を拭き、約2.5cm角に切る。トマトも同様に切る。",
+      "フライパンで松の実を数分、きつね色になるまで乾煎りする。",
+      "深めの鍋にオリーブオイルを熱し、ナスを少量ずつ数分揚げる。きつね色になったらアミじゃくしで取り出し、キッチンペーパーを敷いたバットで油を切る。",
+      "大きな鍋にオリーブオイルをたっぷり熱して玉ねぎをしんなりするまで炒め、セロリを加えてよく炒める。ケッパー、オリーブ、松の実、トマトを加える。",
+      "少し炒めたら蓋をし、弱火で15〜20分煮る。",
+      "小鍋で酢、トマトのコンセントレート、砂糖を混ぜて甘酢ソース（agrodolce）を作る。15〜20分たったら塩をして鍋に加え、火を強めて酢の香りが飛ぶまで混ぜる。",
+      "火を止め、揚げたナスを加えてたっぷりのバジルで香りをつけ、よく混ぜる。耐熱皿に移して冷蔵庫に入れ、冷たいかまたは常温で供する。翌日にはさらにおいしくなる。"
+    ],
+    "notes_alt": [
+      "冷たいか常温で食べるのが特徴で、翌日のほうが味がなじみます。"
+    ],
+    "image_key": "recipes/caponata.webp",
+    "image_source": "images/ricette-giallozafferano-it-caponata-html-9004dac3/1.jpg"
+  },
+  {
+    "slug": "pasta-con-le-sarde",
+    "title_ja": "イワシのパスタ（パスタ・コン・レ・サルデ）",
+    "title_it": "Pasta con le sarde",
+    "region": "シチリア（Sicilia）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Pasta-con-le-sarde.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Tradizionale primo piatto della cucina siciliana condito con finocchietto, pinoli, uvetta e zafferano.",
+    "ingredients": [
+      {
+        "name": "Spaghettoni",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Sarde",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Cipollotto fresco",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Aglio rosso",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Uva passa",
+        "required": true,
+        "amount_label": "25 g"
+      },
+      {
+        "name": "Pinoli",
+        "required": true,
+        "amount_label": "20 g"
+      },
+      {
+        "name": "Acciughe sott'olio",
+        "required": false,
+        "amount_label": "6 filetti"
+      },
+      {
+        "name": "Peperoncino secco",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Finocchietto selvatico",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "3 l"
+      },
+      {
+        "name": "Zafferano in pistilli",
+        "required": true,
+        "amount_label": "0,5 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Pangrattato",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Origano",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Prezzemolo",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Peperoncino secco",
+        "required": false,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "野生フェンネル（finocchietto selvatico）の硬い茎を取り除く。3リットルの湯を沸かして、柔らかいものは3〜4分、遅く育ったものは10〜12分茹でる。",
+      "フェンネルをざるに上げ、茹で汁は取っておく。ざるで押して水気を絞り、その汁も茹で汁に戻し、フェンネルを刻む。",
+      "サフラン（zafferano）のめしべを小鍋で2分ほど乾煎りし、水を加えて沸かす。沸いたら火を止め、15〜20分置く。",
+      "カリカリのパン粉を作る：ミキサーにトマトソース、オイル、みじん切りのにんにく、オレガノ、唐辛子、パセリを入れて均一にし、パン粉と混ぜる。粗目のざるでほぐし、塩を加えてフライパンで乾いてカリッとなるまで煎る。",
+      "イワシは氷水で洗いながら頭とヒレを落とし、開いて中骨を除く。氷水で洗って水気を拭き、1尾を3つに粗く切る。",
+      "青ねぎ（cipollotto）をみじん切りにし、オイル、みじん切りのにんにく、アンチョビとともに鍋で炒め（soffritto）、アンチョビが崩れてきたら缶のオイルと唐辛子を加える。",
+      "サフラン水、松の実（pinoli）、干しぶどう、フェンネル、イワシの順に加えて混ぜ、塩で味を調える。イワシがひたるよう必要なら水を足す。",
+      "フェンネルの茹で汁を沸かして塩を加え、スパゲットーニ（spaghettoni）を表示時間どおりに茹で、ソースの鍋に移してオイルを回しかけ、1分以内でやさしく炒め合わせる。",
+      "カリカリのパン粉（mollica）をかけてすぐに供する。"
+    ],
+    "notes_alt": [
+      "ここでのパン粉は「貧者のチーズ」として仕上げに使う。"
+    ],
+    "image_key": "recipes/pasta-con-le-sarde.webp",
+    "image_source": "images/ricette-giallozafferano-it-pasta-con-le-sarde-html-bd888dd2/1.jpg"
+  }
+]

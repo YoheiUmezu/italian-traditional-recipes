@@ -1,0 +1,261 @@
+[
+  {
+    "slug": "ciceri-e-tria",
+    "title_ja": "チチェリ・エ・トリア（サレント風ひよこ豆と揚げ麺のパスタ）",
+    "title_it": "Ciceri e tria",
+    "region": "プーリア（Puglia）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Ciceri-e-tria.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Ciceri e tria è una ricetta tradizionale tipica del Salento: pasta fresca a forma di spirale, parte fritta e parte lessata, condita con i ceci.",
+    "ingredients": [
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "165 g"
+      },
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Semola di grano duro rimacinata",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "1 cucchiaio"
+      },
+      {
+        "name": "Ceci secchi",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "2 spicchi"
+      },
+      {
+        "name": "Rosmarino",
+        "required": true,
+        "amount_label": "3 rametti"
+      },
+      {
+        "name": "Peperoncino fresco",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Alloro",
+        "required": true,
+        "amount_label": "3 foglie"
+      },
+      {
+        "name": "Brodo vegetale",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Olio di semi",
+        "required": true,
+        "amount_label": "250 ml"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "前夜にひよこ豆を水に浸けて戻す。野菜のブロード（brodo vegetale）を作る。玉ねぎはみじん切りにする。",
+      "大きな鍋にオリーブオイルと皮をむいたにんにく2片を入れ、にんにくがきつね色になったら取り出す。玉ねぎを加えて混ぜ、くっつかないよう水かブロードを足しながら弱火でしんなりさせる。",
+      "約10分後、種を除いて刻んだ唐辛子、ローズマリー、ローリエを加える。",
+      "水気を切ったひよこ豆を加えて塩をし、蓋をして約2時間、ブロードを少しずつ足しながら煮る。",
+      "生地を作る。小麦粉00とセモリナ粉をふるい、常温の水とオリーブオイルを少しずつ加えて、フォークで混ぜる。手でこね、軽く油を塗った台でなめらかになるまでこね、ラップで包んで常温で30分以上休ませる。",
+      "パスタマシンで2〜3mmの薄さにのばし、タリアテッレにカットして8〜9cmの長さに切る。ひとつずつねじって螺旋状にし、ザルの上で2時間以上乾燥させる。",
+      "種子油を170℃に熱し、乾いた生地の総重量の40%を少量ずつ揚げ、きつね色になったら油を切る。",
+      "残りの生地を、たっぷりの塩水で約1分ゆでる。湯を切り、煮上がったひよこ豆の鍋に直接加えて混ぜ、味をなじませる。皿に盛り、揚げたトリア（tria）を飾って供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/ciceri-e-tria.webp",
+    "image_source": "images/ricette-giallozafferano-it-ciceri-e-tria-html-ede21c5e/1.jpg"
+  },
+  {
+    "slug": "orecchiette-con-le-cime-di-rapa",
+    "title_ja": "オレキエッテ・コン・レ・チーメ・ディ・ラパ（プーリア風オレキエッテとかぶの菜花）",
+    "title_it": "Orecchiette con le cime di rapa",
+    "region": "プーリア（Puglia）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Orecchiette-con-le-cime-di-rapa.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Le orecchiette con le cime di rapa sono uno dei piatti tipici più rappresentativi della Puglia.",
+    "ingredients": [
+      {
+        "name": "Cime di rapa",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Pangrattato",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Acciughe sott'olio",
+        "required": true,
+        "amount_label": "3 filetti"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Acqua tiepida",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Semola di grano duro rimacinata",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "台にセモリナ粉（semola rimacinata）を山にして中央にくぼみを作り、塩ひとつまみと室温の水を入れ、指で粉を取り込みながら、約10分こねて均一でなめらかな生地にする。丸めて布巾をかぶせ、室温で約15分休ませる。",
+      "生地の一部を取り分け、残りは布巾をかけておく。取り分けた生地を直径約1cmの棒状にのばし、カッターで約1cmに切り分ける。",
+      "刃の丸いナイフで、1個ずつ手前に引いて貝形にし、指に返して裏返す。生地がなくなるまで繰り返し、プーリア名物のオレキエッテ（orecchiette）を作る。",
+      "チーメ・ディ・ラパ（cime di rapa）は外側の葉を取り除き、内側の葉と花の部分だけを残して洗い、水気をよく切る。塩を入れた湯をたっぷり沸かしておく。",
+      "大きなフライパンにオイルの半量とパン粉を入れ、中火できれいな黄金色になるまで炒って取り出しておく。",
+      "湯が沸いたらチーメ・ディ・ラパを入れて約5分ゆで、同じ鍋にオレキエッテを入れてさらに約5分ゆでる。",
+      "別のフライパンに残りのオイル、皮付きでつぶしたにんにく、油を切ったアンチョビ3枚を入れ、木べらで溶かしながら数分炒める。にんにくを取り出して火を止める。",
+      "オレキエッテとチーメ・ディ・ラパをソースのフライパンに直接湯切りして入れ、さっと炒め、塩で味を調える。皿に盛り、最後に生のオイルと炒ったパン粉をかける。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/orecchiette-con-le-cime-di-rapa.webp",
+    "image_source": "images/ricette-giallozafferano-it-orecchiette-con-le-cime-di-rapa-html-26864591/1.jpg"
+  },
+  {
+    "slug": "tiella-barese-riso-patate-e-cozze",
+    "title_ja": "ティエッラ・バレーゼ（米・じゃがいも・ムール貝）",
+    "title_it": "Tiella barese (riso patate e cozze)",
+    "region": "プーリア（Puglia）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Tiella-barese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La tiella barese (riso patate e cozze) è una ricetta tipica della cucina pugliese in cui gli ingredienti crudi si aggiungono a strati nella teglia.",
+    "ingredients": [
+      {
+        "name": "Riso Arborio",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Cozze",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Patate",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Pecorino Romano DOP",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Pomodorini ciliegino",
+        "required": true,
+        "amount_label": "100"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": true,
+        "amount_label": "2 ciuffi"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "じゃがいも（patate）の皮をむき、スライサーで厚さ5mmにスライスする。ミニトマト（pomodorini）は半分か4等分に切る。",
+      "玉ねぎ（cipolla）とにんにく（aglio）を薄切りにし、パセリ（prezzemolo）を刻む。",
+      "ムール貝（cozze）は生のまま掃除する。足糸を除いて殻をこすり洗いし、小さなナイフを貝の合わせ目に入れて貝柱を外し、身が片方の殻に付いた状態にして、空の殻は捨てる。出た貝の汁は濾して取っておく。",
+      "直径約28cmの鍋（土鍋や陶器が理想）の底に油を塗り、玉ねぎの半量とにんにくを広げる。",
+      "底にじゃがいもの半量を敷いて第1層とし、ミニトマト少々、ペコリーノ（pecorino）、パセリをふり、塩・胡椒をして、オイルを回しかける。",
+      "第2層として、殻を下にしてムール貝を並べ、ペコリーノ、パセリ、塩・胡椒をふる。",
+      "洗った米（riso）をムール貝の上に均一に広げ、塩・胡椒、残りの玉ねぎ、ミニトマト、オイル、パセリ、ペコリーノをふる。",
+      "最後の層に残りのじゃがいもを全面に並べ、残りのミニトマトとパセリをのせ、たっぷりのペコリーノ、塩・胡椒で覆う。",
+      "濾した貝の汁と水を鍋の縁から注ぎ、最上層のじゃがいもの高さのほぼ手前まで満たす。",
+      "静的オーブン220℃で約50分焼く。焼き色が足りなければ、グリルをつけてさらに5分焼く。表面にこんがり皮ができ、中は水分が飛んだ状態にする。",
+      "焼き上がったらふきんをかぶせて休ませ、味をなじませる。少し冷めた温かさで供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/tiella-barese-riso-patate-e-cozze.webp",
+    "image_source": "images/ricette-giallozafferano-it-tiella-barese-html-0e82c9f2/1.jpg"
+  }
+]

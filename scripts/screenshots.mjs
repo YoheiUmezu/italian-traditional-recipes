@@ -75,13 +75,14 @@ async function session(name, viewport) {
   if (name === 'desktop') {
     const p2 = await ctx.newPage();
     await p2.route('**/media/recipes/**', (r) => r.abort());
+    await p2.route('**/recipes/*.webp', (r) => r.abort()); // images served from R2_BASE_URL
     await p2.route('**/media/ingredients/guanciale.webp', (r) => r.abort());
     await p2.goto(base, { waitUntil: 'networkidle' });
     await p2.waitForSelector('html[data-ready="true"]');
     await p2.waitForTimeout(500);
     const srcs = await p2.evaluate(() => [...document.querySelectorAll('.card__media img')].slice(0, 3).map((i) => i.currentSrc));
-    const okFb = srcs.every((s) => /\/media\/fallbacks\/[a-z-]+\.webp$/.test(s));
-    report.push(`fallback check (recipe images blocked): ${okFb ? 'OK ' : 'FAILED '}${srcs.map((s) => s.split('/media/')[1]).join(', ')}`);
+    const okFb = srcs.length > 0 && srcs.every((s) => /\/fallbacks\/[a-z-]+\.webp$/.test(s));
+    report.push(`fallback check (recipe images blocked): ${okFb ? 'OK ' : 'FAILED '}${srcs.map((s) => s.split("/")[3]).join(', ')}`);
     if (!okFb) problems.push('image fallback chain failed');
     await p2.close();
   }

@@ -17,7 +17,7 @@ test('export is idempotent: two runs (fresh db and reused db) give identical byt
   const second = read();
   first.forEach((b, i) => assert.ok(b.equals(second[i]), `file ${i} differs`));
   // committed export equals a fresh export
-  for (const f of ['recipes.json', 'ingredients.json']) assert.ok(fs.readFileSync(path.join(ROOT, 'web/public/data', f)).equals(fs.readFileSync(path.join(work, 'out', f))), `${f} stale vs data/source`);
+  for (const f of ['recipes.json', 'ingredients.json']) assert.ok(fs.readFileSync(path.join(ROOT, 'web/public/data', f)).equals(fs.readFileSync(path.join(work, 'out', f))), `${f} stale vs the default source dir`);
 });
 test('exported shapes match requirements §5.1 / §5.2, sorted', () => {
   const work = tmp(); runInto(work, 'a.sqlite');

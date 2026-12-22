@@ -29,7 +29,7 @@ test('match rate, missing required, sort orders', () => {
   const auth = sortResults(m, 'authenticity');
   assert.ok(auth[0].recipe.authenticity_score >= auth.at(-1).recipe.authenticity_score);
   const partial = matchRecipes(recipes, new Set(['guanciale'])).find((x) => x.recipe.slug === 'pasta-alla-gricia');
-  assert.equal(partial.rate, 0.25); assert.equal(partial.missing.length, 3);
+  assert.equal(partial.rate, 0.2); assert.equal(partial.missing.length, 4);
 });
 test('no selection lists all; selection hides unrelated; filters apply', () => {
   assert.equal(matchRecipes(recipes, new Set()).length, recipes.length);

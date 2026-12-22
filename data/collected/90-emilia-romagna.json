@@ -1,0 +1,470 @@
+[
+  {
+    "slug": "lasagne-alla-bolognese",
+    "title_ja": "ラザーニャ・アッラ・ボロネーゼ（ほうれん草入り生地のボロネーゼ風ラザーニャ）",
+    "title_it": "Lasagne alla bolognese",
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Lasagne-alla-Bolognese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Le lasagne alla bolognese sono le classiche lasagne al forno con ragù, besciamella, parmigiano e sfoglia fresca all'uovo.",
+    "ingredients": [
+      {
+        "name": "Semola di grano duro rimacinata",
+        "required": true,
+        "amount_label": "175 g"
+      },
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "75 g"
+      },
+      {
+        "name": "Spinaci",
+        "required": true,
+        "amount_label": "125 g"
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Tuorli",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Macinato di manzo",
+        "required": true,
+        "amount_label": "700 g"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Pancetta fresca",
+        "required": true,
+        "amount_label": "270 g"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "110 g"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "110 g"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "110 g"
+      },
+      {
+        "name": "Brodo vegetale",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Vino rosso",
+        "required": true,
+        "amount_label": "110 g"
+      },
+      {
+        "name": "Doppio concentrato di pomodoro",
+        "required": true,
+        "amount_label": "2 cucchiai"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "6 cucchiai"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Latte intero",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Noce moscata",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "ラグー（ragù）を作る。玉ねぎ・セロリ・にんじん、生パンチェッタ（pancetta fresca）を包丁で細かく刻む。鍋で温めたオイルにパンチェッタを入れてよく色づくまで炒め、野菜のソフリット（soffritto）を加えて、弱めの中火でゆっくりしんなりさせる。",
+      "火を強めて牛ひき肉を加え、ほぐしながら10分ほど、ジュージューと音がして水分が飛ぶまで炒める。赤ワインを注いで完全にアルコールを飛ばし、ダブル濃縮トマトを加え、パッサータと熱いブロードを加える。蓋をして弱火で約2時間煮込み、途中で塩・こしょうをする。濃い橙色で、とろりとしたソースに仕上げる。",
+      "ほうれん草の生地（sfoglia）を作る。ほうれん草を少量の水で蓋をして5〜6分しんなりするまで蒸し煮にし、水気を切って冷まし、しっかり絞る。卵1個・卵黄2個とともにミキサーでピューレ状にする。",
+      "台にセモリナ粉と00粉をのせて中央にくぼみを作り、ほうれん草の卵液を入れてフォークで少しずつ混ぜ込む。手でなめらかな塊になるまでこね、ラップで包んで室温で30分休ませる。",
+      "ベシャメッラ（besciamella）を作る。牛乳を沸騰させないよう温める。別の鍋でバターを溶かし、小麦粉を一度に加えて数分炒め、金色のルー（roux）にする。温かい牛乳を3回に分けて加えてよく混ぜ、塩とナツメグで味を調え、クリーミーでやや流れる程度の濃度になるまで混ぜる。ラップを密着させて取っておく。",
+      "休ませた生地をパスタマシンで、最も厚い設定から徐々に薄くして、厚さ約0.5mmにのばす。26×17cmの長方形に切る（生の状態で使う型より1cm小さく）。軽く塩を加えた沸騰湯に1枚ずつ入れて30〜40秒ゆで、網じゃくしで取り出して、布巾の上で水気をとる。重ならないよう並べる。",
+      "30×20cmの耐熱皿の底にベシャメッラの薄い層、次にラグーを広げる。生地1枚をのせ、ベシャメッラ、ラグー、すりおろしたパルミジャーノを重ねる。この手順を繰り返して計6層にする。",
+      "最上層は残りのラグーで覆い、パルミジャーノをふり、バターの小片を散らす。予熱した170℃のオーブン（静置式）で40分焼き、少し冷ましてから供する。"
+    ],
+    "notes_alt": [
+      "本来のボローニャ風はほうれん草入りの緑のラザーニャ（lasagne verdi）が伝統的です。"
+    ],
+    "image_key": "recipes/lasagne-alla-bolognese.webp",
+    "image_source": "images/ricette-giallozafferano-it-lasagne-alla-bolognese-html-b7298c3a/1.jpg"
+  },
+  {
+    "slug": "passatelli-in-brodo",
+    "title_ja": "パッサテッリ・イン・ブロード",
+    "title_it": "Passatelli in brodo",
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "category": "zuppa",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Passatelli-in-brodo.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Ricetta tipica dell'Emilia Romagna, un primo piatto in brodo perfetto per le feste.",
+    "ingredients": [
+      {
+        "name": "Pangrattato",
+        "required": true,
+        "amount_label": "120 g"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "120 g"
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "170 g"
+      },
+      {
+        "name": "Scorza di limone",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Noce moscata",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Brodo di carne",
+        "required": true,
+        "amount_label": "1 l"
+      }
+    ],
+    "steps_ja": [
+      "肉のブロード（brodo di carne）をあらかじめ用意する。",
+      "大きめのボウルにパン粉（pangrattato）とすりおろしたパルミジャーノ・レッジャーノを入れ、ナツメグとすりおろしたレモンの皮を加えて香りをつける。",
+      "溶いた卵を加えてフォークで混ぜ、塩で味を調える。",
+      "手でしっかりこね、締まって成形できる生地にする。ラップをかけて冷蔵庫で15〜30分休ませる。",
+      "ブロードを静かに沸騰させ、生地を少しずつ穴の径5mm以上のポテトマッシャーに入れる。",
+      "ブロードの上で直接押し出し、ナイフで5〜6cmの長さに切り落とす。",
+      "浮き上がるまで煮る。ブロードが激しく沸くと崩れるので注意し、すぐに供する。"
+    ],
+    "notes_alt": [
+      "専用の道具がなければ、穴の大きなポテトマッシャーで代用される。"
+    ],
+    "image_key": "recipes/passatelli-in-brodo.webp",
+    "image_source": "images/ricette-giallozafferano-it-passatelli-in-brodo-html-3b729e5d/1.jpg"
+  },
+  {
+    "slug": "piadina-romagnola-fatta-in-casa",
+    "title_ja": "ピアディーナ・ロマニョーラ",
+    "title_it": "Piadina romagnola",
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "category": "lievitato",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Piadina-Romagnola.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La regina dello street food italiano: una ricetta semplice e genuina da farcire con ingredienti salati o dolci.",
+    "ingredients": [
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Strutto",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Acqua tiepida",
+        "required": true,
+        "amount_label": "220 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "Bicarbonato",
+        "required": true,
+        "amount_label": "1 pizzico"
+      }
+    ],
+    "steps_ja": [
+      "ボウルに小麦粉、塩、重曹、ラード（strutto）を入れる。",
+      "手でこねながら、ぬるま湯を少しずつ加える。",
+      "粉が水を吸うまでボウルの中でこね、台に移して表面がなめらかで均一になるまでこねる。",
+      "ボウルをかぶせて30分休ませる。",
+      "スケッパー（tarocco）で生地を6等分し、台の上で回しながら丸める。再びおおって数分休ませる。",
+      "フライパンを温めておき、打ち粉をした台で生地を手でつぶし、麺棒で厚さ2〜3mm、直径22〜24cmの円形にのばす。",
+      "よく熱したフライパンにのせて広げ、手で回しながら均一に焼く。約3分でヘラで裏返し、反対側もきれいな焼き色がつくまで2分ほど焼く。",
+      "皿かまな板に移し、残りも順に焼いて重ねていく。"
+    ],
+    "notes_alt": [
+      "甘い具にも塩味の具にも合う。"
+    ],
+    "image_key": "recipes/piadina-romagnola-fatta-in-casa.webp",
+    "image_source": "images/ricette-giallozafferano-it-piadina-romagnola-html-20f99062/1.jpg"
+  },
+  {
+    "slug": "ragu-alla-bolognese",
+    "title_ja": "ボローニャ風ミートソース（ラグー・アッラ・ボロニェーゼ）",
+    "title_it": "Ragù alla bolognese",
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Ragu-alla-bolognese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "L'originale ricetta del ragù alla bolognese, il tradizionale condimento per tagliatelle e lasagne.",
+    "ingredients": [
+      {
+        "name": "Macinato di manzo",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Pancetta fresca",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Doppio concentrato di pomodoro",
+        "required": true,
+        "amount_label": "1 cucchiaio"
+      },
+      {
+        "name": "Vino rosso",
+        "required": true,
+        "amount_label": "1 bicchiere"
+      },
+      {
+        "name": "Brodo vegetale",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "3 cucchiai"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "玉ねぎ、セロリ、にんじんをみじん切りにし（soffritto）、パンチェッタ（pancetta）もみじん切りにする。",
+      "焦げ付きにくい鍋にオイルを熱し、パンチェッタを入れて脂が溶け出してパチパチするまで炒める。",
+      "野菜のみじん切りを加え、中弱火でゆっくりしんなりさせる。玉ねぎを焦がさないよう木べらで混ぜ続ける。",
+      "火を強めて牛ひき肉を加え、よく混ぜながら10分ほど炒める。",
+      "赤ワインを注いでアルコールを飛ばし、ダブルのトマトペースト、パッサータ、温かいブロードを加える。",
+      "蓋をして中弱火で2時間煮込む。ときどき混ぜ、半ばで塩と胡椒で味を調える。",
+      "煮詰まりすぎたらブロードを足す。濃いオレンジ色でなめらかにまとまったら完成。味を見て塩と胡椒で調える。"
+    ],
+    "notes_alt": [
+      "タリアッテッレやラザーニャのソースに使う。"
+    ],
+    "image_key": "recipes/ragu-alla-bolognese.webp",
+    "image_source": "images/ricette-giallozafferano-it-ragu-alla-bolognese-html-f49f152b/1.jpg"
+  },
+  {
+    "slug": "tortellini-in-brodo",
+    "title_ja": "トルテッリーニ・イン・ブロード",
+    "title_it": "Tortellini in brodo",
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Tortellini-in-brodo.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I tortellini in brodo sono un classico piatto di pasta fresca ripiena della tradizione emiliana.",
+    "ingredients": [
+      {
+        "name": "Farina 0 per sfoglia",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "195 g"
+      },
+      {
+        "name": "Lonza di maiale",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Mortadella",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Prosciutto crudo",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Noce moscata",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Biancostato di manzo",
+        "required": true,
+        "amount_label": "1,5 kg"
+      },
+      {
+        "name": "Gallina",
+        "required": true,
+        "amount_label": "1/2"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "2 coste"
+      },
+      {
+        "name": "Acqua fredda",
+        "required": true,
+        "amount_label": "4 l"
+      },
+      {
+        "name": "Chiodi di garofano",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "詰め物を作る（長く寝かせる必要がある）。モルタデッラ（mortadella）、生ハム（prosciutto crudo）、豚ロース（lonza）を、硬い外側を除いて小さく切る。",
+      "ミンサーの中目のプレートで挽き、ボウルに取る。ミンサーは再び使うので片付けない。",
+      "挽き肉におろしたパルミジャーノ（parmigiano）、塩、胡椒、卵1個、ナツメグ（noce moscata）をひとつまみ加え、手でよく混ぜる。",
+      "再びミンサーの細目のプレートで挽き、手で締めてラップをし、冷蔵庫で12時間休ませる。",
+      "食べる約4時間前にブロード（brodo）を作る。玉ねぎ（cipolla）を半分に切り、それぞれにクローブ（chiodi di garofano）を3本刺し、熱したフライパンで焼き色をつける。",
+      "大鍋に雌鶏（gallina）、牛バラ肉（biancostato di manzo）、セロリ、にんじんを入れ、焼いた玉ねぎも加える。冷水4リットルと塩ひとつまみを加え、中火にかけ、沸騰してから約4時間煮る。ときどきアクを網じゃくしで取る。",
+      "その間に卵入り生地を作る。作業台に粉（farina）を山にして中央をくぼませ、軽く溶いた卵を入れてフォークで混ぜ、手でこねてなめらかな塊にする。ラップに包み、室温で休ませる。",
+      "生地を手で平たくし、麺棒で非常に薄くのばす（sfoglia）。ルーレットカッターで小さな正方形に切る。",
+      "各正方形の中央に詰め物をひとつ置き、三角形に折って縁を軽く押さえる。両端を指に巻きつけるようにして、2つの角をつまんで閉じ、トルテッリーノ（tortellino）に成形する。布を敷いたバットに並べる。",
+      "ブロードができたら、肉と野菜を網じゃくしで取り出し、塩加減を見て濾し、2つの鍋に分ける。1つを沸騰させてトルテッリーニを入れ、浮いてきたら数分で網じゃくしで皿にとり、もう1つの鍋の熱いブロードを注ぐ（澄んだ仕上がりになる）。全員分同様にして供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/tortellini-in-brodo.webp",
+    "image_source": "images/ricette-giallozafferano-it-tortellini-in-brodo-html-69c803dd/1.jpg"
+  }
+]

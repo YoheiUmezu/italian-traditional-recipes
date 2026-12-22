@@ -1,0 +1,431 @@
+[
+  {
+    "slug": "baccala-alla-vicentina",
+    "title_ja": "バッカラ・アッラ・ヴィチェンティーナ（ヴィチェンツァ風干しダラの煮込み）",
+    "title_it": "Baccalà alla vicentina",
+    "region": "ヴェネト（Veneto）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Baccala-alla-vicentina.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il baccalà alla vicentina è un gustoso secondo piatto di pesce a base di stoccafisso, olio d'oliva e latte, tipico della cucina veneta.",
+    "ingredients": [
+      {
+        "name": "Stoccafisso",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Sarde sotto sale dissalate",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "Farina",
+        "required": true,
+        "amount_label": "00 q.b."
+      },
+      {
+        "name": "Sale grosso",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Latte intero",
+        "required": true,
+        "amount_label": "180 g"
+      },
+      {
+        "name": "Grana Padano DOP",
+        "required": true,
+        "amount_label": "20 g"
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "180 g"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": false,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "使用するストッカフィッソ（stoccafisso）は、約3日間水に戻し、一晩水気を切って乾かしておく。",
+      "玉ねぎをみじん切りにし、塩漬けイワシは流水で丁寧に塩抜きする。フライパンにイワシと玉ねぎ、たっぷりのオリーブオイルを入れて混ぜ、弱火で50〜60分、イワシが溶け、玉ねぎがしっとりして琥珀色のクリーム状になるまで煮る。",
+      "戻して骨を抜き、皮をつけたまま開いたストッカフィッソ（ラーニョ種）の片側半分に玉ねぎのペーストの一部を広げ、粗塩と挽きたての黒胡椒をふり、小麦粉を薄くまぶす。",
+      "サンドイッチのように二つ折りにして閉じ、幅約6cmに切る。",
+      "魚が並べて入る大きさの鍋を選び、底に残りの玉ねぎペーストの約半分を敷く。切り身を縦に隣り合わせにぎっしり並べる。",
+      "残りの玉ねぎをのせ、再び小麦粉、粗塩ひとつまみ、黒胡椒、グラーナ・パダーノ（Grana Padano）をふり、牛乳を全体に注ぐ。",
+      "オリーブオイルを糸状に注ぎ、魚が完全に隠れるまで入れる。",
+      "弱火で4〜5時間、ごく静かに「ピパーレ（pipare：ぽこぽこと煮える）」状態で、できるだけ触らずに煮る。蒸気が逃げるよう蓋は少しずらしてもよい。",
+      "5時間後、身がやわらかく白く、崩れすぎない状態になったら、刻んだパセリを加えて混ぜ、伝統通りポレンタの薄切りを添えて供する。"
+    ],
+    "notes_alt": [
+      "伝統的にはポレンタ（polenta）の薄切りを添えて食べます。",
+      "ストッカフィッソは干しダラで、塩漬けのバッカラとは異なります（ヴェネトでは両方を「baccalà」と呼びます）。"
+    ],
+    "image_key": "recipes/baccala-alla-vicentina.webp",
+    "image_source": "images/ricette-giallozafferano-it-baccala-alla-vicentina-html-82cafd0f/1.jpg"
+  },
+  {
+    "slug": "bigoli-in-salsa",
+    "title_ja": "ビゴリ・イン・サルサ（玉ねぎとアンチョビのソース）",
+    "title_it": "Bigoli in salsa",
+    "region": "ヴェネト（Veneto）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Bigoli-in-salsa.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I bigoli in salsa sono un primo piatto tipico veneto a base di acciughe e cipolle; secondo tradizione venivano consumati nei giorni di magro.",
+    "ingredients": [
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Uova medie",
+        "required": true,
+        "amount_label": "4"
+      },
+      {
+        "name": "Acciughe filetti sott'olio",
+        "required": true,
+        "amount_label": "8"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "45 g"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "玉ねぎの皮をむいて半分に切り、ごく薄切りにする。広い鍋にオリーブオイルと玉ねぎを入れ、色づけないよう弱火でしんなりさせる。乾きすぎる場合は少量の湯を足す。",
+      "アンチョビを流水で洗って塩抜きし、中骨と側骨を取り除いて小さく切る。",
+      "玉ねぎが透き通ったらアンチョビを加え、必要に応じてパスタのゆで汁を足しながらゆっくり完全に溶かし、黒胡椒をふって、なめらかなソースにする。",
+      "生地を作る。小麦粉をふるって山にし、中央にくぼみを作って卵と塩ひとつまみを入れる。少しずつ粉を混ぜ込み、台に取り出して10分以上こね、なめらかにまとめて丸め、ラップで包んで常温で30分休ませる。",
+      "生地を小分けにし、ビゴリ用の押し出し器（torchio）に入れてビゴリを作る。打ち粉をした台に並べてくっつかないようにする。",
+      "たっぷりの塩水でゆで、アルデンテ（al dente）にする。ゆで汁を少量取っておく。",
+      "湯を切ってソースのフライパンに移し、熱いソースとよく和えてソースを吸わせ、すぐ熱々で供する。"
+    ],
+    "notes_alt": [
+      "アンチョビの代わりにイワシ（sarde）を使うこともあります。",
+      "「magro（精進日）」に食べられた料理で、肉を使わないのが伝統です。"
+    ],
+    "image_key": "recipes/bigoli-in-salsa.webp",
+    "image_source": "images/ricette-giallozafferano-it-bigoli-in-salsa-html-d536d6e2/1.jpg"
+  },
+  {
+    "slug": "fegato-alla-veneziana",
+    "title_ja": "フェガート・アッラ・ヴェネツィアーナ（ヴェネツィア風仔牛レバーと玉ねぎ）",
+    "title_it": "Fegato alla veneziana",
+    "region": "ヴェネト（Veneto）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Fegato-alla-veneziana.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il fegato alla veneziana è un tradizionale secondo di carne arricchito con le cipolle, ottimo da accompagnare con della polenta.",
+    "ingredients": [
+      {
+        "name": "Fegato di vitello",
+        "required": true,
+        "amount_label": "600 g"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Alloro",
+        "required": true,
+        "amount_label": "1 foglia"
+      },
+      {
+        "name": "Vino bianco secco",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "玉ねぎの皮をむき、厚さ約5mmの輪切りにする。",
+      "フライパンにオリーブオイルとローリエ（alloro）1枚を入れて温め、玉ねぎを加えて弱火で15分、色づけずにしんなりと蒸し煮（appassire）にする。",
+      "その間にレバー（fegato）の薄皮と筋を取り除き、幅約2cmの細切りにする。",
+      "玉ねぎがしんなりしたらレバーを加えて火を強め、2分ほど混ぜながら炒める。",
+      "白ワインを注いで煮立たせ、塩・こしょうをして、さらに数分火を通す。",
+      "火を止めてバターを加え、よく混ぜて溶かし込み、クリーミーに仕上げる。ポレンタ（polenta）を添えて供する。"
+    ],
+    "notes_alt": [
+      "ポレンタを添えて食べるのが定番です。"
+    ],
+    "image_key": "recipes/fegato-alla-veneziana.webp",
+    "image_source": "images/ricette-giallozafferano-it-fegato-alla-veneziana-html-7930d0fb/1.jpg"
+  },
+  {
+    "slug": "risi-e-bisi",
+    "title_ja": "リージ・エ・ビージ（グリーンピースのリゾット）",
+    "title_it": "Risi e bisi",
+    "region": "ヴェネト（Veneto）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Risi-e-bisi.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Classica ricetta veneta a base di riso e piselli, da preparare nella stagione dei piselli freschi con i baccelli e il frutto.",
+    "ingredients": [
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Riso vialone nano",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Brodo vegetale",
+        "required": true,
+        "amount_label": "1300 ml"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pisellini",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pancetta",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Grana Padano DOP da grattugiare",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": true,
+        "amount_label": "30 g"
+      }
+    ],
+    "steps_ja": [
+      "軽い野菜のブロード（brodo vegetale）を作って冷ます。グリーンピースをさやから外し、さやは取っておく。",
+      "さやをよく洗って水気を切り、ブロードの鍋に入れ、蓋をして、再沸騰後60分中火で煮る。",
+      "火を止め、さやをブロードごとハンドミキサーでピュレ状にする。目の細かいこし器でヘラで押しこして、繊維を除き、汁をすべて集めて温かく保つ。",
+      "大きな鍋にバターの半量を溶かし、みじん切りの玉ねぎを10〜15分、弱火で黄金色になるまで炒め、パンチェッタ（pancetta）のみじん切りとパセリを加える。",
+      "数分なじませてグリーンピースを加え、オイル大さじ1を入れ、ブロードか湯をお玉2杯注いで5分煮る。",
+      "さやのブロードを加え、塩と胡椒で調えて沸騰させ、米（riso）を入れる。木べらで混ぜながらアルデンテ（al dente）に煮る。仕上がりはスープのようにゆるく、ただし水っぽすぎない状態にする。",
+      "火を止め、残りのバターとすりおろしたチーズでマンテカーレ（mantecare）する。好みでパセリを追加して熱いうちに供する。"
+    ],
+    "notes_alt": [
+      "米はヴィアローネ・ナーノ（vialone nano）を使う。"
+    ],
+    "image_key": "recipes/risi-e-bisi.webp",
+    "image_source": "images/ricette-giallozafferano-it-risi-e-bisi-html-8c66113b/1.jpg"
+  },
+  {
+    "slug": "sarde-in-saor",
+    "title_ja": "サルデ・イン・サオール",
+    "title_it": "Sarde in saor",
+    "region": "ヴェネト（Veneto）",
+    "category": "antipasto",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Sarde-in-saor.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Le sarde in saor sono un antipasto tipico della cucina veneziana: sarde fritte servite in un condimento deciso a base di cipolle.",
+    "ingredients": [
+      {
+        "name": "Sarde",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "1,5 kg"
+      },
+      {
+        "name": "Aceto di vino bianco",
+        "required": true,
+        "amount_label": "110 g"
+      },
+      {
+        "name": "Alloro",
+        "required": true,
+        "amount_label": "2 foglie"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pinoli",
+        "required": true,
+        "amount_label": "25 g"
+      },
+      {
+        "name": "Uva passa",
+        "required": true,
+        "amount_label": "25 g"
+      },
+      {
+        "name": "Olio di semi di girasole",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Farina",
+        "required": true,
+        "amount_label": "00 q.b."
+      },
+      {
+        "name": "Olio di semi di girasole",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "イワシ（sarde）は頭を落とし、腹を開いてはらわたを除き、縁をハサミで整えて流水で洗う。身は開ききらず、丸ごとの形を保つ。",
+      "鍋に揚げ油をたっぷり入れて熱し、その間にイワシに小麦粉をまぶしてバットに並べる。",
+      "油が約175℃になったら、イワシを少しずつ入れ、数分間きつね色になるまで揚げる。",
+      "キッチンペーパーを敷いたバットにあげて油をきり、塩をふって冷ます。",
+      "玉ねぎ（cipolla）の皮をむいて薄切りにする。",
+      "鍋に種子油を熱して玉ねぎを入れ、ワインビネガー（aceto di vino）、レーズン（uvetta）、松の実（pinoli）、ローリエ（alloro）を加える。塩・胡椒をし、蓋をして約20分、玉ねぎがやわらかくなるまで煮る。",
+      "耐熱容器にサオール（saor＝甘酸っぱい玉ねぎの漬け汁）を一層敷き、揚げイワシの一部をのせ、さらにサオールで覆う。これを繰り返し、最後の層はサオールにする。",
+      "ラップをかけて冷蔵庫で休ませる。ポレンタ（polenta）を添えて供する。"
+    ],
+    "notes_alt": [
+      "ポレンタを添えて供するのが一般的。",
+      "一晩以上冷蔵庫で休ませると味がなじむ。"
+    ],
+    "image_key": "recipes/sarde-in-saor.webp",
+    "image_source": "images/ricette-giallozafferano-it-sarde-in-saor-html-4fb3c8e6/1.jpg"
+  },
+  {
+    "slug": "tiramisu",
+    "title_ja": "ティラミス",
+    "title_it": "Tiramisù",
+    "region": "ヴェネト（Veneto）",
+    "category": "dolce",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Tiramisu.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il tiramisù classico è il dolce al cucchiaio italiano più amato al mondo, con crema al mascarpone e savoiardi inzuppati nel caffè.",
+    "ingredients": [
+      {
+        "name": "Mascarpone",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "8"
+      },
+      {
+        "name": "Savoiardi",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Zucchero",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Caffè",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Cacao amaro in polvere",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "モカでコーヒー（caffè）を淹れ、底の浅い広い器で冷ます。",
+      "卵を卵黄と卵白に分ける。卵白が泡立つよう、卵黄が少しも混ざらないようにする。",
+      "ボウルに卵黄（約120g）と砂糖（zucchero）の半量（100g）を入れ、ハンドミキサーで白くふんわりするまで混ぜる。",
+      "ミキサーを回したままマスカルポーネ（mascarpone）を少しずつ加え、濃くしっかりしたクリームにして取っておく。",
+      "ミキサーをよく洗い、卵白（約360g）に残りの砂糖を加え、しっかりとしたメレンゲ（neve）に泡立てる。",
+      "メレンゲ1さじをマスカルポーネのクリームに混ぜてゆるめ、残りを一度に加え、ゴムべらで下から上へ、そっと混ぜる。",
+      "ガラスの耐熱皿（35×25cm）の底にクリームを大さじ1杯広げる。",
+      "サヴォイアルディ（savoiardi）を冷めたコーヒーに片面ずつ短くくぐらせ、同じ向きに並べて第1層にする。",
+      "クリームの半量で覆い、広げる。その上にコーヒーにくぐらせたサヴォイアルディをもう一層並べ、残りのクリームで覆って表面をならす。",
+      "無糖ココア（cacao amaro）をふり、冷蔵庫で2時間ほど冷やし固める。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/tiramisu.webp",
+    "image_source": "images/ricette-giallozafferano-it-tiramisu-html-5415302c/1.jpg"
+  }
+]

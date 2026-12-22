@@ -1,0 +1,409 @@
+[
+  {
+    "slug": "farinata-di-ceci",
+    "title_ja": "ファリナータ（ひよこ豆粉のクレープ焼き）",
+    "title_it": "Farinata di ceci",
+    "region": "リグーリア（Liguria）",
+    "category": "antipasto",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Farinata-di-ceci.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La farinata di ceci è un tipico street food ligure a base di farina di ceci, ottima da gustare da sola o con formaggi e salumi.",
+    "ingredients": [
+      {
+        "name": "Farina di ceci",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "900 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "Pepe nero",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "70 g"
+      }
+    ],
+    "steps_ja": [
+      "大きなボウルにひよこ豆粉（farina di ceci）と水を入れ、手動の泡立て器でよく混ぜてなめらかな生地にする。",
+      "ボウルに蓋をして、室温で少なくとも6時間、できれば一晩休ませる（10時間を超える場合は冷蔵庫へ）。",
+      "休ませたら、表面に浮いた泡を網じゃくしで取り除き、底に沈んだ粉をもう一度泡立て器で混ぜ込む。オリーブオイルと塩を加えてよく混ぜる。",
+      "直径32cmのアルミ型にオリーブオイルをたっぷり塗り、生地の3分の1を流し入れる。この分量で同サイズの型3枚分になる。フォークで軽く混ぜてオイルの斑を防ぐ。",
+      "予熱した250℃のオーブン（静置式）の最下段で10分焼き、中段に移してさらに10〜15分、表面がきれいな黄金色になるまで焼く。",
+      "焼き上がりに挽きたての黒胡椒をふり、切り分けてすぐに供する。"
+    ],
+    "notes_alt": [
+      "チーズやサルーミ（生ハムなど）を添えて食べるのもおすすめです。"
+    ],
+    "image_key": "recipes/farinata-di-ceci.webp",
+    "image_source": "images/ricette-giallozafferano-it-farinata-di-ceci-html-11414cb6/1.jpg"
+  },
+  {
+    "slug": "focaccia-col-formaggio-di-recco",
+    "title_ja": "フォカッチャ・コル・フォルマッジョ（レッコ風チーズのフォカッチャ）",
+    "title_it": "Focaccia col formaggio (di Recco)",
+    "region": "リグーリア（Liguria）",
+    "category": "lievitato",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Focaccia-col-formaggio.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La focaccia col formaggio è una specialità ligure nata a Recco: è una focaccia sottile ripiena di crescenza.",
+    "ingredients": [
+      {
+        "name": "Farina Manitoba",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "420 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "16 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "Crescenza",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva circa",
+        "required": true,
+        "amount_label": "20 g"
+      }
+    ],
+    "steps_ja": [
+      "スタンドミキサーのフックに、強力粉（farina Manitoba）、室温の水、塩、オリーブオイルを入れ、低速で4〜5分こねる。生地がまとまったら、やや速度を上げて（高速にはしない）さらに4〜5分こね、なめらかで均一な生地にする。",
+      "作業台に取り出し、軽く打ち粉をして平らにのばし、左右から交互に内側へ折りたたむ。ラップで包み、室温で20分休ませる。",
+      "生地を4つに分割する（300g×2、350g×2）。丸めて（pirlare）底をつまんで閉じ、間隔をあけて天板に並べ、ラップをして冷蔵庫で約1時間休ませる。その後室温に10分戻す。",
+      "大きいほうの生地（350g）を打ち粉をした台で麺棒でのばす。30×40cmの型より大きい長方形で、厚さ約1mmの均一な薄さにする。のばしている間に縮むときは少し休ませる。",
+      "型にオリーブオイル10gを塗って生地を敷き、縁をはみ出させる。クレシェンツァ（crescenza）約400gを一口大にちぎり、数cmずつあけて並べ、刷毛でオイルを数滴たらす。",
+      "小さいほうの生地（300g）を、ベールのように薄く、型より大きくのばす。手の甲で支えながら持ち上げ、破れないようにかぶせる。縁をしっかり押さえて閉じる。",
+      "指でつまんで1列につき3か所ほど穴をあけ（焼成中に気泡ができないようにする）、水・塩ひとつまみ・オイル少々で作った塩水を刷毛で塗る。麺棒を縁に転がして余分な生地を切り落とし、縁を軽く押さえて閉じる。",
+      "予熱した250℃のオーブン（静置式）で約7〜8分焼く。もう1枚も同様に作って焼き、切り分けて供する。"
+    ],
+    "notes_alt": [
+      "表面に塗るのは、オイルを数滴たらす方法でも、塩水を塗る方法でもよい。家庭用オーブンには塩水を塗る方法がおすすめとされています。"
+    ],
+    "image_key": "recipes/focaccia-col-formaggio-di-recco.webp",
+    "image_source": "images/ricette-giallozafferano-it-focaccia-col-formaggio-html-6a8b0713/1.jpg"
+  },
+  {
+    "slug": "minestrone-alla-genovese",
+    "title_ja": "ミネストローネ・アッラ・ジェノヴェーゼ（ジェノヴァ風野菜スープ）",
+    "title_it": "Minestrone alla genovese",
+    "region": "リグーリア（Liguria）",
+    "category": "zuppa",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Minestrone-alla-genovese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il minestrone alla genovese è una tipica ricetta ligure: un gustoso minestrone di verdure arricchito con pesto di basilico.",
+    "ingredients": [
+      {
+        "name": "Ditalini",
+        "required": true,
+        "amount_label": "180 g"
+      },
+      {
+        "name": "Fagioli borlotti",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Fagiolini",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Zucchine grande",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Patate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Bietole cespo",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1 costa"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "1/2"
+      },
+      {
+        "name": "Pomodorini",
+        "required": true,
+        "amount_label": "6"
+      },
+      {
+        "name": "Pesto alla Genovese",
+        "required": true,
+        "amount_label": "2 cucchiai"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Brodo vegetale",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "野菜のブロード（brodo vegetale）を用意する。セロリ、にんじん、玉ねぎをブリュノワーズ（brunoise）に切り、ズッキーニとじゃがいもは1cm角に、ミニトマトは半分に切る。いんげんは菱形に、生のボルロッティ豆は莢から出し、ビエトラ（bietola）は粗い短冊に切る。",
+      "鍋にオイルを熱し、玉ねぎ・にんじん・セロリを入れ、つぶしたにんにくも加えて数分蒸し煮にする。",
+      "じゃがいも、豆、ズッキーニ、いんげんを順に加え、塩・こしょうをして、さらに2分ほど混ぜながら煮る。",
+      "ミニトマトとビエトラを加え、ブロードをかぶるまで注ぎ、蓋をして弱火で約30分煮る。",
+      "にんにくを取り除いてパスタ（ditalini）を入れ、必要ならブロードを足し、蓋をしてパスタが煮えるまで煮る。塩・こしょうで味を調える。",
+      "器に盛って、ジェノヴェーゼ・ペスト（pesto）をたっぷり1杯のせ、バジルの葉を飾り、生のオイルを回しかける。"
+    ],
+    "notes_alt": [
+      "ペストは火から下ろしてから加えると風味が保たれます。"
+    ],
+    "image_key": "recipes/minestrone-alla-genovese.webp",
+    "image_source": "images/ricette-giallozafferano-it-minestrone-alla-genovese-html-004a4543/1.jpg"
+  },
+  {
+    "slug": "pansoti",
+    "title_ja": "パンソッティ（リグーリアの三角詰め物パスタ クルミソース）",
+    "title_it": "Pansoti",
+    "region": "リグーリア（Liguria）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Pansoti.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I pansoti sono una pasta ripiena tipica ligure, conditi prevalentemente con salsa alle noci. Il ripieno di erbe può variare.",
+    "ingredients": [
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Uova medie",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "1 pizzico"
+      },
+      {
+        "name": "Erbette",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Prescinseua",
+        "required": true,
+        "amount_label": "180 g"
+      },
+      {
+        "name": "Uova medio",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Maggiorana",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "1 pizzico"
+      },
+      {
+        "name": "Noce moscata",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Noci",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Pane raffermo",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "75 g"
+      },
+      {
+        "name": "Latte intero",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Maggiorana",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "クルミソース（salsa di noci）を作る。固いパンの皮を取り、白い中身を粗くちぎって牛乳に浸し、手でつぶして吸わせ、クリーミーで粒の残る状態にして取っておく。",
+      "にんにくの芯を取り、すり鉢（mortaio）でクリーム状につぶす。殻を取ったクルミ200gを加えて均一になるまでつぶし、パンを加えてさらに練る。マヨラナの葉、オイルを少しずつ加え、パルミジャーノを加えて練り、塩ひとつまみで調える。クリーミーで少し粒の残る固さにし、使うまで取っておく。",
+      "生パスタを作る。台に小麦粉をのせて中央にくぼみを作り、卵と塩ひとつまみを入れて手でこねはじめる。卵が吸われたら白ワインを加え、少し混ぜてから、水を少しずつ加えながらこねる（粉の吸い具合で水の量を加減する）。数分力強くこねて、布巾やボウルをかぶせて室温で約30分休ませる。",
+      "詰め物（ripieno）を作る。伝統的には、季節ごとに摘む野草の混合（リグーリア方言でプレボッジョン）を使う。野草（またはボリッジとビエトラ）の硬い茎を切って洗い、3〜4分ゆでて氷水に取り、色を保つ。水気をよく絞って細かく刻む。",
+      "ボウルに刻んだ葉野菜、プレシンセーア（prescinseua）、すりおろしたパルミジャーノ、卵、すりおろしたナツメグ、生のマヨラナ、塩ひとつまみを入れて混ぜる。",
+      "生地をパスタマシンで薄い帯状にのばし、刃の滑らかなパスタカッターで一辺8〜10cmの正方形に切る。中央に詰め物を小さじ1のせ、縁に水を軽く塗って三角に折り、先端を折り返して両端を合わせて閉じ、トルテッロのような形にする。",
+      "沸騰湯に塩を入れ、約7分ゆでる。クルミソースをゆで汁で少しのばし、湯切りしたパンソッティをソースのボウルに直接入れて混ぜる。生のマヨラナを飾って供する。"
+    ],
+    "notes_alt": [
+      "詰め物のプレシンセーアは牛のリコッタで代えられることがあります。",
+      "野草のミックスの代わりにボリッジとビエトラを使う方法もあります。"
+    ],
+    "image_key": "recipes/pansoti.webp",
+    "image_source": "images/ricette-giallozafferano-it-pansoti-html-b7f1732a/1.jpg"
+  },
+  {
+    "slug": "pesto-alla-genovese",
+    "title_ja": "ペスト・アッラ・ジェノヴェーゼ",
+    "title_it": "Pesto alla genovese",
+    "region": "リグーリア（Liguria）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Pesto-alla-Genovese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il pesto alla genovese è un tradizionale condimento ligure a base di basilico, pinoli, Parmigiano, Pecorino, aglio e olio.",
+    "ingredients": [
+      {
+        "name": "Basilico Genovese DOP",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva Ligure DOP",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Pecorino sardo",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Pinoli",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "2 spicchi"
+      },
+      {
+        "name": "Sale grosso",
+        "required": true,
+        "amount_label": "3 g"
+      }
+    ],
+    "steps_ja": [
+      "バジルの葉を枝から外してざるに入れ、冷たい流水で軽くすすぐ。布巾にのせてやさしく押さえるように水気を拭き、葉のくぼみの水まで完全に乾かす。",
+      "大理石のすり鉢（mortaio）に、芯を除いて半分に切ったにんにくを入れ、木のすりこぎでクリーム状につぶす。",
+      "松の実（pinoli）を加え、同じようにペースト状につぶす。",
+      "バジルの葉と粗塩を加え、まず叩きつぶすように、次に回転させるようにすりこぎを動かす。内側に付いた材料はスプーンで集めて均一にする。",
+      "クリーム状でなめらかになったら、小さく切ったペコリーノ・サルド（Pecorino）を加えて同様につぶし込み、続けてパルミジャーノ・レッジャーノ（stravecchio）も加えて混ぜる。",
+      "すべてが一体になったらオイルを注ぎ、すりこぎを数回まわして仕上げる。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/pesto-alla-genovese.webp",
+    "image_source": "images/ricette-giallozafferano-it-pesto-alla-genovese-html-7d421691/1.jpg"
+  }
+]

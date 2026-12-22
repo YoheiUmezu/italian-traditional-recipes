@@ -34,6 +34,20 @@ export function splitIngredientLine(line) {
   return { name: s, amount_label: 'q.b.' };
 }
 
+
+const TRAIL_UNITS = "g|gr|kg|mg|ml|cl|l|dl|cucchiai|cucchiaio|cucchiaini|cucchiaino|spicchi|spicchio|fette|fetta|foglie|foglia|rametti|rametto|teste|testa|pizzico|pizzichi|mazzetto|costa|coste|bustina|bustine|filetti|ciuffi|ciuffo|bicchiere|bicchieri|q\\.?\\s?b\\.?";
+const TRAIL_RE = new RegExp(`\\s+((?:\\d+(?:[.,/]\\d+)?|\\d+\\s*[½¼¾]|[½¼¾])(?:\\s*(?:${TRAIL_UNITS}))?|q\\.?\\s?b\\.|un pizzico|una presa)\\s*$`, 'i');
+/** GialloZafferano JSON-LD lists the amount AFTER the name ("Abbacchio 450 g"). */
+export function splitTrailingAmount(line) {
+  let s = clean(String(line).replace(/&frac12;/g, ' 1/2').replace(/&frac14;/g, ' 1/4').replace(/&frac34;/g, ' 3/4'));
+  const m = s.match(TRAIL_RE);
+  if (!m) return null;
+  const name = s.slice(0, m.index).replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  if (!name) return null;
+  const amount = m[1].trim();
+  return { name, amount_label: /^q\.?\s?b\.?$/i.test(amount) ? 'q.b.' : amount };
+}
+
 export function slugify(title) {
   return clean(title).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
@@ -79,7 +93,7 @@ export function extractRecipeFromHtml(html, { url = '', source_name = '', source
     source_name,
     source_tier,
     text_it: description,
-    ingredients: ingredientLines.map((l) => ({ ...splitIngredientLine(l), required: true })),
+    ingredients: ingredientLines.map((l) => ({ ...(splitTrailingAmount(l) ?? splitIngredientLine(l)), required: true })),
     steps_it: steps,
     steps_ja: [],
     notes_alt: [],

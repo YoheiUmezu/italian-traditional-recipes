@@ -1,0 +1,771 @@
+[
+  {
+    "slug": "acquacotta",
+    "title_ja": "アックアコッタ（トスカーナの貧者のスープ）",
+    "title_it": "Acquacotta",
+    "region": "トスカーナ（Toscana）",
+    "category": "zuppa",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Acquacotta.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "L'acquacotta è una ricetta della tradizione toscana, una minestra povera, semplice e genuina che rievoca antichi sapori.",
+    "ingredients": [
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "700 g"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Pomodori pelati",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "120 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Brodo vegetale",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Basilico",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "4"
+      },
+      {
+        "name": "Pane toscano raffermo",
+        "required": true,
+        "amount_label": "4 fette"
+      },
+      {
+        "name": "Pecorino",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Basilico",
+        "required": false,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "野菜のブロード（brodo vegetale）を作り、温かく保っておく。",
+      "玉ねぎは皮をむいて半分に切り、薄切りにする。セロリはよく洗い、茎も葉も薄切りにする。",
+      "鍋にオリーブオイルを入れて火にかけ、玉ねぎとセロリを加える。水と塩を加え、木べらで混ぜながら水分が完全に飛ぶまで煮る。",
+      "ホールトマト（pelati）を加え、木べらで軽くつぶす。温めたブロードを加えてよく混ぜ、必要に応じて蓋をして時々混ぜながら約40分煮込む。",
+      "油が表面に浮いてきたらバジルの葉を加え、卵を直接割り入れて互いに離して置く。塩で味を調え、蓋をして4〜5分、卵の表面に白い膜が張るまで火を通す。",
+      "個別の器（cocotte）に、手でちぎったトスカーナ地方の固いパンを敷き、すりおろしたペコリーノをのせる。",
+      "スープをお玉で注ぎ、卵が1個ずつ入るようにする。仕上げにオリーブオイルをひとまわしかけ、バジルの葉を飾って供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/acquacotta.webp",
+    "image_source": "images/ricette-giallozafferano-it-acquacotta-html-80f6fe79/1.jpg"
+  },
+  {
+    "slug": "cacciucco-alla-livornese",
+    "title_ja": "カッチュッコ（リヴォルノ風魚介のスープ）",
+    "title_it": "Cacciucco alla livornese",
+    "region": "トスカーナ（Toscana）",
+    "category": "zuppa",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Cacciucco-alla-livornese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il cacciucco alla livornese è una zuppa di pesce della cucina regionale toscana, ricetta tipica della tradizione livornese.",
+    "ingredients": [
+      {
+        "name": "Scorfano",
+        "required": true,
+        "amount_label": "850 g"
+      },
+      {
+        "name": "Coda di rospo",
+        "required": true,
+        "amount_label": "750 g"
+      },
+      {
+        "name": "Polpo",
+        "required": true,
+        "amount_label": "650 g"
+      },
+      {
+        "name": "Calamari",
+        "required": true,
+        "amount_label": "450 g"
+      },
+      {
+        "name": "Scampi",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Seppie",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Cozze",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1 costa"
+      },
+      {
+        "name": "Peperoncino fresco",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Pomodori pelati",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "100 ml"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": true,
+        "amount_label": "5 rametti"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "50 ml"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1 costa"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Pepe nero in grani",
+        "required": true,
+        "amount_label": "5"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": true,
+        "amount_label": "1 mazzetto"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "80 ml"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "2 l"
+      },
+      {
+        "name": "Scorfano scarti",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Scampi scarti",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Coda di rospo scarti",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pane",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      }
+    ],
+    "steps_ja": [
+      "魚介類を下処理する。ムール貝はひげと付着物を除いてたわしでこすり洗いし、蓋をした鍋で強火5分、殻が開くまで加熱して殻から外す（数個は殻付きのままにする）。",
+      "タコは掃除して足を粗く切る。コウイカは頭と足を外して墨袋と軟骨を取り、足と頭を刻む。ヤリイカは軟骨を抜き、外側の皮をむいて細切りにする。",
+      "アンコウは皮をむき、骨に沿って身をおろす。カサゴはウロコを落とし、ヒレを除いて三枚におろし、ピンセットで小骨を抜く。手長エビは尾、脚、殻を外して頭を残す。すべての魚のあら（scarti）は取っておく。",
+      "魚のブロードを作る。玉ねぎ、セロリ、にんにくを刻む。魚のあらを鍋に入れ、刻んだ野菜と粒胡椒を加え、白ワインで風味付け（sfumare）する。水2リットルを注ぎ、沸いたら弱火で40〜50分煮て、アクを取り、漉す。",
+      "大きな鍋に刻んだ玉ねぎ、にんにく、唐辛子をオリーブオイルで炒める。刻んだタコを加えて10分、ヤリイカとコウイカを加えてさらに5分煮る。",
+      "白ワインで風味付けし、塩・胡椒で味を調え、つぶしたホールトマトとブロード250mlを加える。蓋をして弱火で1時間10分煮る。",
+      "アンコウとカサゴの身を加え、手長エビも加えて、ブロード500mlを足し、蓋をして10分煮る。殻をむいたムール貝と殻付きのムール貝を加えて最後の10分煮る。",
+      "パンをスライスし、グリルモードのオーブンで5分トーストする。各スライスににんにくをこすりつけ、刻んだパセリをカッチュッコに加え、トーストしたパンを添えて熱々で供する。"
+    ],
+    "notes_alt": [
+      "「カッチュッコ」は魚種を多く使うのが特徴で、伝統的には「c」の数にちなみ5種類以上の魚介を用いると言われます。"
+    ],
+    "image_key": "recipes/cacciucco-alla-livornese.webp",
+    "image_source": "images/ricette-giallozafferano-it-cacciucco-alla-livornese-html-c1d3c79d/1.jpg"
+  },
+  {
+    "slug": "cantucci",
+    "title_ja": "カントゥッチ（プラート風アーモンドビスケット）",
+    "title_it": "Cantucci",
+    "region": "トスカーナ（Toscana）",
+    "category": "dolce",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Cantucci.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I cantucci (biscotti di Prato) sono i biscotti tipici toscani alle mandorle, ideali con Vin Santo.",
+    "ingredients": [
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Zucchero",
+        "required": true,
+        "amount_label": "180 g"
+      },
+      {
+        "name": "Ammoniaca per dolci",
+        "required": true,
+        "amount_label": "0,5 g"
+      },
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "265 g"
+      },
+      {
+        "name": "Mandorle",
+        "required": true,
+        "amount_label": "110 g"
+      },
+      {
+        "name": "Marsala o altro vino liquoroso",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "Scorza d'arancia",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "1 pizzico"
+      },
+      {
+        "name": "Burro a temperatura ambiente",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Tuorli",
+        "required": true,
+        "amount_label": "1"
+      }
+    ],
+    "steps_ja": [
+      "ボウルに砂糖と卵を入れ、ヘラで泡立てずに結晶を溶かすように混ぜる。",
+      "別のボウルで小麦粉とアンモニア膨張剤（ammoniaca per dolci）を混ぜ、塩ひとつまみを加える。",
+      "粉類を卵と砂糖の生地に加えて混ぜ、やわらかいバターを加える。手でこね、アーモンド、マルサラ（marsala）、無農薬オレンジ半個分のすりおろした皮を加えて全体を均一に混ぜ、ひとまとめにして台に移す。",
+      "打ち粉をして生地を2等分し、それぞれ幅約4cmの細長い棒状（filoncino）にして、間隔をあけてオーブンペーパーを敷いた天板に並べる（平らにする必要はなく、焼成中に自然に広がる）。",
+      "卵黄を溶いて表面に刷毛で塗る。",
+      "予熱した200℃のオーブン（静的）で20分焼き、取り出して数分冷ます。",
+      "斜めに約1.5cm幅に切り、再び天板に並べて、予熱した180℃のオーブンで約15分焼く。取り出して冷まし、ヴィンサント（vin santo）とともに楽しむ。"
+    ],
+    "notes_alt": [
+      "伝統的にはヴィンサントに浸して食べます。",
+      "卵黄が固い場合は少量の水か生クリームでのばしても構いません。"
+    ],
+    "image_key": "recipes/cantucci.webp",
+    "image_source": "images/ricette-giallozafferano-it-cantucci-html-6f1e2cbf/1.jpg"
+  },
+  {
+    "slug": "lampredotto",
+    "title_ja": "ランプレドット（フィレンツェ風牛の第四胃のパニーノ）",
+    "title_it": "Lampredotto",
+    "region": "トスカーナ（Toscana）",
+    "category": "secondo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Lampredotto.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il lampredotto è un famoso street food fiorentino, abomaso di vitello servito in un panino con salsa verde.",
+    "ingredients": [
+      {
+        "name": "Lampredotto",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Pane",
+        "required": true,
+        "amount_label": "8"
+      },
+      {
+        "name": "Salsa verde",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "4 l"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "2 coste"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Pomodori ramati",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "700 g"
+      },
+      {
+        "name": "Concentrato di pomodoro",
+        "required": true,
+        "amount_label": "65 g"
+      },
+      {
+        "name": "Basilico",
+        "required": true,
+        "amount_label": "1 mazzetto"
+      },
+      {
+        "name": "Salvia",
+        "required": true,
+        "amount_label": "1 mazzetto"
+      },
+      {
+        "name": "Menta",
+        "required": true,
+        "amount_label": "1 rametto"
+      },
+      {
+        "name": "Cannella in polvere",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Origano",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale grosso",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "玉ねぎは皮をむいて粗く切り、にんじん2本は皮をむいて端を切り落として、セロリとともに粗く切る。トマトは4等分にする。",
+      "背の高い大きな鍋に野菜、水4リットル、ランプレドット（lampredotto）を入れて火にかける。トマトのパッサータ、濃縮トマト、粗塩、黒胡椒、乾燥オレガノ、シナモンパウダーを加え、バジル・セージ・ミントも加える。",
+      "蓋をして約1時間煮る。アクを取る必要はない。",
+      "1時間たったら、パニーノ（panino）を半分に切り、上半分の中身を少し取り除く。",
+      "煮上がったランプレドットを取り出し、まな板かステンレスのバットの上で、赤身と脂身の部分が混ざるように切る。",
+      "パンの下半分にランプレドットをのせ、塩ひとつまみ、挽きたての黒胡椒、サルサ・ヴェルデ（salsa verde）小さじ1、好みでピリ辛オイルをかける。",
+      "パンの上半分を煮汁に軽く浸してから閉じ、パニーノにして食べる。"
+    ],
+    "notes_alt": [
+      "ピリ辛オイルは好みでかけます。",
+      "煮汁にパンの上半分をくぐらせる食べ方（bagnato）が定番です。"
+    ],
+    "image_key": "recipes/lampredotto.webp",
+    "image_source": "images/ricette-giallozafferano-it-lampredotto-html-a9c1d210/1.jpg"
+  },
+  {
+    "slug": "panzanella",
+    "title_ja": "パンツァネッラ（トスカーナのパンとトマトのサラダ）",
+    "title_it": "Panzanella",
+    "region": "トスカーナ（Toscana）",
+    "category": "antipasto",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Panzanella.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La panzanella è un piatto toscano con pane raffermo, pomodori, cipolle: esistono tante versioni, questa è la classica.",
+    "ingredients": [
+      {
+        "name": "Pane toscano raffermo",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Pomodori ramati maturi",
+        "required": true,
+        "amount_label": "220 g"
+      },
+      {
+        "name": "Cetrioli",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Cipolle rosse",
+        "required": true,
+        "amount_label": "90 g"
+      },
+      {
+        "name": "Basilico",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Aceto di vino bianco",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "トスカーナパン（pane raffermo）をスライスして粗い角切りにし、ボウルに入れて、水とワインビネガーを加える。パンが均一に吸うようによく混ぜ、取っておく。",
+      "トマトを4等分にしてからさらに小さく切る。きゅうりは皮をむいて両端を切り、縦半分にして薄切りにする。赤玉ねぎは半分に切って薄切りにする。",
+      "パンのボウルをもう一度混ぜ、玉ねぎときゅうり、トマトを加えて全体を混ぜる。バジルの葉を手でちぎって加える。",
+      "塩、こしょう、オリーブオイルで味付けし、もう一度混ぜる。供するまで冷蔵庫で冷やしておく。"
+    ],
+    "notes_alt": [
+      "本場ではきゅうりを入れない流派もあり、具材にはさまざまなバリエーションがあります。"
+    ],
+    "image_key": "recipes/panzanella.webp",
+    "image_source": "images/ricette-giallozafferano-it-panzanella-html-2a9c5ef0/1.jpg"
+  },
+  {
+    "slug": "peposo",
+    "title_ja": "ペポーゾ（インプルネータ風牛肉の黒胡椒煮込み）",
+    "title_it": "Peposo",
+    "region": "トスカーナ（Toscana）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Peposo.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Piatto tipico toscano, per l'esattezza dell'Impruneta: un secondo di carne simile a uno spezzatino, aromatizzato al pepe nero.",
+    "ingredients": [
+      {
+        "name": "Cappello del prete",
+        "required": true,
+        "amount_label": "1400 g"
+      },
+      {
+        "name": "Vino rosso",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Pepe nero in grani",
+        "required": true,
+        "amount_label": "10"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "4 spicchi"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "黒胡椒の粒をガーゼに包み、タコ糸で口を閉じて小さな包みにする。",
+      "牛肉（cappello del prete）を厚さ約3cmに切り、さらに長さ4cmの短冊に切る。脂は余分でなければ取り除かない。",
+      "できれば鋳鉄の鍋に肉、皮をむいたにんにく、胡椒の包みを入れ、混ぜながら10分以上しっかり焼き付ける。",
+      "赤ワインを注いで蓋をし、弱火で2時間煮る。",
+      "蓋を外して塩を加え、混ぜながらさらに2時間、ときどき混ぜつつ弱火で煮る。",
+      "煮汁が詰まったら胡椒の包みを取り出し、肉の火入れを確かめ、必要なら塩で調えて供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/peposo.webp",
+    "image_source": "images/ricette-giallozafferano-it-peposo-html-d90efefa/1.jpg"
+  },
+  {
+    "slug": "pici-all-aglione",
+    "title_ja": "ピチ・アッラリオーネ",
+    "title_it": "Pici all'aglione",
+    "region": "トスカーナ（Toscana）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Pici-all-aglione.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Primo piatto tipico della Toscana, realizzato con l'aglione della Val di Chiana, molto diverso dall'aglio comune.",
+    "ingredients": [
+      {
+        "name": "Farina 1",
+        "required": true,
+        "amount_label": "525 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "1 pizzico"
+      },
+      {
+        "name": "Acqua leggermente tiepida",
+        "required": true,
+        "amount_label": "270 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "1 cucchiaio"
+      },
+      {
+        "name": "Aglione",
+        "required": true,
+        "amount_label": "3 spicchi"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Basilico",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "ボウルに小麦粉と塩を入れ、木べらで混ぜながら水とオイルを注ぎ、残りの水も加えて吸わせる。",
+      "台に移して手首を使い、生地を押し出すようにしっかりこね、なめらかな塊にする。ボウルをかぶせて10分休ませ、再度こねてさらに30分休ませる。",
+      "アリオーネ（aglione）の房を外して皮をむき、ごく細かく刻むかすりおろす。",
+      "大きめのフライパンにオイルを少し熱し、すりおろしたにんにくを入れて弱火で数分香りを出し、火を強めて白ワインを注ぎアルコールを飛ばす。",
+      "パッサータを加えて混ぜ、蓋をして弱火で約15分煮る。",
+      "休ませた生地をスケッパー（tarocco）で小さく切り、台の上で外側へ軽く圧をかけながら転がして、茹でると膨らむことを見越して細長くのばし、ピチ（pici）を作る。",
+      "たっぷりの沸騰した塩湯に入れて2〜3分茹で、ソースに塩を加え、バジルをたっぷり入れて混ぜる。",
+      "ピチを湯切りしてソースに移し、お玉1杯の茹で汁を加えて混ぜ、皿に盛ってソースとバジルを添える。"
+    ],
+    "notes_alt": [
+      "アリオーネが手に入らない場合は、通常のにんにくを多めに使うことがある。"
+    ],
+    "image_key": "recipes/pici-all-aglione.webp",
+    "image_source": "images/ricette-giallozafferano-it-pici-all-aglione-html-821d03b2/1.jpg"
+  },
+  {
+    "slug": "ribollita",
+    "title_ja": "リボッリータ",
+    "title_it": "Ribollita",
+    "region": "トスカーナ（Toscana）",
+    "category": "zuppa",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Ribollita.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Zuppa a base di pane raffermo, verdure e legumi, tipica della cucina toscana, piatto invernale.",
+    "ingredients": [
+      {
+        "name": "Fagioli cannellini secchi",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Pane raffermo toscano",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Verza",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Cavolo nero",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Bietole",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Patate",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Pomodori pelati",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Timo fresco",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": false,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "白いんげん豆を一晩冷水に浸す。水を切ってすすぎ、たっぷりの冷たい無塩の水で沸騰させ、1時間茹でる。",
+      "セロリとにんじんを3〜4mmの角切り、玉ねぎとにんにくをみじん切りにする。じゃがいもは2cm角、ちりめんキャベツ（verza）は1〜2cm幅の細切り、ビエトラ（bietola）は小さく、黒キャベツ（cavolo nero）は硬い根元を除いて細切りにする。ホールトマトはフォークでつぶす。",
+      "茹で上がった豆の半量を取り分け、残りを茹で汁ごとハンドミキサーでペースト状にする。",
+      "大きな鍋にオイルを熱し、玉ねぎ、セロリ、にんじん、にんにくを入れ、タイム（pepolino）で香りづけして弱火で約10分、ゆっくり炒める（soffritto）。",
+      "じゃがいもと葉野菜を加え、塩と胡椒をして数分蒸し煮にする。",
+      "トマトと豆のピュレ（brodo di fagioli）を加え、野菜がかぶるよう水を足し、沸騰させて中弱火で45分煮る。",
+      "取り分けた豆を加え、スライスしたトスカーナのパン（pane）を鍋に沈めて蓋をし、室温まで冷ましたら冷蔵庫で2時間、できれば一晩置く。",
+      "鍋を取り出して混ぜ、再び火にかけて沸騰させ、必要なら水で濃度を調える。皿に盛り、生のオイルを回しかけ、胡椒とタイムを添えて熱いうちに供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/ribollita.webp",
+    "image_source": "images/ricette-giallozafferano-it-ribollita-html-6ca5bbe6/1.jpg"
+  }
+]

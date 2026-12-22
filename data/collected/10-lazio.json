@@ -1,0 +1,872 @@
+[
+  {
+    "slug": "abbacchio-a-scottadito",
+    "title_ja": "アッバッキオ・ア・スコッタディート（仔羊のロースト）",
+    "title_it": "Abbacchio a scottadito",
+    "region": "ラツィオ（Lazio）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Abbacchio-A-Scottadito.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "L'abbacchio a scottadito è una ricetta regionale tipica del Lazio: costolette di agnello da latte cotte su piastra rovente.",
+    "ingredients": [
+      {
+        "name": "Abbacchio",
+        "required": true,
+        "amount_label": "450 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "3 cucchiai"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Rosmarino",
+        "required": true,
+        "amount_label": "1 rametto"
+      },
+      {
+        "name": "Limoni",
+        "required": false,
+        "amount_label": "1"
+      }
+    ],
+    "steps_ja": [
+      "仔羊のコステレッテ（costolette）の余分な部分を取り除き、肉叩き（batticarne）で身の部分を軽く叩く。",
+      "耐熱皿に並べ、両面に塩・黒胡椒をふり、オリーブオイルを塗って、みじん切りのにんにくとフレッシュなローズマリーで香りをつける。",
+      "そのまま冷蔵庫で約30分マリネする。",
+      "鋳鉄の板（piastra）を熱し、強火でコステレッテを片面約4分ずつ焼く。",
+      "焼き上がったらすぐ、熱々のうちにレモンのスライスを添えて供する。"
+    ],
+    "notes_alt": [
+      "「スコッタディート」は「指を火傷するほど熱いうちに」の意で、手づかみで熱々を食べるのが本来のスタイルです。",
+      "原文の材料表にはありませんが、手順ではにんにくのみじん切りも使用します。"
+    ],
+    "image_key": "recipes/abbacchio-a-scottadito.webp",
+    "image_source": "images/ricette-giallozafferano-it-abbacchio-a-scottadito-html-ab33c7cb/1.jpg"
+  },
+  {
+    "slug": "carciofi-alla-giudia",
+    "title_ja": "カルチョーフィ・アッラ・ジュディーア（ユダヤ風アーティチョーク揚げ）",
+    "title_it": "Carciofi alla giudia",
+    "region": "ラツィオ（Lazio）",
+    "category": "contorno",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Carciofi-alla-giudia.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I carciofi alla giudia sono tipici della cucina laziale, piatto tipico delle osterie romane.",
+    "ingredients": [
+      {
+        "name": "Carciofi mammole",
+        "required": true,
+        "amount_label": "4"
+      },
+      {
+        "name": "Olio di semi per friggere",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "マンモレ（mammole）種のアーティチョークを掃除する。茎の硬い根元を切り、残った茎の外側の硬い部分を小さなナイフでむく。",
+      "外側の葉を、根元が明るい色の葉になるまで取り除く。",
+      "茎を持って、強すぎない程度にまな板にたたきつけ、葉を開く。手で広げながら、花のように開いたら、残りも同様に仕上げる。",
+      "種子油を、アーティチョークの頭だけが浸る量で鍋に熱し、170℃にする（温度計で確認する）。",
+      "最初のアーティチョークを油に入れる。油はねに注意し、トングで茎を持って押さえながら6〜7分揚げる。形を保つよう、花を底に押し付ける。",
+      "終わりに近づいたら横に倒して茎も揚げ、油を切って、キッチンペーパーを敷いたバットに取り出す。同様にすべて揚げ、最後に塩をふる。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/carciofi-alla-giudia.webp",
+    "image_source": "images/ricette-giallozafferano-it-carciofi-alla-giudia-html-626d7e3f/1.jpg"
+  },
+  {
+    "slug": "carciofi-alla-romana",
+    "title_ja": "カルチョーフィ・アッラ・ロマーナ（ローマ風アーティチョーク煮）",
+    "title_it": "Carciofi alla romana",
+    "region": "ラツィオ（Lazio）",
+    "category": "contorno",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Carciofi-alla-romana.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I carciofi alla romana sono un contorno della cucina romana: le mammole si cuociono in tegame con aglio, prezzemolo e mentuccia.",
+    "ingredients": [
+      {
+        "name": "Carciofi mammole",
+        "required": true,
+        "amount_label": "6"
+      },
+      {
+        "name": "Mentuccia",
+        "required": true,
+        "amount_label": "1 mazzetto"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": true,
+        "amount_label": "1 mazzetto"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "3 spicchi"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "170 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Limoni",
+        "required": true,
+        "amount_label": "1"
+      }
+    ],
+    "steps_ja": [
+      "アーティチョークの外側の葉を、花冠の根元が白く見えるまで外す。根元を小さなナイフで整え、茎の皮をむく。葉の先を切り落とし、外側と茎にレモンをこすりつけて変色を防ぐ。",
+      "アーティチョークを手で広げて詰め物が入るようにし、内側と外側に塩をふる。",
+      "メンタ・ロマーナ（mentuccia）とパセリを大きな束で用意して細かく刻む。にんにくも芽を除いて細かく刻み、ボウルで混ぜる。",
+      "香草のみじん切りをアーティチョークに詰め、やさしく押さえてから花を軽く閉じる。",
+      "厚底の大きな鍋にオリーブオイルをたっぷり熱し、アーティチョークを逆さまにして焼き色をつける。茎もすき間に入れ、火を強めてよく焼き、上部が色づいたら横に倒し、全面をトングで返しながら焼く。",
+      "白ワインを加えてアルコールを飛ばし、半分が浸る程度の熱湯を注ぐ。沸騰させたら火を弱め、蓋をして約30分煮る。",
+      "水で濡らしてしぼった紙（carta）を鍋の上にかけ、蓋をするとより早く火が通り水分が保たれる。約20分たったら紙を外し、蓋をしてさらに10分、煮汁を煮詰めるなら蓋を外して調整する。",
+      "煮汁をかけて供する。"
+    ],
+    "notes_alt": [
+      "やわらかめが好みなら、煮込み時間を10分ほど延ばします。",
+      "紙をのせるのは、早く火が通り水分を保つための家庭の知恵です。"
+    ],
+    "image_key": "recipes/carciofi-alla-romana.webp",
+    "image_source": "images/ricette-giallozafferano-it-carciofi-alla-romana-html-c97d50eb/1.jpg"
+  },
+  {
+    "slug": "coda-alla-vaccinara",
+    "title_ja": "コーダ・アッラ・ヴァッチナーラ（牛テールのトマト煮込み）",
+    "title_it": "Coda alla vaccinara",
+    "region": "ラツィオ（Lazio）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Coda-alla-vaccinara.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La coda alla vaccinara è uno squisito secondo piatto della cucina romana povera, una ricetta tradizionale.",
+    "ingredients": [
+      {
+        "name": "Coda di vitellone",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Pomodori pelati",
+        "required": true,
+        "amount_label": "2,5 kg"
+      },
+      {
+        "name": "Grasso di prosciutto crudo",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "2 spicchi"
+      },
+      {
+        "name": "Chiodi di garofano",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero in grani",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pangrattato",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sedano bianco",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Pinoli",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Uvetta",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Cioccolato fondente",
+        "required": true,
+        "amount_label": "30 g"
+      }
+    ],
+    "steps_ja": [
+      "牛テール（coda）を関節に沿って包丁で切り分け、長さ5〜8cmほどのぶつ切りにする。",
+      "鍋に生ハムの脂身（grasso di prosciutto crudo）とオリーブオイルを入れてソフリット（soffritto）にし、牛テールを加える。塩をふり、にんにくと刻んだ玉ねぎを入れて香りをつけ、クローブ（chiodi di garofano）を加える。",
+      "白ワインを注いで煮立たせ（sfumare）、蓋をして強火で10分煮る。",
+      "ホールトマト（pelati）を加え、必要ならひたひたになるまで水を足してよく混ぜ、蓋をして強火で2〜3時間煮る。ときどき混ぜ、煮詰まりすぎたら水を足す。",
+      "その間にセロリのソースを作る。レーズンを冷水に浸けておく。セロリは葉を落として小さく切り、外側の筋を取り除いて、沸騰した湯で10〜15分ゆでて柔らかくする。",
+      "ゆでたセロリを少量のゆで汁とともにハンドブレンダーでなめらかにし、すりおろしたビターチョコレート、水気を切ったレーズン、松の実を加える。",
+      "鍋のソースをお玉1杯分加えて混ぜ、このセロリのソースを煮込み鍋に戻して仕上げの煮込みを続ける。肉が柔らかく、ほろほろに崩れない程度になれば出来上がり。",
+      "塩で味を調え、フライパンで焦がさないようにトーストしたパン粉（pangrattato）を添えて供する。"
+    ],
+    "notes_alt": [
+      "セロリのソースは煮込みの途中で加えるのが本来のローマ流で、甘み・苦み・酸味のコントラストが特徴です。",
+      "パン粉のトーストは盛り付け用の添えものとして出します。"
+    ],
+    "image_key": "recipes/coda-alla-vaccinara.webp",
+    "image_source": "images/ricette-giallozafferano-it-coda-alla-vaccinara-html-65e325a6/1.jpg"
+  },
+  {
+    "slug": "pasta-alla-gricia",
+    "title_ja": "パスタ・アッラ・グリーチャ",
+    "title_it": "Pasta alla gricia",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Pasta-alla-gricia.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Tipico primo piatto della cucina laziale a base di guanciale e Pecorino.",
+    "ingredients": [
+      {
+        "name": "Rigatoni",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Guanciale",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Pecorino Romano DOP da grattugiare",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "グアンチャーレ（guanciale）を厚さ約5mmにスライスし、皮（cotenna）を除いて短冊切りにする。",
+      "塩を加えた湯を沸かす。よく熱したフライパンにグアンチャーレを入れ、中強火で約10分、焦がさないようよく混ぜながら炒める。",
+      "うっすら色づいたらグアンチャーレを取り出して取り分け、脂はフライパンに残す。",
+      "リガトーニ（rigatoni）を表示時間より2〜3分短く茹でる。ペコリーノは目の細かいおろし金ですりおろしておく。",
+      "グアンチャーレの脂が熱いフライパンにパスタの茹で汁をお玉1杯入れ、回して乳化（emulsione）させる。",
+      "茹でたリガトーニをフライパンに移し、混ぜながら炒め煮にして、デンプンと脂でとろみをつけアルデンテ（al dente）に仕上げる。",
+      "火を止め、ペコリーノを雨のように振り入れ、熱い茹で汁を少量加えて手早く混ぜ、流れるようなクリーム状にする。",
+      "取り分けたグアンチャーレを戻して軽く混ぜ、すぐに盛り付けて黒胡椒を挽きかける。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/pasta-alla-gricia.webp",
+    "image_source": "images/ricette-giallozafferano-it-pasta-alla-gricia-html-2ccf6201/1.jpg"
+  },
+  {
+    "slug": "pasta-e-ceci",
+    "title_ja": "パスタ・エ・チェーチ（ひよこ豆のパスタ）",
+    "title_it": "Pasta e ceci",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "authenticity_score": 3,
+    "source_url": "https://ricette.giallozafferano.it/Pasta-e-ceci.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Pasta e ceci fatta in casa: ricetta tradizionale saporita, con soffritto, pancetta e rosmarino.",
+    "ingredients": [
+      {
+        "name": "Pipe Rigate",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Ceci precotti",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Pancetta affumicata",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1 costa"
+      },
+      {
+        "name": "Concentrato di pomodoro",
+        "required": true,
+        "amount_label": "1 cucchiaino"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Rosmarino",
+        "required": true,
+        "amount_label": "1 rametto"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "1 pizzico"
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "にんじん、玉ねぎ、セロリをみじん切りにして、ソフリット（soffritto）用に準備する。パンチェッタ（pancetta）は皮を外して取り置き、残りを短冊切りにする。ローズマリーも刻む。",
+      "鍋にオイルを熱して野菜を炒め、数分したら皮を加え、パンチェッタとローズマリーを入れてしっかり色づける。",
+      "白ワインを注いでアルコールを完全に飛ばし、塩と胡椒をする。",
+      "下茹でしたひよこ豆（ceci）とトマトパッサータを加えて混ぜ、約15分煮る。",
+      "その間に塩を入れた湯を沸かし、パイプ型のパスタ（pipe rigate）をかなりアルデンテ（al dente）に茹でる。",
+      "ソースにトマトペースト（concentrato di pomodoro）を加え、茹で汁をお玉1杯加えてのばす。",
+      "パンチェッタの皮を取り除き、豆の約3分の1をボウルに取ってハンドミキサーでクリーム状にし、鍋に戻して混ぜ合わせる。",
+      "パスタをソースに移し、必要なら熱湯を足しながら鍋で仕上げる。ローズマリーの葉を散らし、胡椒を挽いてすぐに供する。"
+    ],
+    "notes_alt": [
+      "ひよこ豆は乾燥豆を戻して使う場合もある。",
+      "パンチェッタは燻製タイプが使われている。"
+    ],
+    "image_key": "recipes/pasta-e-ceci.webp",
+    "image_source": "images/ricette-giallozafferano-it-pasta-e-ceci-html-2eafde85/1.jpg"
+  },
+  {
+    "slug": "saltimbocca-alla-romana",
+    "title_ja": "サルティンボッカ・アッラ・ロマーナ",
+    "title_it": "Saltimbocca alla romana",
+    "region": "ラツィオ（Lazio）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Saltimbocca-alla-Romana.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Scopri la ricetta originale dei saltimbocca alla romana: tenere fettine di carne di vitello con prosciutto crudo e salvia, cotte in padella con burro e vino bianco.",
+    "ingredients": [
+      {
+        "name": "Noce di vitello",
+        "required": true,
+        "amount_label": "560 g"
+      },
+      {
+        "name": "Prosciutto crudo",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "Salvia",
+        "required": true,
+        "amount_label": "8 foglie"
+      },
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "50 g"
+      }
+    ],
+    "steps_ja": [
+      "仔牛もも肉（noce di vitello）の薄切りを、厚さ5mmほどになるよう軽く叩いてのばし、やわらかくする。",
+      "それぞれの肉に生ハム（prosciutto crudo）1枚とセージ（salvia）1枚をのせ、楊枝で刺して留める。",
+      "大きめのフッ素加工フライパンにバター（burro）を溶かし、オリーブオイルを加える。",
+      "肉の生ハムをのせていない側だけに小麦粉（farina）をまぶし、余分な粉をはたき落とす。",
+      "生ハムの面を上にして肉をフライパンに並べ、中強火で3分、触らずに焼く。",
+      "焼き色がついたら裏返し、さらに1分焼く。",
+      "白ワイン（vino bianco）を注いでアルコールを飛ばし（sfumare）、火を止める。",
+      "皿に盛り、フライパンの焼き汁をかけ、黒胡椒をひく。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/saltimbocca-alla-romana.webp",
+    "image_source": "images/ricette-giallozafferano-it-saltimbocca-alla-romana-html-cffa7500/1.jpg"
+  },
+  {
+    "slug": "spaghetti-all-amatriciana",
+    "title_ja": "スパゲッティ・アッラ・アマトリチャーナ",
+    "title_it": "Spaghetti all'amatriciana",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-all-Amatriciana.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Spaghetti all'amatriciana, ricetta originale: primo piatto laziale con guanciale, pomodoro e pecorino romano.",
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Pomodori pelati",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Guanciale",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Pecorino Romano DOP",
+        "required": true,
+        "amount_label": "75 g"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Peperoncino fresco",
+        "required": true,
+        "amount_label": "1"
+      }
+    ],
+    "steps_ja": [
+      "パスタ用の湯を沸かし、沸騰したら塩を加える。",
+      "グアンチャーレ（guanciale）は皮を除き、厚さ約1cmにスライスしてから幅5mmほどの短冊に切る。",
+      "鉄またはステンレスのフライパンで、弱火で7〜8分炒める。脂が透明になり、肉がカリッとするまで、焦がさないようよく混ぜる。",
+      "脂が溶けたら白ワイン（vino bianco）を加えて火を強め、アルコールを飛ばす（sfumare）。グアンチャーレを取り出して皿に取っておく。",
+      "ペコリーノ・ロマーノ（pecorino romano）をおろす。",
+      "同じフライパンの脂に、種を除いた唐辛子（peperoncino）を丸ごと入れ、手でほぐしたホールトマト（pomodori pelati）を加える。中火で約10分煮て、塩で味を調える。",
+      "スパゲッティを入れてアルデンテ（al dente）に茹でる。ソースから唐辛子を取り除き、グアンチャーレを戻して混ぜる。",
+      "茹で上がったスパゲッティをソースのフライパンに移し、手早く和える。少し煮汁で火を入れたい場合は茹で汁を少量加える。仕上げにペコリーノ・ロマーノをふる。"
+    ],
+    "notes_alt": [
+      "ブカティーニ（bucatini）で作ってもよい。"
+    ],
+    "image_key": "recipes/spaghetti-all-amatriciana.webp",
+    "image_source": "images/ricette-giallozafferano-it-spaghetti-all-amatriciana-html-595554f3/1.jpg"
+  },
+  {
+    "slug": "spaghetti-alla-carbonara",
+    "title_ja": "スパゲッティ・アッラ・カルボナーラ",
+    "title_it": "Spaghetti alla carbonara",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-alla-Carbonara.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Carbonara: ricetta originale romana, cremosa, con tuorli, guanciale croccante, pecorino e pepe.",
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Guanciale",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Tuorli",
+        "required": true,
+        "amount_label": "6"
+      },
+      {
+        "name": "Pecorino Romano DOP",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "パスタ用の塩を入れた湯を火にかける。",
+      "グアンチャーレ（guanciale）の皮を除き、スライスしてから厚さ約1cmの棒状に切る。",
+      "フッ素加工のフライパンにグアンチャーレを入れ、中強火で約10分炒める。焦がすと香りが強くなりすぎるので注意する。",
+      "その間にスパゲッティを沸騰した湯に入れ、アルデンテ（al dente）に茹でる。",
+      "ボウルに卵黄（tuorli）を入れ、ペコリーノ（pecorino）と黒胡椒を加え、泡立て器でなめらかなクリーム状に混ぜる。",
+      "グアンチャーレが焼けたら火を止め、玉じゃくしで取り出して別の小皿に取る。フライパンには脂を残す。",
+      "フライパンにパスタの茹で汁をお玉1杯加え、茹で上がったパスタをフライパンに直接移して軽く炒め、味をなじませる。",
+      "火から下ろして卵とペコリーノのクリームを加え、手早く混ぜる。クリーミーに仕上げるため、必要なら茹で汁を少量足す。グアンチャーレを戻してひと混ぜし、ペコリーノと黒胡椒をふってすぐに供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/spaghetti-alla-carbonara.webp",
+    "image_source": "images/ricette-giallozafferano-it-spaghetti-alla-carbonara-html-47722ff0/1.jpg"
+  },
+  {
+    "slug": "spaghetti-cacio-e-pepe",
+    "title_ja": "スパゲッティ・カーチョ・エ・ペペ",
+    "title_it": "Spaghetti cacio e pepe",
+    "region": "ラツィオ（Lazio）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-Cacio-e-Pepe.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Gli spaghetti cacio e pepe sono uno dei capisaldi della cucina romana: pasta, pecorino romano e pepe nero.",
+    "ingredients": [
+      {
+        "name": "Spaghettoni grossi",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Pecorino Romano DOP stagionatura media, da grattugiare",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Pepe nero in grani",
+        "required": true,
+        "amount_label": "5 g"
+      }
+    ],
+    "steps_ja": [
+      "パスタ用の鍋に、いつもの約半量の水を入れて沸かす。デンプンが濃くなる。",
+      "ペコリーノ・ロマーノ（pecorino romano）をおろし、盛りつけ用を少し残してボウルに入れる。",
+      "沸騰したら控えめに塩を加え、スパゲッティを入れる。",
+      "黒胡椒の粒を肉叩きで砕く（ミルを粗めにして挽いてもよい）。",
+      "大きめのフライパンに胡椒を入れ、弱火で木べらで混ぜながら乾煎りし、茹で汁を2杯ほど加え、弱火で混ぜ続ける。",
+      "スパゲッティを表示時間の2〜3分前にあげ、茹で汁を取っておいてフライパンへ移す。熱い茹で汁を足しながら、トングで混ぜ続け、リゾット（risottare）のように仕上げる。汁気が減ってから次の湯を足す。",
+      "ペコリーノのボウルに熱い茹で汁をお玉1杯加えて泡立て器で強く混ぜ、ペースト状のクリームにする。ペコリーノのクリームは早く作りすぎると固まるので、パスタの仕上がり直前に作る。",
+      "火を止めてペコリーノのクリームを加え、トングでひたすら混ぜてマンテカーレ（mantecare）する。ペコリーノか茹で汁で調整してクリーミーにし、残りのペコリーノと挽きたての黒胡椒をふって供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/spaghetti-cacio-e-pepe.webp",
+    "image_source": "images/ricette-giallozafferano-it-spaghetti-cacio-e-pepe-html-b5c85eb6/1.jpg"
+  },
+  {
+    "slug": "suppli-al-telefono",
+    "title_ja": "スップリ・アル・テレフォノ",
+    "title_it": "Supplì al telefono",
+    "region": "ラツィオ（Lazio）",
+    "category": "antipasto",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Suppli-al-telefono.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il supplì al telefono, noto anche come supplì alla romana, deve il nome alla mozzarella che, fondendo, forma dei fili.",
+    "ingredients": [
+      {
+        "name": "Riso superfino",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Carne bovina macinata",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Fegatini di pollo",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Mozzarella",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Funghi secchi",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Uova medie",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Brodo di carne",
+        "required": true,
+        "amount_label": "1 l"
+      },
+      {
+        "name": "Grana Padano DOP",
+        "required": true,
+        "amount_label": "120 g"
+      },
+      {
+        "name": "Cipolle mezza",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Burro + 50 g per mantecare",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "100 ml"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "2 cucchiai"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pangrattato",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Olio di semi di arachide",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "鶏レバー（fegatini di pollo）を粗く刻む。",
+      "鍋にバターとオリーブオイルを溶かし、みじん切りの玉ねぎ（cipolla）と牛ひき肉を入れて炒め、刻んだ鶏レバーと、戻して絞って刻んだ乾燥きのこ（funghi secchi）を加える。",
+      "さらに5分炒め、白ワイン（vino bianco）を加えて香りを移し、トマトピュレ（passata）を加える。塩・胡椒をして、ソースが煮詰まって濃くなるまで中火で煮る。",
+      "ソースができたら米（riso）を加え、ときどき混ぜながら肉のブロード（brodo di carne）を必要に応じて足し、リゾットが乾いてまとまるまで火を通す。",
+      "火を止めてバターとおろしたグラーナ・パダーノ（grana）を加えてよく混ぜ、溶き卵2個を加えて全体を混ぜ合わせる。大きな平皿に広げ、完全に冷ます。",
+      "モッツァレッラ（mozzarella）は小片か細切りにし、ザルで水気をきる。",
+      "米が冷めたら、手を濡らして少量を楕円形に整え、中央にモッツァレッラを2切れほど入れて、しっかり閉じる。",
+      "溶き卵、パン粉（pangrattato）の順にまぶし、全面にしっかり付ける。180℃以上のたっぷりの油で、何度も転がしながら濃いきつね色に揚げる。キッチンペーパーで油をきり、熱いうちに供する。"
+    ],
+    "notes_alt": [
+      "油の量を減らしたい場合は、小さく深めの鍋かフライヤーを使うとよい。"
+    ],
+    "image_key": "recipes/suppli-al-telefono.webp",
+    "image_source": "images/ricette-giallozafferano-it-suppli-al-telefono-html-1fc9da3a/1.jpg"
+  },
+  {
+    "slug": "trippa-alla-romana",
+    "title_ja": "トリッパ・アッラ・ローマ",
+    "title_it": "Trippa alla romana",
+    "region": "ラツィオ（Lazio）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Trippa-alla-romana.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La trippa alla romana è un sostanzioso secondo piatto tipico: mentuccia e pecorino romano caratterizzano la ricetta.",
+    "ingredients": [
+      {
+        "name": "Trippa cuffia",
+        "required": true,
+        "amount_label": "1,5 kg"
+      },
+      {
+        "name": "Pecorino Romano DOP",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pomodori pelati San Marzano",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Cipolle bianche",
+        "required": true,
+        "amount_label": "1/2"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Menta romana",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero in grani",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Menta essiccata",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Grasso di prosciutto crudo",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Sale grosso",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "下処理済みのトリッパ（trippa）を細切りにする。",
+      "鍋に入れて水をかぶるまで注ぎ、粗塩（sale grosso）、にんじん1本、玉ねぎ半個を加え、蓋をして中弱火で30〜40分茹でる。",
+      "その間にソースを作る。別の鍋にオイルを回し入れ、生ハムの脂身（grasso di prosciutto）を入れて炒める。",
+      "ホールトマト（pomodori pelati）を加え、塩をして20分煮る。",
+      "トリッパが煮えたら湯をきり、にんじんと玉ねぎを取り除く。",
+      "オイルと白ワイン（vino bianco）を加え、乾燥ミント（menta）で香りをつけ、混ぜながらしばらくジュッと炒める。",
+      "ソースから生ハムの脂身を取り除き、ソースをトリッパに加えて混ぜ、さらに20分煮る。",
+      "別のフライパンで黒胡椒の粒を乾煎りして乳鉢で砕く。トリッパを皿に盛り、おろしたペコリーノ・ロマーノ（pecorino romano）、ローマンミントの葉、炒った胡椒を添えて供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/trippa-alla-romana.webp",
+    "image_source": "images/ricette-giallozafferano-it-trippa-alla-romana-html-2c7a5e89/1.jpg"
+  }
+]

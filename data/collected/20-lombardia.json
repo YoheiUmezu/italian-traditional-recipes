@@ -1,0 +1,349 @@
+[
+  {
+    "slug": "costoletta-alla-milanese",
+    "title_ja": "コトレッタ・アッラ・ミラネーゼ（ミラノ風仔牛のカツレツ）",
+    "title_it": "Costoletta alla milanese",
+    "region": "ロンバルディア（Lombardia）",
+    "category": "secondo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Cotoletta-alla-milanese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La costoletta alla milanese è un secondo piatto tipico della cucina meneghina, conosciuto in tutto il mondo.",
+    "ingredients": [
+      {
+        "name": "Carrè di vitello",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Uova grandi",
+        "required": true,
+        "amount_label": "4"
+      },
+      {
+        "name": "Pangrattato",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Burro chiarificato",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Sale di maldon",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Patate ratte",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Burro chiarificato",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Rosmarino",
+        "required": true,
+        "amount_label": "1 rametto"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      }
+    ],
+    "steps_ja": [
+      "仔牛の骨付きロース（carré di vitello）から骨の間に包丁を入れて、1本約250gの骨付きコストレッタ4枚を切り出す。骨の薄皮をナイフでこそげ取り、骨を少し短くして火の通りを揃え、肉たたきで厚みを均一になるように軽くたたく。余分な筋も取る。",
+      "卵をボウルに割って、泡立てすぎないよう溶きほぐす。パン粉は広めの容器に移す。",
+      "コストレッタを骨のほうから持ち、パン粉→卵→パン粉の順にくぐらせ、手でしっかり押さえて衣を密着させる。もう一度卵とパン粉をくぐらせて二重の衣（doppia panatura）にし、肉を潰しすぎないよう押さえる。",
+      "包丁の腹で軽くたたいて衣を整え、刃の背で格子状の筋をつける。",
+      "付け合わせ：ratte種のじゃがいもを重曹少々を入れた水で洗って拭き、スライサーで2〜3mm厚にして水に入れる。塩を加えた沸騰湯で約1分半湯通しし、冷水で軽く冷まして水気を拭く。",
+      "フライパンに澄ましバター（burro chiarificato）を溶かし、じゃがいも、皮付きでつぶしたにんにく1片、ローズマリー1枝を入れ、強火で時々返しながら焼く。",
+      "別の大きなフライパンに澄ましバターを溶かし、熱いが焦げない温度で、格子の筋をつけた面を下にしてコストレッタを置く。約4分で黄金色になったら返し、スプーンで脂を骨にかけて骨を白く仕上げる。さらに約4分、中がピンク色になるまで焼く。",
+      "じゃがいもに塩・こしょうをし、キッチンペーパーで余分な脂を切る。コストレッタも同様に脂を切り、皿にじゃがいもと盛り付け、マルドン塩をふって熱いうちに供する。"
+    ],
+    "notes_alt": [
+      "仕上げのマルドン塩は好みで。",
+      "揚げ焼きに使う澄ましバターはミラノ伝統の脂で、風味が決め手です。"
+    ],
+    "image_key": "recipes/costoletta-alla-milanese.webp",
+    "image_source": "images/ricette-giallozafferano-it-cotoletta-alla-milanese-html-9b10a4ad/1.jpg"
+  },
+  {
+    "slug": "polenta-taragna",
+    "title_ja": "ポレンタ・タラーニャ",
+    "title_it": "Polenta taragna",
+    "region": "ロンバルディア（Lombardia）",
+    "category": "primo",
+    "authenticity_score": 3,
+    "source_url": "https://ricette.giallozafferano.it/Polenta-taragna.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Piatto della Valtellina, preparato con farine miste di mais e di grano saraceno cui si aggiungono burro e formaggio.",
+    "ingredients": [
+      {
+        "name": "Farina istantanea per polenta taragna",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "2 l"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Burro ammorbidito",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Fontina",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "5 g"
+      }
+    ],
+    "steps_ja": [
+      "チーズの皮を除き、細切りから角切りにして取り分ける。柔らかくしたバターも小角に切る。",
+      "縁の高い鍋で水を沸かし、塩とオイルを加える。",
+      "強火にして泡立て器で混ぜながら、粉を雨のように振り入れ、ダマにならないよう力強く混ぜ続ける。",
+      "ほどよく濃度がつき火が通るまで（約5分、粉の袋の表示に従う）混ぜ続ける。焦げつかないよう絶えず混ぜる。",
+      "火を最小にして、バターとチーズを同時に加え、2〜3分混ぜてすっかり溶かす。",
+      "温かいうちに皿に盛る。"
+    ],
+    "notes_alt": [
+      "チーズはフォンティーナ（fontina）のほか、カゼーラ（Casera）やブランツィ（Branzi）も使われる。",
+      "本来はそば粉とトウモロコシ粉を鍋で長く煮る。ここでは速炊きタイプの粉を使用。"
+    ],
+    "image_key": "recipes/polenta-taragna.webp",
+    "image_source": "images/ricette-giallozafferano-it-polenta-taragna-html-cc1dee6d/1.jpg"
+  },
+  {
+    "slug": "risotto-alla-milanese",
+    "title_ja": "ミラノ風リゾット",
+    "title_it": "Risotto alla milanese",
+    "region": "ロンバルディア（Lombardia）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Risotto-alla-milanese.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Piatto simbolo della cucina lombarda: un cremoso risotto allo zafferano con aggiunta di midollo.",
+    "ingredients": [
+      {
+        "name": "Riso Carnaroli",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Zafferano",
+        "required": true,
+        "amount_label": "0,3 g"
+      },
+      {
+        "name": "Midollo",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "1/2"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Manzo ossi",
+        "required": true,
+        "amount_label": "600 g"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "1/2"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "1,5 l"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "80 g"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "40 g"
+      }
+    ],
+    "steps_ja": [
+      "まずブロードから。骨から骨髄（midollo）を取り分け、野菜を粗く切る。",
+      "大きな鍋にオイルを熱し、骨を3〜4分中強火で焼き、野菜を加えてさらに3〜4分炒める。水を注ぎ、沸騰させたら蓋をして中弱火で約2時間煮る。",
+      "広めの鍋にバターと骨髄を入れ、弱火で混ぜて溶かす。玉ねぎを加えて蒸し煮にし、米（riso）を加えて中火で3〜4分、混ぜながら炒める（tostare）。",
+      "米が熱くなったら白ワインで香りづけして、アルコールを完全に飛ばす。",
+      "こしたブロードをお玉1杯入れ、吸収されるたびに足しながら、約16〜18分炊く。",
+      "サフラン（zafferano）を少量のブロードで溶いておき、炊き上がる5分前に加えてむらなく混ぜる。",
+      "火を止め、冷たいバターとすりおろしたパルミジャーノでマンテカーレ（mantecare）し、ブロードをひとさじ足して混ぜ、盛り付ける。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/risotto-alla-milanese.webp",
+    "image_source": "images/ricette-giallozafferano-it-risotto-alla-milanese-html-b3bb8093/1.jpg"
+  },
+  {
+    "slug": "sciatt",
+    "title_ja": "シアット",
+    "title_it": "Sciatt",
+    "region": "ロンバルディア（Lombardia）",
+    "category": "antipasto",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Sciatt.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Gli sciatt sono una specialità della Valtellina: croccanti frittelle tonde di grano saraceno che nascondono un saporito cuore di formaggio filante.",
+    "ingredients": [
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Farina di grano saraceno",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Birra chiara ben fredda",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Acqua gassata ben fredda",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Grappa secca scura",
+        "required": true,
+        "amount_label": "20 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "15 g"
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Valtellina Casera non stagionato",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Olio di semi di arachide",
+        "required": true,
+        "amount_label": "1 l"
+      },
+      {
+        "name": "Cicorino",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "4 cucchiai"
+      },
+      {
+        "name": "Aceto Grumello",
+        "required": true,
+        "amount_label": "2 cucchiai"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "衣を作る。冷えた液体を使うこと。ボウルに薄力粉（farina 00）とそば粉（grano saraceno）を入れ、泡立て器で混ぜ、塩と胡椒を加えてなめらかに混ぜる。",
+      "ビール（birra）と水のほぼ全量を加える。水を少し残しておき、濃度を見ながら足す。",
+      "グラッパ（grappa）を加え、表面にツヤのある、なめらかで流れる生地にする。",
+      "生地はフリーザーに入れてよく冷やしておく。",
+      "チコリーノ（cicorino）は洗って水気を拭き、ごく細い短冊に切る。",
+      "揚げ油を鍋に入れて170℃に熱する。その間にカゼーラ（Casera）の外皮を除き、2〜2.5cm角に切る。",
+      "冷やした生地にチーズの角切りを入れてからめ、スプーン2本で1個ずつすくい、生地を落としすぎずに油へ入れる。温度が下がらないよう一度に4〜5個ずつ、約50秒、ときどき返しながら均一に色づくまで揚げる。",
+      "網じゃくしで引き上げ、キッチンペーパーを敷いたバットで油をきる。",
+      "ヴィネグレット（vinaigrette）を作る。ボウルに酢と塩ひとつまみを混ぜ、オリーブオイルを加えて乳化するまで混ぜ、胡椒を加える。チコリーノをあえ、皿に盛り、熱々のシアットをのせる。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/sciatt.webp",
+    "image_source": "images/ricette-giallozafferano-it-sciatt-html-e7dc2ba2/1.jpg"
+  }
+]

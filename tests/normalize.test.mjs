@@ -6,10 +6,10 @@ import { dict } from './helpers.mjs';
 
 const { resolve, collisions } = buildResolver(dict());
 
-test('dictionary has no alias collisions and 60-80 entries', () => {
+test('dictionary has no alias collisions and 100-250 entries', () => {
   assert.deepEqual(collisions, []);
   const n = Object.keys(dict()).length;
-  assert.ok(n >= 60 && n <= 80, `entries=${n}`);
+  assert.ok(n >= 100 && n <= 250, `entries=${n}`);
 });
 test('foldKey: case, accents, width, hiragana', () => {
   assert.equal(foldKey('  Caffè  Espresso '), 'caffe espresso');

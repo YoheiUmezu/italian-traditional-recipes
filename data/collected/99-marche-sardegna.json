@@ -1,0 +1,216 @@
+[
+  {
+    "slug": "fregola-con-arselle",
+    "title_ja": "フレーゴラ・コン・アルセッレ（サルデーニャ風フレーゴラとあさりのリゾット風）",
+    "title_it": "Fregola con arselle",
+    "region": "サルデーニャ（Sardegna）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Fregola-con-arselle.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La fregola con arselle è un primo piatto tipico della Sardegna, molto gustoso e particolare.",
+    "ingredients": [
+      {
+        "name": "Fregola",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Vongole",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Pomodori pelati a pezzettini",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "50 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "2 spicchi"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Prezzemolo tritato",
+        "required": true,
+        "amount_label": "1 cucchiaio"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "あさり（arselle）を1個ずつ軽くたたいて砂が詰まっていないか確かめる（砂が多いと衝撃で口が開く）。塩水に2時間ほど浸けて砂抜きし、水気を切って洗い、割れたり開いたりしたものは捨てる。",
+      "大きな鍋にオリーブオイルと皮をむいたにんにく1片を入れて温め、あさりを入れて白ワインを注ぎ、蓋をして最大火力で4〜5分、ときどき鍋を揺すって殻を開かせる。",
+      "目の細かいざるかガーゼで蒸し汁を漉し、にんにくは取り除く。あさりの半分は飾り用に殻付きのまま、残り半分は身を殻から外す。身と蒸し汁は取っておく。",
+      "別の鍋にオイルとにんにく1片を入れて温め、にんにくを取り出して、細かくつぶしたホールトマト（pelati）を加え、中火で2分ほど煮る。",
+      "フレーゴラ（fregola）を加えて混ぜ、リゾットのように、あさりの蒸し汁をお玉1杯ずつ加えながら煮ていく。塩・こしょうで味を調える。",
+      "仕上がりの1分前にあさりを戻して混ぜ、火を止めて刻んだパセリを加える。もう一度混ぜて皿に盛り、黒胡椒をふる。"
+    ],
+    "notes_alt": [
+      "蒸し汁が足りなければ、ぬるま湯か野菜のブロード（brodo vegetale）を足します。",
+      "arselleはサルデーニャ方言でのあさり（vongole）の呼び名です。"
+    ],
+    "image_key": "recipes/fregola-con-arselle.webp",
+    "image_source": "images/ricette-giallozafferano-it-fregola-con-arselle-html-041cd205/1.jpg"
+  },
+  {
+    "slug": "malloreddus",
+    "title_ja": "マッロレッドゥス（サルデーニャのセモリナ小型パスタ）",
+    "title_it": "Malloreddus",
+    "region": "サルデーニャ（Sardegna）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Malloreddus.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I malloreddus sono un formato di pasta fresca tipico della Sardegna: chicche di semola a forma di conchiglia, perfette per raccogliere sughi e ragù.",
+    "ingredients": [
+      {
+        "name": "Semola di grano duro rimacinata",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "ボウルにセモリナ粉（semola rimacinata）と、水の約3分の2を入れる。残りの水は生地が乾きすぎるときだけ使う。塩ひとつまみを加える。",
+      "まずフォークで混ぜて粉に水を吸わせ、台に移して、手でなめらかな塊になるまでこねる。",
+      "ボウルをかぶせて室温で15〜20分休ませる。",
+      "生地をスケッパー（tarocco）で小さく分け、直径約5mmの細い棒状にのばす。ニョッキ用に追加の粉は使わない（生地が扱いにくくなるため）。",
+      "スケッパーで約8mmの長さに切り分け、溝のあるニョッキ板（rigagnocchi）の上で、切り口を上にして転がして、貝の形にする。",
+      "生地がなくなるまで繰り返し、軽く打ち粉をした布巾か台の上に並べる。"
+    ],
+    "notes_alt": [
+      "ソースやラグーとよく合う、貝形の生パスタです。"
+    ],
+    "image_key": "recipes/malloreddus.webp",
+    "image_source": "images/ricette-giallozafferano-it-malloreddus-html-b797f704/1.jpg"
+  },
+  {
+    "slug": "vincisgrassi",
+    "title_ja": "ヴィンチスグラッシ",
+    "title_it": "Vincisgrassi",
+    "region": "マルケ（Marche）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Vincisgrassi.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "I vincisgrassi marchigiani sono una rustica e saporita pasta al forno condita con un ragù fatto con carni miste.",
+    "ingredients": [
+      {
+        "name": "Lasagne all'uovo",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Frattaglie di pollo",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1 costa"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP da grattugiare",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Maiale polpa",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Manzo polpa",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Pancetta",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Brodo di carne",
+        "required": true,
+        "amount_label": "200 ml"
+      }
+    ],
+    "steps_ja": [
+      "パンチェッタ（pancetta）を細切りにし、豚肉、牛肉、鶏の内臓肉を小さく切る。",
+      "セロリ、にんじん、玉ねぎ（cipolla）を細かく刻み、オリーブオイルとパンチェッタとともに鍋で5分炒める。",
+      "数分味をなじませたら牛肉と豚肉を加え、十分ほど、茶色になるまで炒める。",
+      "トマトピュレ（passata）を加え、塩・胡椒で調える。",
+      "鶏の内臓肉を加えて木べらで混ぜ、蓋をして約1時間半、ときどき混ぜながら煮る。乾くようならブロード（brodo）を足す。ラグー（ragù）がよく煮えて濃くなったら完成。",
+      "深さのある耐熱皿に、底にソースを数さじ入れ、卵入りラザーニャ（lasagne）を一層敷き、ラグーを大さじ山盛りと、おろしたパルミジャーノ（parmigiano）を大さじ1のせる。",
+      "これを少なくとも10層になるまで重ね（ヴィンチスグラッシの特徴）、最後はラグーとたっぷりのパルミジャーノで仕上げる。",
+      "180℃のオーブンで30分、表面にこんがりした皮ができたら取り出し、すぐ供する。"
+    ],
+    "notes_alt": [
+      "ラザーニャの生地は市販品でも、手打ちでもよい。"
+    ],
+    "image_key": "recipes/vincisgrassi.webp",
+    "image_source": "images/ricette-giallozafferano-it-vincisgrassi-html-8d9095f2/1.jpg"
+  }
+]

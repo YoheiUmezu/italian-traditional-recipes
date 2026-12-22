@@ -69,6 +69,8 @@ export function normalizeAll(sourceRecords, dictionary) {
   const metas = {};
   for (const rec of sourceRecords) {
     const verdict = checkAuthenticity(rec);
+    // curator override: `"exclude": true` (+ optional `exclude_reason`) marks shortcut/light/substitute variants
+    if (rec.exclude === true) verdict.hits.push({ rule: 'curated-exclude', why: rec.exclude_reason ?? '採録者判断による除外', term: 'exclude:true', field: 'curation' }), verdict.excluded = true;
     if (verdict.excluded) {
       excluded.push({ slug: rec.slug ?? '(none)', title_it: rec.title_it ?? '', title_ja: rec.title_ja ?? '', file: rec.__file, hits: verdict.hits });
       continue;

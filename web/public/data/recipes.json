@@ -1,576 +1,957 @@
 [
   {
     "authenticity_score": 5,
-    "category": "antipasto",
-    "image_key": "recipes/bagna-cauda.webp",
+    "category": "secondo",
+    "image_key": "recipes/abbacchio-a-scottadito.webp",
     "ingredients": [
       {
-        "amount_label": "4片",
+        "amount_label": "450 g",
+        "canonical": "abbacchio",
+        "required": true
+      },
+      {
+        "amount_label": "3 cucchiai",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "1 rametto",
+        "canonical": "rosmarino",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "limone",
+        "required": false
+      }
+    ],
+    "notes_alt": [
+      "「スコッタディート」は「指を火傷するほど熱いうちに」の意で、手づかみで熱々を食べるのが本来のスタイルです。",
+      "原文の材料表にはありませんが、手順ではにんにくのみじん切りも使用します。"
+    ],
+    "region": "ラツィオ（Lazio）",
+    "slug": "abbacchio-a-scottadito",
+    "source_url": "https://ricette.giallozafferano.it/Abbacchio-A-Scottadito.html",
+    "steps_ja": [
+      "仔羊のコステレッテ（costolette）の余分な部分を取り除き、肉叩き（batticarne）で身の部分を軽く叩く。",
+      "耐熱皿に並べ、両面に塩・黒胡椒（pepe nero）をふり、オリーブオイルを塗って、みじん切りのにんにくとフレッシュなローズマリー（rosmarino）で香りをつける。",
+      "そのまま冷蔵庫で約30分マリネする。",
+      "鋳鉄の板（piastra）を熱し、強火でコステレッテを片面約4分ずつ焼く。",
+      "焼き上がったらすぐ、熱々のうちにレモン（limone）のスライスを添えて供する。"
+    ],
+    "title_it": "Abbacchio a scottadito",
+    "title_ja": "アッバッキオ・ア・スコッタディート（仔羊のロースト）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "zuppa",
+    "image_key": "recipes/acquacotta.webp",
+    "ingredients": [
+      {
+        "amount_label": "700 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "800 g",
+        "canonical": "pomodoro-pelato",
+        "required": true
+      },
+      {
+        "amount_label": "120 g／q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "brodo-vegetale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "basilico",
+        "required": true
+      },
+      {
+        "amount_label": "4",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "4 fette",
+        "canonical": "pane-raffermo",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "pecorino-romano",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "トスカーナ（Toscana）",
+    "slug": "acquacotta",
+    "source_url": "https://ricette.giallozafferano.it/Acquacotta.html",
+    "steps_ja": [
+      "野菜のブロード（brodo vegetale）を作り、温かく保っておく。",
+      "玉ねぎ（cipolla）は皮をむいて半分に切り、薄切りにする。セロリ（sedano）はよく洗い、茎も葉も薄切りにする。",
+      "鍋にオリーブオイルを入れて火にかけ、玉ねぎとセロリを加える。水と塩を加え、木べらで混ぜながら水分が完全に飛ぶまで煮る。",
+      "ホールトマト（pelati）を加え、木べらで軽くつぶす。温めたブロードを加えてよく混ぜ、必要に応じて蓋をして時々混ぜながら約40分煮込む。",
+      "油が表面に浮いてきたらバジル（basilico）の葉を加え、卵を直接割り入れて互いに離して置く。塩で味を調え、蓋をして4〜5分、卵の表面に白い膜が張るまで火を通す。",
+      "個別の器（cocotte）に、手でちぎったトスカーナ地方の固いパンを敷き、すりおろしたペコリーノをのせる。",
+      "スープをお玉で注ぎ、卵が1個ずつ入るようにする。仕上げにオリーブオイルをひとまわしかけ、バジルの葉を飾って供する。"
+    ],
+    "title_it": "Acquacotta",
+    "title_ja": "アックアコッタ（トスカーナの貧者のスープ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "primo",
+    "image_key": "recipes/agnolotti.webp",
+    "ingredients": [
+      {
+        "amount_label": "300 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "210 g",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "2 spicchi",
         "canonical": "aglio",
         "required": true
       },
       {
-        "amount_label": "8枚",
-        "canonical": "acciughe",
+        "amount_label": "1,5 l",
+        "canonical": "brodo-di-carne",
         "required": true
       },
       {
-        "amount_label": "200 ml",
-        "canonical": "olio-evo",
+        "amount_label": "200 g",
+        "canonical": "vitello",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
+        "canonical": "manzo",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "maiale",
+        "required": true
+      },
+      {
+        "amount_label": "2 foglie",
+        "canonical": "verza",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "noce-moscata",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "40 g",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "6 rametti",
+        "canonical": "rosmarino",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "型がない場合は、生地を打ち粉をした台にのばし、ギザギザの波刃カッターで切り分けてもよいとされています。",
+      "煮汁をかけず、ブロードに入れたスープ仕立てで供する地域もあります。"
+    ],
+    "region": "ピエモンテ（Piemonte）",
+    "slug": "agnolotti",
+    "source_url": "https://ricette.giallozafferano.it/Agnolotti.html",
+    "steps_ja": [
+      "卵入りの生地（pasta all'uovo）を作る。ボウルに小麦粉（farina 00）をふるい入れ、塩ひとつまみと卵を加え、Kビーターで中高速で均一になめらかにまとめる。台に取り出して丸め、ラップで包んで冷蔵庫で1時間以上休ませる。",
+      "その間に肉のブロード（brodo di carne）を用意する。",
+      "玉ねぎ（cipolla）とにんにく（aglio）をみじん切りにし、大きめの鍋で小さく切ったバター（burro）を弱火で溶かして炒める。ブロードをお玉1〜2杯加え、焦がさないようにとろけさせる。",
+      "ローズマリー（rosmarino）と牛肉を加えて両面に焼き色をつけ、続けて仔牛肉（vitello）、豚ロース肉を加える。塩・胡椒をし、全面を焼き固め、時々ブロードを足しながら蓋をして約3時間煮込む。",
+      "肉を煮汁から取り出し、煮汁は取っておく（アニョロッティの味付けに使う）。ちりめんキャベツ（verza）の葉2枚をごく短時間ゆで、水気を切る。",
+      "肉とキャベツをミキサーで均一なみじん状にし、溶き卵、すりおろしたナツメグ（noce moscata）、パルミジャーノ・レッジャーノ（Parmigiano Reggiano）を混ぜ合わせたボウルに加えて、なめらかな詰め物にする。絞り袋（sac-à-poche）に詰める。",
+      "生地を2等分して薄くのばす。アニョロッティ用の型に1枚をのせ、各くぼみに詰め物を絞り出す。詰め物のない部分に水を刷毛で塗り、もう1枚の生地をかぶせて軽く押さえて密着させ、カッターで切り分ける。",
+      "沸騰したブロードで約2分ゆで、浮いてきたら網じゃくしですくう。皿に盛り、取っておいたブラザート（brasato）の煮汁をかけ、熱々で供する。"
+    ],
+    "title_it": "Agnolotti",
+    "title_ja": "アニョロッティ（ピエモンテ風肉詰めパスタ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "antipasto",
+    "image_key": "recipes/arancini-di-riso.webp",
+    "ingredients": [
+      {
+        "amount_label": "500 g",
+        "canonical": "riso-carnaroli",
+        "required": true
+      },
+      {
+        "amount_label": "1,2 l／350 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "100 g／50 g",
+        "canonical": "caciocavallo",
         "required": true
       },
       {
         "amount_label": "30 g",
         "canonical": "burro",
-        "required": false
-      },
-      {
-        "amount_label": "適量",
-        "canonical": "cardo",
         "required": true
       },
       {
-        "amount_label": "2個",
-        "canonical": "peperone",
-        "required": false
+        "amount_label": "0,15 g",
+        "canonical": "zafferano",
+        "required": true
       },
       {
-        "amount_label": "2個",
-        "canonical": "patate",
+        "amount_label": "1 cucchiaio",
+        "canonical": "sale-grosso",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "maiale-macinato",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "80 g",
+        "canonical": "piselli",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "vino-rosso",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.／1 pizzico",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "120 g",
+        "canonical": "prosciutto-cotto",
+        "required": true
+      },
+      {
+        "amount_label": "120 g",
+        "canonical": "mozzarella",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "pangrattato",
+        "required": true
+      },
+      {
+        "amount_label": "3 l",
+        "canonical": "olio-di-semi",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "丸い形はバター風（ハムとモッツァレッラ）、尖った形はラグー入りという地域の習慣があります。"
+    ],
+    "region": "シチリア（Sicilia）",
+    "slug": "arancini-di-riso",
+    "source_url": "https://ricette.giallozafferano.it/Arancini-di-riso.html",
+    "steps_ja": [
+      "米を沸騰した湯1.2リットルと粗塩で約15分ゆでる（湯は完全に吸わせて米をしっかり乾いた状態に仕上げる）。時々混ぜ、終了の数分前にサフラン（zafferano）を加える。",
+      "水分がなくなったら火を止め、小さく切ったバター（burro）とすりおろしたチーズを加えてよく混ぜる。広く浅いバットに広げ、ラップかオーブンペーパーで覆って常温で2時間ほど完全に冷ます。",
+      "ラグー（ragù）のフィリングを作る。玉ねぎ（cipolla）を薄切りにして油で炒め、豚ひき肉（maiale macinato）を加えて塩・胡椒し、強火で焼き付けて赤ワイン（vino rosso）で風味付け（sfumare）する。トマトピューレ（passata di pomodoro）を加えて塩・胡椒で調え、蓋をして弱火で20分以上煮る。途中でグリーンピース（piselli）を加え、ラグーは汁気のない固めの状態に仕上げる。",
+      "モッツァレッラ、加熱ハム、フレッシュのカチョカヴァッロ（caciocavallo）をさいの目に切る。",
+      "冷めた米を約120gずつ取り、手のひらにのせてくぼませる。半量は「バター風（al burro）」としてモッツァレッラとハムを詰め、米で覆って丸く成形する。",
+      "残り半量はラグー小さじ1とカチョカヴァッロを詰め、米で覆って先の尖った形に成形する。",
+      "小麦粉（farina 00）をふるい、塩ひとつまみと水を少しずつ加え、泡立て器でダマなく混ぜて衣液を作る。アランチーニを1つずつ衣液にくぐらせ、全体を覆い、パン粉（pangrattato）をまぶす。",
+      "種子油（olio di semi）を160〜170℃に熱し、油温が下がらないよう1〜2個ずつ揚げる。こんがり色づいたら取り出し、キッチンペーパーを敷いたバットで油を切り、熱いうちに食べる。"
+    ],
+    "title_it": "Arancini di riso",
+    "title_ja": "アランチーニ（シチリア風ライスコロッケ）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "secondo",
+    "image_key": "recipes/baccala-alla-vicentina.webp",
+    "ingredients": [
+      {
+        "amount_label": "1 kg",
+        "canonical": "stoccafisso",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "40 g",
+        "canonical": "sarde",
+        "required": true
+      },
+      {
+        "amount_label": "00 q.b.",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale-grosso",
+        "required": true
+      },
+      {
+        "amount_label": "180 g",
+        "canonical": "latte",
+        "required": true
+      },
+      {
+        "amount_label": "20 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "180 g",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "prezzemolo",
         "required": false
       }
     ],
     "notes_alt": [
-      "バターを加えると口当たりがまろやかになります（家庭の流儀）。"
+      "伝統的にはポレンタ（polenta）の薄切りを添えて食べます。",
+      "ストッカフィッソは干しダラで、塩漬けのバッカラとは異なります（ヴェネトでは両方を「baccalà」と呼びます）。"
+    ],
+    "region": "ヴェネト（Veneto）",
+    "slug": "baccala-alla-vicentina",
+    "source_url": "https://ricette.giallozafferano.it/Baccala-alla-vicentina.html",
+    "steps_ja": [
+      "使用するストッカフィッソ（stoccafisso）は、約3日間水に戻し、一晩水気を切って乾かしておく。",
+      "玉ねぎ（cipolla）をみじん切りにし、塩漬けイワシ（sarde）は流水で丁寧に塩抜きする。フライパンにイワシと玉ねぎ、たっぷりのオリーブオイルを入れて混ぜ、弱火で50〜60分、イワシが溶け、玉ねぎがしっとりして琥珀色のクリーム状になるまで煮る。",
+      "戻して骨を抜き、皮をつけたまま開いたストッカフィッソ（ラーニョ種）の片側半分に玉ねぎのペーストの一部を広げ、粗塩と挽きたての黒胡椒（pepe nero）をふり、小麦粉（farina 00）を薄くまぶす。",
+      "サンドイッチのように二つ折りにして閉じ、幅約6cmに切る。",
+      "魚が並べて入る大きさの鍋を選び、底に残りの玉ねぎペーストの約半分を敷く。切り身を縦に隣り合わせにぎっしり並べる。",
+      "残りの玉ねぎをのせ、再び小麦粉、粗塩ひとつまみ、黒胡椒、グラーナ・パダーノ（Grana Padano）をふり、牛乳を全体に注ぐ。",
+      "オリーブオイルを糸状に注ぎ、魚が完全に隠れるまで入れる。",
+      "弱火で4〜5時間、ごく静かに「ピパーレ（pipare：ぽこぽこと煮える）」状態で、できるだけ触らずに煮る。蒸気が逃げるよう蓋は少しずらしてもよい。",
+      "5時間後、身がやわらかく白く、崩れすぎない状態になったら、刻んだパセリを加えて混ぜ、伝統通りポレンタの薄切りを添えて供する。"
+    ],
+    "title_it": "Baccalà alla vicentina",
+    "title_ja": "バッカラ・アッラ・ヴィチェンティーナ（ヴィチェンツァ風干しダラの煮込み）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "antipasto",
+    "image_key": "recipes/bagna-caoda.webp",
+    "ingredients": [
+      {
+        "amount_label": "570 g",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "600 g／150 g",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "acciughe",
+        "required": true
+      },
+      {
+        "amount_label": "125 g／q.b.",
+        "canonical": "vino-rosso",
+        "required": true
+      },
+      {
+        "amount_label": "350 g",
+        "canonical": "latte",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "peperone",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "barbabietola",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cipollotto",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "patate",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cardo",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "伝統的にはカルド（cardo gobbo di Nizza）やジャガイモ、ビーツなど秋の野菜を添えます。",
+      "牛乳を使うバージョン（bagna caoda al latte）は、にんにくの香りがよりやわらかく仕上がります。"
     ],
     "region": "ピエモンテ（Piemonte）",
-    "slug": "bagna-cauda",
-    "source_url": "https://it.wikipedia.org/wiki/Bagna_c%C3%A0uda",
+    "slug": "bagna-caoda",
+    "source_url": "https://ricette.giallozafferano.it/Bagna-caoda.html",
     "steps_ja": [
-      "にんにく（aglio）の芯を除き、薄切りにして牛乳（または水）で軽く煮て和らげる。",
-      "アンチョビ（acciughe）の塩を洗い、骨を取って細かく刻む。",
-      "土鍋ににんにくとアンチョビ、オリーブオイルを入れ、弱火で溶かして滑らかにする。",
-      "テーブルの火にかけ、熱いまま野菜にからめる。"
+      "（オリーブオイルと赤ワイン（vino rosso）で仕上げる基本のバーニャ・カウダ）にんにく（aglio）の皮をむいて半分に割り、芽を取り除いて薄切りにする。",
+      "塩漬けアンチョビ（acciughe）を冷水に2〜3時間浸し、頻繁に水を替えて塩抜きする。崩れないよう優しく扱う。やわらかくなったら水気を切り、半分に開いて内臓と中骨を取り、流水で洗う。キッチンペーパーの上で水気を拭き、赤ワインで優しく洗ってから再度拭く。",
+      "鍋ににんにくとオリーブオイル100gを入れ、ごく弱火で色づけないように木べらで混ぜながら火を通す。",
+      "アンチョビを加えて優しく混ぜ、残りのオイルを注ぐ。ソースが揚がらないよう、弱火で30分ほど煮てアンチョビを溶かす。",
+      "添える野菜を用意する。玉ねぎ（cipolla）は皮付きのままオーブンで焼いてくし形に切る。じゃがいも（patata）は湯でゆで、崩れない程度の固さでくし形に切る。ビーツ（barbabietola）はオーブンで焼いて同様に切る。パプリカもオーブンで焼いてくし形に切る。",
+      "生野菜は、カルド（cardo）の端と外側の筋を取り除いて縦半分に切り、ネギ類（cipollotto）はワイン（できればバルベーラ）に浸す。",
+      "バーニャ・カウダを伝統的な土鍋「フヨット（fujot）」に入れ、野菜を添えて供する。",
+      "（牛乳を使うバーニャ・カウダ・アル・ラッテ）にんにくを同様に下処理し、牛乳とともに小鍋に入れて沸騰させ、ごく弱火で15〜20分、にんにくがやわらかくなるまで煮る。",
+      "別の鍋にオイル半カップを温めて塩抜きしたアンチョビを加え、揚げないよう弱火で木べらで混ぜて溶かす。クリーム状になったら牛乳煮のにんにくを加えて混ぜ、残りのオイルを加えて弱火で20〜30分、なめらかなクリーム状になるまで煮る。フヨットで野菜とともに供する。"
     ],
-    "title_it": "Bagna cauda",
+    "title_it": "Bagna caoda",
     "title_ja": "バーニャ・カウダ"
   },
   {
     "authenticity_score": 5,
     "category": "primo",
-    "image_key": "recipes/bucatini-all-amatriciana.webp",
+    "image_key": "recipes/bigoli-in-salsa.webp",
     "ingredients": [
-      {
-        "amount_label": "320 g",
-        "canonical": "bucatini",
-        "required": true
-      },
-      {
-        "amount_label": "150 g",
-        "canonical": "guanciale",
-        "required": true
-      },
       {
         "amount_label": "400 g",
-        "canonical": "pomodoro-pelato",
+        "canonical": "farina-00",
         "required": true
       },
       {
-        "amount_label": "60 g",
-        "canonical": "pecorino-romano",
-        "required": true
-      },
-      {
-        "amount_label": "少々",
-        "canonical": "peperoncino",
-        "required": true
-      },
-      {
-        "amount_label": "50 ml",
-        "canonical": "vino-bianco",
-        "required": false
-      },
-      {
-        "amount_label": "適量",
-        "canonical": "sale",
-        "required": false
-      }
-    ],
-    "notes_alt": [
-      "アマトリーチェの原型には玉ねぎを入れません。ローマでは玉ねぎ入りの家庭もあります。"
-    ],
-    "region": "ラツィオ（Lazio）",
-    "slug": "bucatini-all-amatriciana",
-    "source_url": "https://it.wikipedia.org/wiki/Bucatini_all%27amatriciana",
-    "steps_ja": [
-      "グアンチャーレ（guanciale）を厚めに切り、冷たいフライパンで弱火にかけて脂を出し、カリッとしたら一旦取り出す。",
-      "残った脂に唐辛子（peperoncino）を入れ、白ワイン（vino bianco）を加えてアルコールを飛ばす。",
-      "手で潰したホールトマト（pomodori pelati）を加え、塩を少々入れて15分ほど煮詰める。",
-      "グアンチャーレを戻し、ブカティーニ（bucatini）をアルデンテ（al dente）の手前で茹で上げてソースに移す。",
-      "茹で汁を少し足して煽り、ペコリーノ・ロマーノ（Pecorino Romano）をふって仕上げる。"
-    ],
-    "title_it": "Bucatini all'amatriciana",
-    "title_ja": "ブカティーニ・アッラマトリチャーナ"
-  },
-  {
-    "authenticity_score": 5,
-    "category": "primo",
-    "image_key": "recipes/cacio-e-pepe.webp",
-    "ingredients": [
-      {
-        "amount_label": "320 g",
-        "canonical": "spaghetti",
-        "required": true
-      },
-      {
-        "amount_label": "150 g",
-        "canonical": "pecorino-romano",
-        "required": true
-      },
-      {
-        "amount_label": "小さじ2",
-        "canonical": "pepe-nero",
-        "required": true
-      }
-    ],
-    "notes_alt": [
-      "チーズが固まりやすいので、必ず火から外して乳化させます。"
-    ],
-    "region": "ラツィオ（Lazio）",
-    "slug": "cacio-e-pepe",
-    "source_url": "https://it.wikipedia.org/wiki/Cacio_e_pepe",
-    "steps_ja": [
-      "黒胡椒（pepe nero）の粒を乾いたフライパンで軽く炒って香りを出し、粗く砕く。",
-      "ペコリーノ・ロマーノ（Pecorino Romano）を細かくすりおろし、ぬるま湯少量を加えて練り、ペースト状のクレマにする。",
-      "スパゲッティ（spaghetti）を少なめの塩気の湯でアルデンテ（al dente）の手前まで茹でる。",
-      "フライパンに胡椒と茹で汁を入れ、パスタを移して煽る。",
-      "火から外してクレマを加え、茹で汁を足しながらマンテカーレ（mantecare）し、とろりと絡めて仕上げる。"
-    ],
-    "title_it": "Cacio e pepe",
-    "title_ja": "カーチョ・エ・ペーペ"
-  },
-  {
-    "authenticity_score": 4,
-    "category": "contorno",
-    "image_key": "recipes/caponata-siciliana.webp",
-    "ingredients": [
-      {
-        "amount_label": "3本",
-        "canonical": "melanzane",
-        "required": true
-      },
-      {
-        "amount_label": "2本",
-        "canonical": "sedano",
-        "required": true
-      },
-      {
-        "amount_label": "1個",
-        "canonical": "cipolla",
-        "required": true
-      },
-      {
-        "amount_label": "3個",
-        "canonical": "pomodoro-fresco",
-        "required": true
-      },
-      {
-        "amount_label": "80 g",
-        "canonical": "olive",
-        "required": true
-      },
-      {
-        "amount_label": "30 g",
-        "canonical": "capperi",
-        "required": true
-      },
-      {
-        "amount_label": "80 ml",
-        "canonical": "aceto-di-vino",
-        "required": true
-      },
-      {
-        "amount_label": "大さじ2",
-        "canonical": "zucchero",
-        "required": true
-      },
-      {
-        "amount_label": "20 g",
-        "canonical": "pinoli",
-        "required": false
-      },
-      {
-        "amount_label": "20 g",
-        "canonical": "uvetta",
-        "required": false
-      },
-      {
-        "amount_label": "適量",
-        "canonical": "olio-evo",
-        "required": true
-      }
-    ],
-    "notes_alt": [
-      "シチリア西部では松の実と干しぶどうを入れる地域があります。"
-    ],
-    "region": "シチリア（Sicilia）",
-    "slug": "caponata-siciliana",
-    "source_url": "https://it.wikipedia.org/wiki/Caponata",
-    "steps_ja": [
-      "なすを角切りにして揚げ、油を切っておく。",
-      "セロリ（sedano）を下茹でし、玉ねぎ（cipolla）は薄切りにしてオリーブオイルで炒める。",
-      "トマトを加えて少し煮詰め、オリーブとケッパー（capperi）を加える。",
-      "酢に砂糖を溶かしてアグロドルチェの味付けとし、全体に回して煮詰める。",
-      "揚げたなすを戻し、軽く混ぜて冷ます。一晩置くとなじむ。"
-    ],
-    "title_it": "Caponata siciliana",
-    "title_ja": "カポナータ・シチリアーナ"
-  },
-  {
-    "authenticity_score": 4,
-    "category": "secondo",
-    "image_key": "recipes/cotoletta-alla-milanese.webp",
-    "ingredients": [
-      {
-        "amount_label": "2枚（骨付き）",
-        "canonical": "vitello",
-        "required": true
-      },
-      {
-        "amount_label": "2個",
+        "amount_label": "4",
         "canonical": "uova",
         "required": true
       },
       {
-        "amount_label": "150 g",
-        "canonical": "pangrattato",
-        "required": true
-      },
-      {
-        "amount_label": "100 g",
-        "canonical": "burro",
-        "required": true
-      },
-      {
-        "amount_label": "適量",
-        "canonical": "sale",
-        "required": false
-      }
-    ],
-    "notes_alt": [
-      "レモンを添える家庭もありますが、伝統的なミラノ流では何も添えないのが基本です。"
-    ],
-    "region": "ロンバルディア（Lombardia）",
-    "slug": "cotoletta-alla-milanese",
-    "source_url": "https://it.wikipedia.org/wiki/Cotoletta_alla_milanese",
-    "steps_ja": [
-      "骨付き仔牛ロースの周囲の脂身に数か所切り込みを入れ、軽く叩いて厚さを均一にする。",
-      "溶き卵に浸し、パン粉（pangrattato）をしっかりと押し付けてまぶす。",
-      "澄ましバター（burro）を熱し、中火で肉を入れて片面約4分ずつ、黄金色になるまで焼く。",
-      "キッチンペーパーで余分な脂を切り、塩をふって熱いうちに供する。"
-    ],
-    "title_it": "Cotoletta alla milanese",
-    "title_ja": "コトレッタ・アッラ・ミラネーゼ"
-  },
-  {
-    "authenticity_score": 4,
-    "category": "lievitato",
-    "image_key": "recipes/focaccia-genovese.webp",
-    "ingredients": [
-      {
-        "amount_label": "500 g",
-        "canonical": "farina-00",
-        "required": true
-      },
-      {
-        "amount_label": "10 g",
-        "canonical": "lievito-di-birra",
-        "required": true
-      },
-      {
-        "amount_label": "100 ml",
-        "canonical": "olio-evo",
-        "required": true
-      },
-      {
-        "amount_label": "10 g",
-        "canonical": "sale",
-        "required": true
-      },
-      {
-        "amount_label": "仕上げ用",
-        "canonical": "sale-grosso",
-        "required": true
-      }
-    ],
-    "notes_alt": [
-      "湿度やオーブンで水分量は微調整が必要です。"
-    ],
-    "region": "リグーリア（Liguria）",
-    "slug": "focaccia-genovese",
-    "source_url": "https://it.wikipedia.org/wiki/Focaccia_genovese",
-    "steps_ja": [
-      "小麦粉（farina 00）、溶いたイースト、水約300ml、塩、オリーブオイルをこねて滑らかな生地にし、常温で約2時間発酵させる。",
-      "オイルを塗った天板に生地を広げ、30分休ませる。",
-      "生地に指でくぼみ（ディンプル）を押し付ける。",
-      "オリーブオイルと水、粗塩を合わせたサラモイアを全体に注ぐ。",
-      "220℃のオーブンで約20分、表面が黄金色になるまで焼く。"
-    ],
-    "title_it": "Focaccia genovese",
-    "title_ja": "フォカッチャ・ジェノヴェーゼ"
-  },
-  {
-    "authenticity_score": 5,
-    "category": "primo",
-    "image_key": "recipes/orecchiette-alle-cime-di-rapa.webp",
-    "ingredients": [
-      {
-        "amount_label": "320 g",
-        "canonical": "orecchiette",
-        "required": true
-      },
-      {
-        "amount_label": "600 g",
-        "canonical": "cime-di-rapa",
-        "required": true
-      },
-      {
-        "amount_label": "4枚",
+        "amount_label": "8",
         "canonical": "acciughe",
         "required": true
       },
       {
-        "amount_label": "2片",
-        "canonical": "aglio",
-        "required": true
-      },
-      {
-        "amount_label": "1本",
-        "canonical": "peperoncino",
-        "required": true
-      },
-      {
-        "amount_label": "60 ml",
+        "amount_label": "45 g",
         "canonical": "olio-evo",
         "required": true
       },
       {
-        "amount_label": "湯の塩分用",
-        "canonical": "sale-grosso",
-        "required": false
-      }
-    ],
-    "notes_alt": [
-      "チーズは使わない（または香り程度）のがプーリアの家庭の流儀です。"
-    ],
-    "region": "プーリア（Puglia）",
-    "slug": "orecchiette-alle-cime-di-rapa",
-    "source_url": "https://it.wikipedia.org/wiki/Orecchiette",
-    "steps_ja": [
-      "チーマ・ディ・ラーパ（cime di rapa）の葉と花蕾を洗い、硬い茎は除く。",
-      "塩を入れた湯でオレキエッテ（orecchiette）を茹で、途中で野菜を同じ鍋に加えて一緒に茹でる。",
-      "フライパンにオリーブオイル、にんにく（aglio）、唐辛子（peperoncino）、アンチョビ（acciughe）を入れ、弱火でアンチョビを溶かす。",
-      "茹で上がったパスタと野菜をフライパンに移し、茹で汁を少し加えて煽る。",
-      "オリーブオイルを回しかけて仕上げる。"
-    ],
-    "title_it": "Orecchiette alle cime di rapa",
-    "title_ja": "オレキエッテ・アッレ・チーメ・ディ・ラーパ"
-  },
-  {
-    "authenticity_score": 4,
-    "category": "secondo",
-    "image_key": "recipes/ossobuco-alla-milanese.webp",
-    "ingredients": [
-      {
-        "amount_label": "4切れ",
-        "canonical": "ossobuco",
-        "required": true
-      },
-      {
-        "amount_label": "50 g",
-        "canonical": "burro",
-        "required": true
-      },
-      {
-        "amount_label": "1個",
+        "amount_label": "300 g",
         "canonical": "cipolla",
         "required": true
       },
       {
-        "amount_label": "1本",
-        "canonical": "carota",
+        "amount_label": "q.b.",
+        "canonical": "sale",
         "required": true
-      },
-      {
-        "amount_label": "1本",
-        "canonical": "sedano",
-        "required": true
-      },
-      {
-        "amount_label": "150 ml",
-        "canonical": "vino-bianco",
-        "required": true
-      },
-      {
-        "amount_label": "約500 ml",
-        "canonical": "brodo-di-carne",
-        "required": true
-      },
-      {
-        "amount_label": "打ち粉用",
-        "canonical": "farina-00",
-        "required": true
-      },
-      {
-        "amount_label": "ひとつかみ",
-        "canonical": "prezzemolo",
-        "required": true
-      },
-      {
-        "amount_label": "1個分",
-        "canonical": "limone",
-        "required": true
-      },
-      {
-        "amount_label": "1片",
-        "canonical": "aglio",
-        "required": true
-      },
-      {
-        "amount_label": "大さじ3",
-        "canonical": "passata",
-        "required": false
       }
     ],
     "notes_alt": [
-      "トマトを加えるのはより後世の家庭的な作り方です。リゾット・アッラ・ミラネーゼを添えるのが定番です。"
+      "アンチョビの代わりにイワシ（sarde）を使うこともあります。",
+      "「magro（精進日）」に食べられた料理で、肉を使わないのが伝統です。"
     ],
-    "region": "ロンバルディア（Lombardia）",
-    "slug": "ossobuco-alla-milanese",
-    "source_url": "https://it.wikipedia.org/wiki/Ossobuco",
+    "region": "ヴェネト（Veneto）",
+    "slug": "bigoli-in-salsa",
+    "source_url": "https://ricette.giallozafferano.it/Bigoli-in-salsa.html",
     "steps_ja": [
-      "オッソブーコの周囲の膜に切り込みを入れて形崩れを防ぎ、小麦粉（farina 00）をまぶす。",
-      "バター（burro）で両面をしっかり焼き付けて取り出す。",
-      "同じ鍋で玉ねぎ（cipolla）、人参、セロリ（sedano）のソフリット（soffritto）を炒める。",
-      "肉を戻して白ワイン（vino bianco）を注いで煮詰め、ブロード（brodo di carne）を加えて蓋をし、弱火で約1時間半、返しながら煮込む。",
-      "イタリアンパセリ（prezzemolo）、レモン（limone）の皮、にんにく（aglio）を刻んでグレモラータ（gremolata）を作り、仕上げに散らす。"
+      "玉ねぎ（cipolla）の皮をむいて半分に切り、ごく薄切りにする。広い鍋にオリーブオイルと玉ねぎを入れ、色づけないよう弱火でしんなりさせる。乾きすぎる場合は少量の湯を足す。",
+      "アンチョビ（acciughe）を流水で洗って塩抜きし、中骨と側骨を取り除いて小さく切る。",
+      "玉ねぎが透き通ったらアンチョビを加え、必要に応じてパスタのゆで汁を足しながらゆっくり完全に溶かし、黒胡椒をふって、なめらかなソースにする。",
+      "生地を作る。小麦粉（farina 00）をふるって山にし、中央にくぼみを作って卵と塩ひとつまみを入れる。少しずつ粉を混ぜ込み、台に取り出して10分以上こね、なめらかにまとめて丸め、ラップで包んで常温で30分休ませる。",
+      "生地を小分けにし、ビゴリ用の押し出し器（torchio）に入れてビゴリを作る。打ち粉をした台に並べてくっつかないようにする。",
+      "たっぷりの塩水でゆで、アルデンテ（al dente）にする。ゆで汁を少量取っておく。",
+      "湯を切ってソースのフライパンに移し、熱いソースとよく和えてソースを吸わせ、すぐ熱々で供する。"
     ],
-    "title_it": "Ossobuco alla milanese",
-    "title_ja": "オッソブーコ・アッラ・ミラネーゼ"
+    "title_it": "Bigoli in salsa",
+    "title_ja": "ビゴリ・イン・サルサ（玉ねぎとアンチョビのソース）"
   },
   {
-    "authenticity_score": 3,
-    "category": "dolce",
-    "image_key": "recipes/panna-cotta.webp",
+    "authenticity_score": 5,
+    "category": "secondo",
+    "image_key": "recipes/brasato-al-barolo.webp",
     "ingredients": [
       {
-        "amount_label": "500 ml",
-        "canonical": "panna",
+        "amount_label": "1 kg",
+        "canonical": "manzo",
         "required": true
       },
       {
-        "amount_label": "60 g",
-        "canonical": "zucchero",
+        "amount_label": "1 cucchiaio",
+        "canonical": "concentrato-di-pomodoro",
         "required": true
       },
       {
-        "amount_label": "1/2本",
-        "canonical": "vaniglia",
+        "amount_label": "10 g",
+        "canonical": "burro",
         "required": true
       },
       {
-        "amount_label": "6 g",
-        "canonical": "gelatina",
-        "required": true
-      },
-      {
-        "amount_label": "100 ml",
-        "canonical": "latte",
-        "required": false
-      }
-    ],
-    "notes_alt": [
-      "フルーツソースやカラメルは地域・家庭によってさまざまです。"
-    ],
-    "region": "ピエモンテ（Piemonte）",
-    "slug": "panna-cotta",
-    "source_url": "https://it.wikipedia.org/wiki/Panna_cotta",
-    "steps_ja": [
-      "板ゼラチン（gelatina in fogli）を冷水で戻す。",
-      "鍋に生クリーム（panna）、砂糖、バニラ（vaniglia）のさやと種を入れて加熱し、沸騰直前で火を止める。",
-      "水気を絞ったゼラチンを加えて溶かす。",
-      "型に流し入れ、冷蔵庫で4時間以上冷やし固める。",
-      "型から外し、お好みのソースを添える。"
-    ],
-    "title_it": "Panna cotta",
-    "title_ja": "パンナコッタ"
-  },
-  {
-    "authenticity_score": 4,
-    "category": "zuppa",
-    "image_key": "recipes/pappa-al-pomodoro.webp",
-    "ingredients": [
-      {
-        "amount_label": "300 g",
-        "canonical": "pane-raffermo",
-        "required": true
-      },
-      {
-        "amount_label": "600 g",
-        "canonical": "pomodoro-fresco",
-        "required": true
-      },
-      {
-        "amount_label": "2片",
-        "canonical": "aglio",
-        "required": true
-      },
-      {
-        "amount_label": "ひとつかみ",
-        "canonical": "basilico",
-        "required": true
-      },
-      {
-        "amount_label": "60 ml",
+        "amount_label": "q.b.",
         "canonical": "olio-evo",
         "required": true
       },
       {
-        "amount_label": "約700 ml",
-        "canonical": "brodo-vegetale",
+        "amount_label": "q.b.",
+        "canonical": "rosmarino",
         "required": true
       },
       {
-        "amount_label": "少々",
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "750 ml",
+        "canonical": "vino-rosso",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "1 costa",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "salvia",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "chiodi-di-garofano",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cannella",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "ピエモンテ（Piemonte）",
+    "slug": "brasato-al-barolo",
+    "source_url": "https://ricette.giallozafferano.it/Brasato-al-Barolo.html",
+    "steps_ja": [
+      "人参、セロリ（sedano）、玉ねぎ（cipolla）を洗って切る。シナモン（cannella）スティックとクローブ（chiodi di garofano）をガーゼに包み、ローズマリー（rosmarino）とセージ（salvia）を束ねて香草の束（mazzetto aromatico）を作る。",
+      "牛肉（cappello del prete）を掃除して大きなボウルに入れ、野菜、にんにく（aglio）、粒胡椒、スパイスのガーゼ包み、香草の束を加える。",
+      "バローロ750mlを注いでラップをかけ、冷蔵庫で8〜12時間マリネする。",
+      "マリネ液を漉して野菜とともに取り分け、肉の水気をキッチンペーパーで拭く。",
+      "鍋でバター（burro）を溶かし、肉に塩をして全面に焼き色をつける（計4〜5分）。肉を取り出し、野菜を入れてオリーブオイルを回しかけ約3分炒める。",
+      "肉を戻してマリネ液とトマトのコンセントレートを加え、混ぜて蓋をする。沸騰させたら弱火で2時間20分、途中で肉を返しながら煮る。",
+      "肉を取り出し、スパイスとハーブを取り除く。火を止めて煮汁をハンドミキサーでなめらかにし、蓋を外して火を強め、半量に煮詰める。",
+      "肉を約1cmの厚さに切って皿に盛り、ソースをかけてローズマリーの葉先を添える。"
+    ],
+    "title_it": "Brasato al Barolo",
+    "title_ja": "ブラザート・アル・バローロ（バローロ煮込み）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "zuppa",
+    "image_key": "recipes/cacciucco-alla-livornese.webp",
+    "ingredients": [
+      {
+        "amount_label": "850 g／q.b.",
+        "canonical": "scorfano",
+        "required": true
+      },
+      {
+        "amount_label": "750 g／q.b.",
+        "canonical": "coda-di-rospo",
+        "required": true
+      },
+      {
+        "amount_label": "650 g",
+        "canonical": "polpo",
+        "required": true
+      },
+      {
+        "amount_label": "450 g",
+        "canonical": "calamari",
+        "required": true
+      },
+      {
+        "amount_label": "400 g／q.b.",
+        "canonical": "scampi",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "seppie",
+        "required": true
+      },
+      {
+        "amount_label": "1 kg",
+        "canonical": "cozze",
+        "required": true
+      },
+      {
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1 costa",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "1",
         "canonical": "peperoncino",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "pomodoro-pelato",
+        "required": true
+      },
+      {
+        "amount_label": "100 ml／80 ml",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "5 rametti／1 mazzetto",
+        "canonical": "prezzemolo",
+        "required": true
+      },
+      {
+        "amount_label": "50 ml",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.／5",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "2 l",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "pane-raffermo",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "「カッチュッコ」は魚種を多く使うのが特徴で、伝統的には「c」の数にちなみ5種類以上の魚介を用いると言われます。"
+    ],
+    "region": "トスカーナ（Toscana）",
+    "slug": "cacciucco-alla-livornese",
+    "source_url": "https://ricette.giallozafferano.it/Cacciucco-alla-livornese.html",
+    "steps_ja": [
+      "魚介類を下処理する。ムール貝（cozze）はひげと付着物を除いてたわしでこすり洗いし、蓋をした鍋で強火5分、殻が開くまで加熱して殻から外す（数個は殻付きのままにする）。",
+      "タコは掃除して足を粗く切る。コウイカ（seppie）は頭と足を外して墨袋と軟骨を取り、足と頭を刻む。ヤリイカ（calamari）は軟骨を抜き、外側の皮をむいて細切りにする。",
+      "アンコウ（coda di rospo）は皮をむき、骨に沿って身をおろす。カサゴ（scorfano）はウロコを落とし、ヒレを除いて三枚におろし、ピンセットで小骨を抜く。手長エビ（scampi）は尾、脚、殻を外して頭を残す。すべての魚のあら（scarti）は取っておく。",
+      "魚のブロードを作る。玉ねぎ（cipolla）、セロリ（sedano）、にんにく（aglio）を刻む。魚のあらを鍋に入れ、刻んだ野菜と粒胡椒を加え、白ワイン（vino bianco）で風味付け（sfumare）する。水2リットルを注ぎ、沸いたら弱火で40〜50分煮て、アクを取り、漉す。",
+      "大きな鍋に刻んだ玉ねぎ、にんにく、唐辛子（peperoncino）をオリーブオイルで炒める。刻んだタコを加えて10分、ヤリイカとコウイカを加えてさらに5分煮る。",
+      "白ワインで風味付けし、塩・胡椒で味を調え、つぶしたホールトマト（pomodori pelati）とブロード250mlを加える。蓋をして弱火で1時間10分煮る。",
+      "アンコウとカサゴの身を加え、手長エビも加えて、ブロード500mlを足し、蓋をして10分煮る。殻をむいたムール貝と殻付きのムール貝を加えて最後の10分煮る。",
+      "パンをスライスし、グリルモードのオーブンで5分トーストする。各スライスににんにくをこすりつけ、刻んだパセリをカッチュッコに加え、トーストしたパンを添えて熱々で供する。"
+    ],
+    "title_it": "Cacciucco alla livornese",
+    "title_ja": "カッチュッコ（リヴォルノ風魚介のスープ）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "dolce",
+    "image_key": "recipes/cannoli-siciliani.webp",
+    "ingredients": [
+      {
+        "amount_label": "250 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "30 g／300 g／q.b.",
+        "canonical": "zucchero",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "strutto",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "marsala",
+        "required": true
+      },
+      {
+        "amount_label": "1／q.b.",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "10 g",
+        "canonical": "aceto-di-vino",
+        "required": true
+      },
+      {
+        "amount_label": "1 pizzico",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "scorza-di-arancia",
+        "required": true
+      },
+      {
+        "amount_label": "2 g",
+        "canonical": "cannella",
+        "required": true
+      },
+      {
+        "amount_label": "1 kg",
+        "canonical": "ricotta",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cioccolato-fondente",
         "required": false
       },
       {
-        "amount_label": "適量",
-        "canonical": "sale",
+        "amount_label": "1 l",
+        "canonical": "olio-di-semi",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pistacchi",
+        "required": false
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "arancia-candita",
         "required": false
       }
     ],
     "notes_alt": [
-      "温かくても冷たくても食べられるのがトスカーナの流儀です。"
+      "詰め物は食べる直前に入れると、殻のパリパリ感が保たれます。",
+      "装飾のピスタチオやオレンジピールはお好みで。"
+    ],
+    "region": "シチリア（Sicilia）",
+    "slug": "cannoli-siciliani",
+    "source_url": "https://ricette.giallozafferano.it/Cannoli-siciliani.html",
+    "steps_ja": [
+      "前夜にリコッタ（ricotta）を水切り用のザルに入れ、一晩ホエイを切っておく。",
+      "生地を作る。小さなボウルで塩を酢に溶かす。小麦粉（farina 00）をふるってシナモン（cannella）を加え、ラード（strutto）を加えて手で混ぜ、砂糖を加える。オレンジの皮（scorza di arancia）で香りをつけ、卵とマルサラ（Marsala）を加え、最後に塩を溶かした酢を注ぐ。",
+      "手でこねてまとめ、軽く打ち粉をした台に移して丸め、ラップをかけて冷蔵庫で2時間休ませる。",
+      "水切りしたリコッタに砂糖を加え、ヘラで混ぜて、ザルで裏ごしして、なめらかなクリームにする。ダークチョコレート（cioccolato fondente）チップを混ぜ込み、ラップをかけて使うまで冷蔵する。",
+      "生地の1/3を取り（残りはラップで乾燥を防ぐ）、パスタマシンで最大の厚さから通し、折りたたみながら少しずつ薄くし、1.5mmにする。",
+      "直径10cmの抜き型で円形に抜き、カンノーリ用の筒に巻き付ける。重なる端に少量の卵黄を刷毛で塗り（筒に付けない）、軽く押して閉じる。",
+      "175℃の種子油（olio di semi）で、片方の先端を下にして入れてから離し、きつね色になるまで揚げる。途中で時々返すと、特有の気泡ができる。キッチンペーパーで油を切る。",
+      "完全に冷めたら筒を抜き、絞り袋でリコッタクリームを詰める。両端にピスタチオ（pistacchi）を散らし、オレンジの砂糖漬けを飾り、粉砂糖をふって、すぐに食べる。"
+    ],
+    "title_it": "Cannoli siciliani",
+    "title_ja": "カンノーリ・シチリアーニ"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "dolce",
+    "image_key": "recipes/cantucci.webp",
+    "ingredients": [
+      {
+        "amount_label": "100 g",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "180 g",
+        "canonical": "zucchero",
+        "required": true
+      },
+      {
+        "amount_label": "0,5 g",
+        "canonical": "ammoniaca-per-dolci",
+        "required": true
+      },
+      {
+        "amount_label": "265 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "110 g",
+        "canonical": "mandorle",
+        "required": true
+      },
+      {
+        "amount_label": "10 g",
+        "canonical": "marsala",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "scorza-di-arancia",
+        "required": true
+      },
+      {
+        "amount_label": "1 pizzico",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "burro",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "伝統的にはヴィンサントに浸して食べます。",
+      "卵黄が固い場合は少量の水か生クリームでのばしても構いません。"
     ],
     "region": "トスカーナ（Toscana）",
-    "slug": "pappa-al-pomodoro",
-    "source_url": "https://it.wikipedia.org/wiki/Pappa_al_pomodoro",
+    "slug": "cantucci",
+    "source_url": "https://ricette.giallozafferano.it/Cantucci.html",
     "steps_ja": [
-      "鍋にオリーブオイルとにんにく（aglio）、唐辛子（peperoncino）を入れて弱火で香りを出す。",
-      "皮を湯むきして刻んだ完熟トマトを加え、10分ほど煮る。",
-      "ちぎった硬いパンとブロードを加えて混ぜ、弱火で約30分煮る。",
-      "バジル（basilico）を加え、木べらで混ぜてとろりとした粥状にする。",
-      "仕上げに生のオリーブオイルを回しかけ、常温で供してもよい。"
+      "ボウルに砂糖と卵を入れ、ヘラで泡立てずに結晶を溶かすように混ぜる。",
+      "別のボウルで小麦粉（farina 00）とアンモニア膨張剤（ammoniaca per dolci）を混ぜ、塩ひとつまみを加える。",
+      "粉類を卵と砂糖の生地に加えて混ぜ、やわらかいバター（burro）を加える。手でこね、アーモンド（mandorle）、マルサラ（marsala）、無農薬オレンジ半個分のすりおろした皮を加えて全体を均一に混ぜ、ひとまとめにして台に移す。",
+      "打ち粉をして生地を2等分し、それぞれ幅約4cmの細長い棒状（filoncino）にして、間隔をあけてオーブンペーパーを敷いた天板に並べる（平らにする必要はなく、焼成中に自然に広がる）。",
+      "卵黄を溶いて表面に刷毛で塗る。",
+      "予熱した200℃のオーブン（静的）で20分焼き、取り出して数分冷ます。",
+      "斜めに約1.5cm幅に切り、再び天板に並べて、予熱した180℃のオーブンで約15分焼く。取り出して冷まし、ヴィンサント（vin santo）とともに楽しむ。"
     ],
-    "title_it": "Pappa al pomodoro",
-    "title_ja": "パッパ・アル・ポモドーロ"
+    "title_it": "Cantucci",
+    "title_ja": "カントゥッチ（プラート風アーモンドビスケット）"
   },
   {
     "authenticity_score": 4,
-    "category": "secondo",
-    "image_key": "recipes/parmigiana-di-melanzane.webp",
+    "category": "contorno",
+    "image_key": "recipes/caponata.webp",
     "ingredients": [
       {
         "amount_label": "1 kg",
@@ -578,51 +959,1533 @@
         "required": true
       },
       {
-        "amount_label": "600 ml",
-        "canonical": "passata",
+        "amount_label": "400 g",
+        "canonical": "sedano",
         "required": true
       },
       {
-        "amount_label": "300 g",
-        "canonical": "mozzarella",
+        "amount_label": "250 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "pomodoro-fresco",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "olive",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "capperi",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "pinoli",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "zucchero",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "aceto-di-vino",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "basilico",
+        "required": false
+      },
+      {
+        "amount_label": "40 g",
+        "canonical": "concentrato-di-pomodoro",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "冷たいか常温で食べるのが特徴で、翌日のほうが味がなじみます。"
+    ],
+    "region": "シチリア（Sicilia）",
+    "slug": "caponata",
+    "source_url": "https://ricette.giallozafferano.it/Caponata.html",
+    "steps_ja": [
+      "玉ねぎ（cipolla）を薄切りにし、セロリ（sedano）は輪切りにする。グリーンオリーブは半分に切って種を除く。ナスは洗って水気を拭き、約2.5cm角に切る。トマトも同様に切る。",
+      "フライパンで松の実（pinoli）を数分、きつね色になるまで乾煎りする。",
+      "深めの鍋にオリーブオイルを熱し、ナスを少量ずつ数分揚げる。きつね色になったらアミじゃくしで取り出し、キッチンペーパーを敷いたバットで油を切る。",
+      "大きな鍋にオリーブオイルをたっぷり熱して玉ねぎをしんなりするまで炒め、セロリを加えてよく炒める。ケッパー（capperi）、オリーブ、松の実、トマトを加える。",
+      "少し炒めたら蓋をし、弱火で15〜20分煮る。",
+      "小鍋で酢、トマトのコンセントレート、砂糖を混ぜて甘酢ソース（agrodolce）を作る。15〜20分たったら塩をして鍋に加え、火を強めて酢の香りが飛ぶまで混ぜる。",
+      "火を止め、揚げたナスを加えてたっぷりのバジル（basilico）で香りをつけ、よく混ぜる。耐熱皿に移して冷蔵庫に入れ、冷たいかまたは常温で供する。翌日にはさらにおいしくなる。"
+    ],
+    "title_it": "Caponata",
+    "title_ja": "カポナータ（シチリア風ナスの甘酢煮）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "contorno",
+    "image_key": "recipes/carciofi-alla-giudia.webp",
+    "ingredients": [
+      {
+        "amount_label": "4",
+        "canonical": "carciofi",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-di-semi",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "ラツィオ（Lazio）",
+    "slug": "carciofi-alla-giudia",
+    "source_url": "https://ricette.giallozafferano.it/Carciofi-alla-giudia.html",
+    "steps_ja": [
+      "マンモレ（mammole）種のアーティチョーク（carciofi）を掃除する。茎の硬い根元を切り、残った茎の外側の硬い部分を小さなナイフでむく。",
+      "外側の葉を、根元が明るい色の葉になるまで取り除く。",
+      "茎を持って、強すぎない程度にまな板にたたきつけ、葉を開く。手で広げながら、花のように開いたら、残りも同様に仕上げる。",
+      "種子油（olio di semi）を、アーティチョークの頭だけが浸る量で鍋に熱し、170℃にする（温度計で確認する）。",
+      "最初のアーティチョークを油に入れる。油はねに注意し、トングで茎を持って押さえながら6〜7分揚げる。形を保つよう、花を底に押し付ける。",
+      "終わりに近づいたら横に倒して茎も揚げ、油を切って、キッチンペーパーを敷いたバットに取り出す。同様にすべて揚げ、最後に塩をふる。"
+    ],
+    "title_it": "Carciofi alla giudia",
+    "title_ja": "カルチョーフィ・アッラ・ジュディーア（ユダヤ風アーティチョーク揚げ）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "contorno",
+    "image_key": "recipes/carciofi-alla-romana.webp",
+    "ingredients": [
+      {
+        "amount_label": "6",
+        "canonical": "carciofi",
+        "required": true
+      },
+      {
+        "amount_label": "1 mazzetto",
+        "canonical": "menta",
+        "required": true
+      },
+      {
+        "amount_label": "1 mazzetto",
+        "canonical": "prezzemolo",
+        "required": true
+      },
+      {
+        "amount_label": "3 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "170 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "limone",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "やわらかめが好みなら、煮込み時間を10分ほど延ばします。",
+      "紙をのせるのは、早く火が通り水分を保つための家庭の知恵です。"
+    ],
+    "region": "ラツィオ（Lazio）",
+    "slug": "carciofi-alla-romana",
+    "source_url": "https://ricette.giallozafferano.it/Carciofi-alla-romana.html",
+    "steps_ja": [
+      "アーティチョーク（carciofi）の外側の葉を、花冠の根元が白く見えるまで外す。根元を小さなナイフで整え、茎の皮をむく。葉の先を切り落とし、外側と茎にレモン（limone）をこすりつけて変色を防ぐ。",
+      "アーティチョークを手で広げて詰め物が入るようにし、内側と外側に塩をふる。",
+      "メンタ・ロマーナ（mentuccia）とパセリを大きな束で用意して細かく刻む。にんにく（aglio）も芽を除いて細かく刻み、ボウルで混ぜる。",
+      "香草のみじん切りをアーティチョークに詰め、やさしく押さえてから花を軽く閉じる。",
+      "厚底の大きな鍋にオリーブオイルをたっぷり熱し、アーティチョークを逆さまにして焼き色をつける。茎もすき間に入れ、火を強めてよく焼き、上部が色づいたら横に倒し、全面をトングで返しながら焼く。",
+      "白ワイン（vino bianco）を加えてアルコールを飛ばし、半分が浸る程度の熱湯を注ぐ。沸騰させたら火を弱め、蓋をして約30分煮る。",
+      "水で濡らしてしぼった紙（carta）を鍋の上にかけ、蓋をするとより早く火が通り水分が保たれる。約20分たったら紙を外し、蓋をしてさらに10分、煮汁を煮詰めるなら蓋を外して調整する。",
+      "煮汁をかけて供する。"
+    ],
+    "title_it": "Carciofi alla romana",
+    "title_ja": "カルチョーフィ・アッラ・ロマーナ（ローマ風アーティチョーク煮）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/ciceri-e-tria.webp",
+    "ingredients": [
+      {
+        "amount_label": "165 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "semola-di-grano-duro",
+        "required": true
+      },
+      {
+        "amount_label": "1 cucchiaio／q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "ceci",
         "required": true
       },
       {
         "amount_label": "80 g",
-        "canonical": "parmigiano",
-        "required": true
-      },
-      {
-        "amount_label": "ひとつかみ",
-        "canonical": "basilico",
-        "required": true
-      },
-      {
-        "amount_label": "1/2個",
         "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "2 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "3 rametti",
+        "canonical": "rosmarino",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "peperoncino",
+        "required": true
+      },
+      {
+        "amount_label": "3 foglie",
+        "canonical": "alloro",
+        "required": true
+      },
+      {
+        "amount_label": "350 g",
+        "canonical": "brodo-vegetale",
+        "required": true
+      },
+      {
+        "amount_label": "250 ml",
+        "canonical": "olio-di-semi",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "プーリア（Puglia）",
+    "slug": "ciceri-e-tria",
+    "source_url": "https://ricette.giallozafferano.it/Ciceri-e-tria.html",
+    "steps_ja": [
+      "前夜にひよこ豆（ceci）を水に浸けて戻す。野菜のブロード（brodo vegetale）を作る。玉ねぎ（cipolla）はみじん切りにする。",
+      "大きな鍋にオリーブオイルと皮をむいたにんにく（aglio）2片を入れ、にんにくがきつね色になったら取り出す。玉ねぎを加えて混ぜ、くっつかないよう水かブロードを足しながら弱火でしんなりさせる。",
+      "約10分後、種を除いて刻んだ唐辛子（peperoncino）、ローズマリー（rosmarino）、ローリエ（alloro）を加える。",
+      "水気を切ったひよこ豆を加えて塩をし、蓋をして約2時間、ブロードを少しずつ足しながら煮る。",
+      "生地を作る。小麦粉（farina 00）00とセモリナ粉をふるい、常温の水とオリーブオイルを少しずつ加えて、フォークで混ぜる。手でこね、軽く油を塗った台でなめらかになるまでこね、ラップで包んで常温で30分以上休ませる。",
+      "パスタマシンで2〜3mmの薄さにのばし、タリアテッレにカットして8〜9cmの長さに切る。ひとつずつねじって螺旋状にし、ザルの上で2時間以上乾燥させる。",
+      "種子油（olio di semi）を170℃に熱し、乾いた生地の総重量の40%を少量ずつ揚げ、きつね色になったら油を切る。",
+      "残りの生地を、たっぷりの塩水で約1分ゆでる。湯を切り、煮上がったひよこ豆の鍋に直接加えて混ぜ、味をなじませる。皿に盛り、揚げたトリア（tria）を飾って供する。"
+    ],
+    "title_it": "Ciceri e tria",
+    "title_ja": "チチェリ・エ・トリア（サレント風ひよこ豆と揚げ麺のパスタ）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "secondo",
+    "image_key": "recipes/coda-alla-vaccinara.webp",
+    "ingredients": [
+      {
+        "amount_label": "1 kg",
+        "canonical": "coda-di-manzo",
+        "required": true
+      },
+      {
+        "amount_label": "2,5 kg",
+        "canonical": "pomodoro-pelato",
+        "required": true
+      },
+      {
+        "amount_label": "70 g",
+        "canonical": "prosciutto-crudo",
+        "required": true
+      },
+      {
+        "amount_label": "2",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "2 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "chiodi-di-garofano",
+        "required": true
+      },
+      {
+        "amount_label": "250 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pangrattato",
         "required": false
       },
       {
-        "amount_label": "適量",
+        "amount_label": "q.b.",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "pinoli",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "uvetta",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "cioccolato-fondente",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "セロリのソースは煮込みの途中で加えるのが本来のローマ流で、甘み・苦み・酸味のコントラストが特徴です。",
+      "パン粉のトーストは盛り付け用の添えものとして出します。"
+    ],
+    "region": "ラツィオ（Lazio）",
+    "slug": "coda-alla-vaccinara",
+    "source_url": "https://ricette.giallozafferano.it/Coda-alla-vaccinara.html",
+    "steps_ja": [
+      "牛テール（coda）を関節に沿って包丁で切り分け、長さ5〜8cmほどのぶつ切りにする。",
+      "鍋に生ハム（prosciutto crudo）の脂身（grasso di prosciutto crudo）とオリーブオイルを入れてソフリット（soffritto）にし、牛テールを加える。塩をふり、にんにく（aglio）と刻んだ玉ねぎ（cipolla）を入れて香りをつけ、クローブ（chiodi di garofano）を加える。",
+      "白ワイン（vino bianco）を注いで煮立たせ（sfumare）、蓋をして強火で10分煮る。",
+      "ホールトマト（pelati）を加え、必要ならひたひたになるまで水を足してよく混ぜ、蓋をして強火で2〜3時間煮る。ときどき混ぜ、煮詰まりすぎたら水を足す。",
+      "その間にセロリ（sedano）のソースを作る。レーズン（uvetta）を冷水に浸けておく。セロリは葉を落として小さく切り、外側の筋を取り除いて、沸騰した湯で10〜15分ゆでて柔らかくする。",
+      "ゆでたセロリを少量のゆで汁とともにハンドブレンダーでなめらかにし、すりおろしたビターチョコレート、水気を切ったレーズン、松の実（pinoli）を加える。",
+      "鍋のソースをお玉1杯分加えて混ぜ、このセロリのソースを煮込み鍋に戻して仕上げの煮込みを続ける。肉が柔らかく、ほろほろに崩れない程度になれば出来上がり。",
+      "塩で味を調え、フライパンで焦がさないようにトーストしたパン粉（pangrattato）を添えて供する。"
+    ],
+    "title_it": "Coda alla vaccinara",
+    "title_ja": "コーダ・アッラ・ヴァッチナーラ（牛テールのトマト煮込み）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "secondo",
+    "image_key": "recipes/costoletta-alla-milanese.webp",
+    "ingredients": [
+      {
+        "amount_label": "1 kg",
+        "canonical": "vitello",
+        "required": true
+      },
+      {
+        "amount_label": "4",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "pangrattato",
+        "required": true
+      },
+      {
+        "amount_label": "300 g／100 g",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "patate",
+        "required": true
+      },
+      {
+        "amount_label": "1 rametto",
+        "canonical": "rosmarino",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "仕上げのマルドン塩は好みで。",
+      "揚げ焼きに使う澄ましバターはミラノ伝統の脂で、風味が決め手です。"
+    ],
+    "region": "ロンバルディア（Lombardia）",
+    "slug": "costoletta-alla-milanese",
+    "source_url": "https://ricette.giallozafferano.it/Cotoletta-alla-milanese.html",
+    "steps_ja": [
+      "仔牛の骨付きロース（carré di vitello）から骨の間に包丁を入れて、1本約250gの骨付きコストレッタ4枚を切り出す。骨の薄皮をナイフでこそげ取り、骨を少し短くして火の通りを揃え、肉たたきで厚みを均一になるように軽くたたく。余分な筋も取る。",
+      "卵をボウルに割って、泡立てすぎないよう溶きほぐす。パン粉（pangrattato）は広めの容器に移す。",
+      "コストレッタを骨のほうから持ち、パン粉→卵→パン粉の順にくぐらせ、手でしっかり押さえて衣を密着させる。もう一度卵とパン粉をくぐらせて二重の衣（doppia panatura）にし、肉を潰しすぎないよう押さえる。",
+      "包丁の腹で軽くたたいて衣を整え、刃の背で格子状の筋をつける。",
+      "付け合わせ：ratte種のじゃがいも（patata）を重曹少々を入れた水で洗って拭き、スライサーで2〜3mm厚にして水に入れる。塩を加えた沸騰湯で約1分半湯通しし、冷水で軽く冷まして水気を拭く。",
+      "フライパンに澄ましバター（burro chiarificato）を溶かし、じゃがいも、皮付きでつぶしたにんにく（aglio）1片、ローズマリー（rosmarino）1枝を入れ、強火で時々返しながら焼く。",
+      "別の大きなフライパンに澄ましバターを溶かし、熱いが焦げない温度で、格子の筋をつけた面を下にしてコストレッタを置く。約4分で黄金色になったら返し、スプーンで脂を骨にかけて骨を白く仕上げる。さらに約4分、中がピンク色になるまで焼く。",
+      "じゃがいもに塩・こしょうをし、キッチンペーパーで余分な脂を切る。コストレッタも同様に脂を切り、皿にじゃがいもと盛り付け、マルドン塩をふって熱いうちに供する。"
+    ],
+    "title_it": "Costoletta alla milanese",
+    "title_ja": "コトレッタ・アッラ・ミラネーゼ（ミラノ風仔牛のカツレツ）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "antipasto",
+    "image_key": "recipes/farinata-di-ceci.webp",
+    "ingredients": [
+      {
+        "amount_label": "300 g",
+        "canonical": "farina-di-ceci",
+        "required": true
+      },
+      {
+        "amount_label": "900 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "50 g／70 g",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "10 g",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": false
+      }
+    ],
+    "notes_alt": [
+      "チーズやサルーミ（生ハムなど）を添えて食べるのもおすすめです。"
+    ],
+    "region": "リグーリア（Liguria）",
+    "slug": "farinata-di-ceci",
+    "source_url": "https://ricette.giallozafferano.it/Farinata-di-ceci.html",
+    "steps_ja": [
+      "大きなボウルにひよこ豆粉（farina di ceci）と水を入れ、手動の泡立て器でよく混ぜてなめらかな生地にする。",
+      "ボウルに蓋をして、室温で少なくとも6時間、できれば一晩休ませる（10時間を超える場合は冷蔵庫へ）。",
+      "休ませたら、表面に浮いた泡を網じゃくしで取り除き、底に沈んだ粉をもう一度泡立て器で混ぜ込む。オリーブオイルと塩を加えてよく混ぜる。",
+      "直径32cmのアルミ型にオリーブオイルをたっぷり塗り、生地の3分の1を流し入れる。この分量で同サイズの型3枚分になる。フォークで軽く混ぜてオイルの斑を防ぐ。",
+      "予熱した250℃のオーブン（静置式）の最下段で10分焼き、中段に移してさらに10〜15分、表面がきれいな黄金色になるまで焼く。",
+      "焼き上がりに挽きたての黒胡椒（pepe nero）をふり、切り分けてすぐに供する。"
+    ],
+    "title_it": "Farinata di ceci",
+    "title_ja": "ファリナータ（ひよこ豆粉のクレープ焼き）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "secondo",
+    "image_key": "recipes/fegato-alla-veneziana.webp",
+    "ingredients": [
+      {
+        "amount_label": "600 g",
+        "canonical": "fegato-di-vitello",
+        "required": true
+      },
+      {
+        "amount_label": "800 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1 foglia",
+        "canonical": "alloro",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "ポレンタを添えて食べるのが定番です。"
+    ],
+    "region": "ヴェネト（Veneto）",
+    "slug": "fegato-alla-veneziana",
+    "source_url": "https://ricette.giallozafferano.it/Fegato-alla-veneziana.html",
+    "steps_ja": [
+      "玉ねぎ（cipolla）の皮をむき、厚さ約5mmの輪切りにする。",
+      "フライパンにオリーブオイルとローリエ（alloro）1枚を入れて温め、玉ねぎを加えて弱火で15分、色づけずにしんなりと蒸し煮（appassire）にする。",
+      "その間にレバー（fegato）の薄皮と筋を取り除き、幅約2cmの細切りにする。",
+      "玉ねぎがしんなりしたらレバーを加えて火を強め、2分ほど混ぜながら炒める。",
+      "白ワイン（vino bianco）を注いで煮立たせ、塩・こしょうをして、さらに数分火を通す。",
+      "火を止めてバター（burro）を加え、よく混ぜて溶かし込み、クリーミーに仕上げる。ポレンタ（polenta）を添えて供する。"
+    ],
+    "title_it": "Fegato alla veneziana",
+    "title_ja": "フェガート・アッラ・ヴェネツィアーナ（ヴェネツィア風仔牛レバーと玉ねぎ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "lievitato",
+    "image_key": "recipes/focaccia-col-formaggio-di-recco.webp",
+    "ingredients": [
+      {
+        "amount_label": "800 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "420 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "16 g",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "40 g／20 g",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "800 g",
+        "canonical": "crescenza",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "表面に塗るのは、オイルを数滴たらす方法でも、塩水を塗る方法でもよい。家庭用オーブンには塩水を塗る方法がおすすめとされています。"
+    ],
+    "region": "リグーリア（Liguria）",
+    "slug": "focaccia-col-formaggio-di-recco",
+    "source_url": "https://ricette.giallozafferano.it/Focaccia-col-formaggio.html",
+    "steps_ja": [
+      "スタンドミキサーのフックに、強力粉（farina Manitoba）、室温の水、塩、オリーブオイルを入れ、低速で4〜5分こねる。生地がまとまったら、やや速度を上げて（高速にはしない）さらに4〜5分こね、なめらかで均一な生地にする。",
+      "作業台に取り出し、軽く打ち粉をして平らにのばし、左右から交互に内側へ折りたたむ。ラップで包み、室温で20分休ませる。",
+      "生地を4つに分割する（300g×2、350g×2）。丸めて（pirlare）底をつまんで閉じ、間隔をあけて天板に並べ、ラップをして冷蔵庫で約1時間休ませる。その後室温に10分戻す。",
+      "大きいほうの生地（350g）を打ち粉をした台で麺棒でのばす。30×40cmの型より大きい長方形で、厚さ約1mmの均一な薄さにする。のばしている間に縮むときは少し休ませる。",
+      "型にオリーブオイル10gを塗って生地を敷き、縁をはみ出させる。クレシェンツァ（crescenza）約400gを一口大にちぎり、数cmずつあけて並べ、刷毛でオイルを数滴たらす。",
+      "小さいほうの生地（300g）を、ベールのように薄く、型より大きくのばす。手の甲で支えながら持ち上げ、破れないようにかぶせる。縁をしっかり押さえて閉じる。",
+      "指でつまんで1列につき3か所ほど穴をあけ（焼成中に気泡ができないようにする）、水・塩ひとつまみ・オイル少々で作った塩水を刷毛で塗る。麺棒を縁に転がして余分な生地を切り落とし、縁を軽く押さえて閉じる。",
+      "予熱した250℃のオーブン（静置式）で約7〜8分焼く。もう1枚も同様に作って焼き、切り分けて供する。"
+    ],
+    "title_it": "Focaccia col formaggio (di Recco)",
+    "title_ja": "フォカッチャ・コル・フォルマッジョ（レッコ風チーズのフォカッチャ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "primo",
+    "image_key": "recipes/fregola-con-arselle.webp",
+    "ingredients": [
+      {
+        "amount_label": "250 g",
+        "canonical": "fregola",
+        "required": true
+      },
+      {
+        "amount_label": "1 kg",
+        "canonical": "vongole",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "pomodoro-pelato",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "2 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "1 cucchiaio",
+        "canonical": "prezzemolo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
         "canonical": "olio-evo",
         "required": true
       }
     ],
     "notes_alt": [
-      "エミリア地方ではなすを焼き、卵を使わない流儀があります。"
+      "蒸し汁が足りなければ、ぬるま湯か野菜のブロード（brodo vegetale）を足します。",
+      "arselleはサルデーニャ方言でのあさり（vongole）の呼び名です。"
+    ],
+    "region": "サルデーニャ（Sardegna）",
+    "slug": "fregola-con-arselle",
+    "source_url": "https://ricette.giallozafferano.it/Fregola-con-arselle.html",
+    "steps_ja": [
+      "あさり（arselle）を1個ずつ軽くたたいて砂が詰まっていないか確かめる（砂が多いと衝撃で口が開く）。塩水に2時間ほど浸けて砂抜きし、水気を切って洗い、割れたり開いたりしたものは捨てる。",
+      "大きな鍋にオリーブオイルと皮をむいたにんにく（aglio）1片を入れて温め、あさりを入れて白ワイン（vino bianco）を注ぎ、蓋をして最大火力で4〜5分、ときどき鍋を揺すって殻を開かせる。",
+      "目の細かいざるかガーゼで蒸し汁を漉し、にんにくは取り除く。あさりの半分は飾り用に殻付きのまま、残り半分は身を殻から外す。身と蒸し汁は取っておく。",
+      "別の鍋にオイルとにんにく1片を入れて温め、にんにくを取り出して、細かくつぶしたホールトマト（pelati）を加え、中火で2分ほど煮る。",
+      "フレーゴラ（fregola）を加えて混ぜ、リゾットのように、あさりの蒸し汁をお玉1杯ずつ加えながら煮ていく。塩・こしょうで味を調える。",
+      "仕上がりの1分前にあさりを戻して混ぜ、火を止めて刻んだパセリを加える。もう一度混ぜて皿に盛り、黒胡椒（pepe nero）をふる。"
+    ],
+    "title_it": "Fregola con arselle",
+    "title_ja": "フレーゴラ・コン・アルセッレ（サルデーニャ風フレーゴラとあさりのリゾット風）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "secondo",
+    "image_key": "recipes/gateau-di-patate.webp",
+    "ingredients": [
+      {
+        "amount_label": "1,5 kg",
+        "canonical": "patate",
+        "required": true
+      },
+      {
+        "amount_label": "250 g",
+        "canonical": "prosciutto-cotto",
+        "required": true
+      },
+      {
+        "amount_label": "250",
+        "canonical": "mozzarella",
+        "required": true
+      },
+      {
+        "amount_label": "70 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "3",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pangrattato",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "burro",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "生地が乾きすぎるときはミルクを、やわらかすぎるときはすりおろしチーズを足して調整します。"
+    ],
+    "region": "カンパニア（Campania）",
+    "slug": "gateau-di-patate",
+    "source_url": "https://ricette.giallozafferano.it/Gateau-di-patate.html",
+    "steps_ja": [
+      "じゃがいも（patata）を大鍋に入れ、たっぷりの水をかぶせる。沸騰してから40〜50分、中心にフォークがすっと通るまでゆでる。",
+      "水気を切り、熱いうちに半分に切って皮を上にしてポテトマッシャーに入れ、つぶす。皮は途中で取り除く。",
+      "じゃがいもが冷めるあいだに、ハム（prosciutto cotto）と燻製モッツァレッラ（provola/mozzarella affumicata）を約1.5cmの角切りにする。",
+      "人肌程度に冷めたじゃがいもに、卵、すりおろしたパルミジャーノ、ハムとチーズの角切り、塩、こしょうを加え、手でよく混ぜ合わせる。硬さはミルクかチーズで調整する。",
+      "30×22cmの耐熱皿にバター（burro）を塗ってパン粉（pangrattato）をふり、生地を入れて表面をならす。上からパン粉とバターの小片をたっぷりのせる。",
+      "予熱した200℃のオーブン（静置式）で約40分焼き、グリルに切り替えてさらに5分焼き色をつける。取り出して約10分休ませてから供する。"
+    ],
+    "title_it": "Gateau di patate",
+    "title_ja": "ガトー・ディ・パターテ（ナポリ風じゃがいものガットー）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "antipasto",
+    "image_key": "recipes/impepata-di-cozze.webp",
+    "ingredients": [
+      {
+        "amount_label": "2 kg",
+        "canonical": "cozze",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "prezzemolo",
+        "required": false
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "limone",
+        "required": false
+      }
+    ],
+    "notes_alt": [
+      "黒胡椒は挽きたてを使うと香りがより強く出ます。",
+      "好みでレモンとパセリを添えます。"
+    ],
+    "region": "カンパニア（Campania）",
+    "slug": "impepata-di-cozze",
+    "source_url": "https://ricette.giallozafferano.it/Impepata-di-cozze.html",
+    "steps_ja": [
+      "ムール貝（cozze）がすべて閉じていることを確かめ、割れたものや開いたものは捨てる。小ナイフで足糸（ひげ）を取り除き、新しいたわしで汚れをこすり落として、よく洗う。",
+      "大きな鍋を熱し、ムール貝を入れてすぐに挽きたての黒胡椒（pepe nero）をたっぷりふる。",
+      "蓋をして貝がすっかり開くまで、ときどき鍋を揺すって混ぜながら3〜4分加熱する。",
+      "蓋を取り、器に盛って、くし形のレモン（limone）と刻んだパセリを好みで添える。"
+    ],
+    "title_it": "Impepata di cozze",
+    "title_ja": "インペパータ・ディ・コッツェ（ムール貝の黒胡椒蒸し）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "secondo",
+    "image_key": "recipes/lampredotto.webp",
+    "ingredients": [
+      {
+        "amount_label": "1 kg",
+        "canonical": "lampredotto",
+        "required": true
+      },
+      {
+        "amount_label": "8",
+        "canonical": "pane-raffermo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "salsa-verde",
+        "required": true
+      },
+      {
+        "amount_label": "4 l",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "2",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "2 coste",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "pomodoro-fresco",
+        "required": true
+      },
+      {
+        "amount_label": "700 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "65 g",
+        "canonical": "concentrato-di-pomodoro",
+        "required": true
+      },
+      {
+        "amount_label": "1 mazzetto",
+        "canonical": "basilico",
+        "required": true
+      },
+      {
+        "amount_label": "1 mazzetto",
+        "canonical": "salvia",
+        "required": true
+      },
+      {
+        "amount_label": "1 rametto",
+        "canonical": "menta",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cannella",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "origano",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale-grosso",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "ピリ辛オイルは好みでかけます。",
+      "煮汁にパンの上半分をくぐらせる食べ方（bagnato）が定番です。"
+    ],
+    "region": "トスカーナ（Toscana）",
+    "slug": "lampredotto",
+    "source_url": "https://ricette.giallozafferano.it/Lampredotto.html",
+    "steps_ja": [
+      "玉ねぎ（cipolla）は皮をむいて粗く切り、にんじん2本は皮をむいて端を切り落として、セロリ（sedano）とともに粗く切る。トマトは4等分にする。",
+      "背の高い大きな鍋に野菜、水4リットル、ランプレドット（lampredotto）を入れて火にかける。トマトのパッサータ、濃縮トマト、粗塩、黒胡椒（pepe nero）、乾燥オレガノ（origano）、シナモン（cannella）パウダーを加え、バジル（basilico）・セージ（salvia）・ミント（menta）も加える。",
+      "蓋をして約1時間煮る。アクを取る必要はない。",
+      "1時間たったら、パニーノ（panino）を半分に切り、上半分の中身を少し取り除く。",
+      "煮上がったランプレドットを取り出し、まな板かステンレスのバットの上で、赤身と脂身の部分が混ざるように切る。",
+      "パンの下半分にランプレドットをのせ、塩ひとつまみ、挽きたての黒胡椒、サルサ・ヴェルデ（salsa verde）小さじ1、好みでピリ辛オイルをかける。",
+      "パンの上半分を煮汁に軽く浸してから閉じ、パニーノにして食べる。"
+    ],
+    "title_it": "Lampredotto",
+    "title_ja": "ランプレドット（フィレンツェ風牛の第四胃のパニーノ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "primo",
+    "image_key": "recipes/lasagne-alla-bolognese.webp",
+    "ingredients": [
+      {
+        "amount_label": "175 g",
+        "canonical": "semola-di-grano-duro",
+        "required": true
+      },
+      {
+        "amount_label": "75 g／50 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "125 g",
+        "canonical": "spinaci",
+        "required": true
+      },
+      {
+        "amount_label": "1／2",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "700 g",
+        "canonical": "manzo-macinato",
+        "required": true
+      },
+      {
+        "amount_label": "350 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "270 g",
+        "canonical": "pancetta",
+        "required": true
+      },
+      {
+        "amount_label": "110 g",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "110 g",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "110 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "350 g",
+        "canonical": "brodo-vegetale",
+        "required": true
+      },
+      {
+        "amount_label": "110 g",
+        "canonical": "vino-rosso",
+        "required": true
+      },
+      {
+        "amount_label": "2 cucchiai",
+        "canonical": "concentrato-di-pomodoro",
+        "required": true
+      },
+      {
+        "amount_label": "6 cucchiai",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "800 g",
+        "canonical": "latte",
+        "required": true
+      },
+      {
+        "amount_label": "50 g／q.b.",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "noce-moscata",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "parmigiano",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "本来のボローニャ風はほうれん草入りの緑のラザーニャ（lasagne verdi）が伝統的です。"
+    ],
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "slug": "lasagne-alla-bolognese",
+    "source_url": "https://ricette.giallozafferano.it/Lasagne-alla-Bolognese.html",
+    "steps_ja": [
+      "ラグー（ragù）を作る。玉ねぎ（cipolla）・セロリ（sedano）・にんじん、生パンチェッタ（pancetta fresca）を包丁で細かく刻む。鍋で温めたオイルにパンチェッタを入れてよく色づくまで炒め、野菜のソフリット（soffritto）を加えて、弱めの中火でゆっくりしんなりさせる。",
+      "火を強めて牛ひき肉を加え、ほぐしながら10分ほど、ジュージューと音がして水分が飛ぶまで炒める。赤ワイン（vino rosso）を注いで完全にアルコールを飛ばし、ダブル濃縮トマトを加え、パッサータと熱いブロードを加える。蓋をして弱火で約2時間煮込み、途中で塩・こしょうをする。濃い橙色で、とろりとしたソースに仕上げる。",
+      "ほうれん草（spinaci）の生地（sfoglia）を作る。ほうれん草を少量の水で蓋をして5〜6分しんなりするまで蒸し煮にし、水気を切って冷まし、しっかり絞る。卵1個・卵黄2個とともにミキサーでピューレ状にする。",
+      "台にセモリナ粉と00粉をのせて中央にくぼみを作り、ほうれん草の卵液を入れてフォークで少しずつ混ぜ込む。手でなめらかな塊になるまでこね、ラップで包んで室温で30分休ませる。",
+      "ベシャメッラ（besciamella）を作る。牛乳を沸騰させないよう温める。別の鍋でバター（burro）を溶かし、小麦粉（farina 00）を一度に加えて数分炒め、金色のルー（roux）にする。温かい牛乳を3回に分けて加えてよく混ぜ、塩とナツメグ（noce moscata）で味を調え、クリーミーでやや流れる程度の濃度になるまで混ぜる。ラップを密着させて取っておく。",
+      "休ませた生地をパスタマシンで、最も厚い設定から徐々に薄くして、厚さ約0.5mmにのばす。26×17cmの長方形に切る（生の状態で使う型より1cm小さく）。軽く塩を加えた沸騰湯に1枚ずつ入れて30〜40秒ゆで、網じゃくしで取り出して、布巾の上で水気をとる。重ならないよう並べる。",
+      "30×20cmの耐熱皿の底にベシャメッラの薄い層、次にラグーを広げる。生地1枚をのせ、ベシャメッラ、ラグー、すりおろしたパルミジャーノを重ねる。この手順を繰り返して計6層にする。",
+      "最上層は残りのラグーで覆い、パルミジャーノをふり、バターの小片を散らす。予熱した170℃のオーブン（静置式）で40分焼き、少し冷ましてから供する。"
+    ],
+    "title_it": "Lasagne alla bolognese",
+    "title_ja": "ラザーニャ・アッラ・ボロネーゼ（ほうれん草入り生地のボロネーゼ風ラザーニャ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "primo",
+    "image_key": "recipes/malloreddus.webp",
+    "ingredients": [
+      {
+        "amount_label": "400 g",
+        "canonical": "semola-di-grano-duro",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "ソースやラグーとよく合う、貝形の生パスタです。"
+    ],
+    "region": "サルデーニャ（Sardegna）",
+    "slug": "malloreddus",
+    "source_url": "https://ricette.giallozafferano.it/Malloreddus.html",
+    "steps_ja": [
+      "ボウルにセモリナ粉（semola rimacinata）と、水の約3分の2を入れる。残りの水は生地が乾きすぎるときだけ使う。塩ひとつまみを加える。",
+      "まずフォークで混ぜて粉に水を吸わせ、台に移して、手でなめらかな塊になるまでこねる。",
+      "ボウルをかぶせて室温で15〜20分休ませる。",
+      "生地をスケッパー（tarocco）で小さく分け、直径約5mmの細い棒状にのばす。ニョッキ用に追加の粉は使わない（生地が扱いにくくなるため）。",
+      "スケッパーで約8mmの長さに切り分け、溝のあるニョッキ板（rigagnocchi）の上で、切り口を上にして転がして、貝の形にする。",
+      "生地がなくなるまで繰り返し、軽く打ち粉をした布巾か台の上に並べる。"
+    ],
+    "title_it": "Malloreddus",
+    "title_ja": "マッロレッドゥス（サルデーニャのセモリナ小型パスタ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "zuppa",
+    "image_key": "recipes/minestrone-alla-genovese.webp",
+    "ingredients": [
+      {
+        "amount_label": "180 g",
+        "canonical": "ditalini",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "fagioli-borlotti",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "fagiolini",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "zucchine",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "patate",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "bietola",
+        "required": true
+      },
+      {
+        "amount_label": "1 costa",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "1/2",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "6",
+        "canonical": "pomodorini",
+        "required": true
+      },
+      {
+        "amount_label": "2 cucchiai",
+        "canonical": "pesto-alla-genovese",
+        "required": true
+      },
+      {
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "brodo-vegetale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "ペストは火から下ろしてから加えると風味が保たれます。"
+    ],
+    "region": "リグーリア（Liguria）",
+    "slug": "minestrone-alla-genovese",
+    "source_url": "https://ricette.giallozafferano.it/Minestrone-alla-genovese.html",
+    "steps_ja": [
+      "野菜のブロード（brodo vegetale）を用意する。セロリ（sedano）、にんじん、玉ねぎ（cipolla）をブリュノワーズ（brunoise）に切り、ズッキーニ（zucchine）とじゃがいも（patata）は1cm角に、ミニトマト（pomodorini）は半分に切る。いんげんは菱形に、生のボルロッティ豆（fagioli borlotti）は莢から出し、ビエトラ（bietola）は粗い短冊に切る。",
+      "鍋にオイルを熱し、玉ねぎ・にんじん・セロリを入れ、つぶしたにんにく（aglio）も加えて数分蒸し煮にする。",
+      "じゃがいも、豆、ズッキーニ、いんげんを順に加え、塩・こしょうをして、さらに2分ほど混ぜながら煮る。",
+      "ミニトマトとビエトラを加え、ブロードをかぶるまで注ぎ、蓋をして弱火で約30分煮る。",
+      "にんにくを取り除いてパスタ（ditalini）を入れ、必要ならブロードを足し、蓋をしてパスタが煮えるまで煮る。塩・こしょうで味を調える。",
+      "器に盛って、ジェノヴェーゼ・ペスト（pesto）をたっぷり1杯のせ、バジルの葉を飾り、生のオイルを回しかける。"
+    ],
+    "title_it": "Minestrone alla genovese",
+    "title_ja": "ミネストローネ・アッラ・ジェノヴェーゼ（ジェノヴァ風野菜スープ）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/orecchiette-con-le-cime-di-rapa.webp",
+    "ingredients": [
+      {
+        "amount_label": "1 kg",
+        "canonical": "cime-di-rapa",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "pangrattato",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "3 filetti",
+        "canonical": "acciughe",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "semola-di-grano-duro",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "プーリア（Puglia）",
+    "slug": "orecchiette-con-le-cime-di-rapa",
+    "source_url": "https://ricette.giallozafferano.it/Orecchiette-con-le-cime-di-rapa.html",
+    "steps_ja": [
+      "台にセモリナ粉（semola rimacinata）を山にして中央にくぼみを作り、塩ひとつまみと室温の水を入れ、指で粉を取り込みながら、約10分こねて均一でなめらかな生地にする。丸めて布巾をかぶせ、室温で約15分休ませる。",
+      "生地の一部を取り分け、残りは布巾をかけておく。取り分けた生地を直径約1cmの棒状にのばし、カッターで約1cmに切り分ける。",
+      "刃の丸いナイフで、1個ずつ手前に引いて貝形にし、指に返して裏返す。生地がなくなるまで繰り返し、プーリア名物のオレキエッテ（orecchiette）を作る。",
+      "チーメ・ディ・ラパ（cime di rapa）は外側の葉を取り除き、内側の葉と花の部分だけを残して洗い、水気をよく切る。塩を入れた湯をたっぷり沸かしておく。",
+      "大きなフライパンにオイルの半量とパン粉（pangrattato）を入れ、中火できれいな黄金色になるまで炒って取り出しておく。",
+      "湯が沸いたらチーメ・ディ・ラパを入れて約5分ゆで、同じ鍋にオレキエッテを入れてさらに約5分ゆでる。",
+      "別のフライパンに残りのオイル、皮付きでつぶしたにんにく（aglio）、油を切ったアンチョビ（acciughe）3枚を入れ、木べらで溶かしながら数分炒める。にんにくを取り出して火を止める。",
+      "オレキエッテとチーメ・ディ・ラパをソースのフライパンに直接湯切りして入れ、さっと炒め、塩で味を調える。皿に盛り、最後に生のオイルと炒ったパン粉をかける。"
+    ],
+    "title_it": "Orecchiette con le cime di rapa",
+    "title_ja": "オレキエッテ・コン・レ・チーメ・ディ・ラパ（プーリア風オレキエッテとかぶの菜花）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/pansoti.webp",
+    "ingredients": [
+      {
+        "amount_label": "500 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "2／1",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "1 pizzico／q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "800 g",
+        "canonical": "bietola",
+        "required": true
+      },
+      {
+        "amount_label": "180 g",
+        "canonical": "prescinseua",
+        "required": true
+      },
+      {
+        "amount_label": "50 g／75 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "maggiorana",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "noce-moscata",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
+        "canonical": "noci",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "pane-raffermo",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "latte",
+        "required": true
+      },
+      {
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "詰め物のプレシンセーアは牛のリコッタで代えられることがあります。",
+      "野草のミックスの代わりにボリッジとビエトラを使う方法もあります。"
+    ],
+    "region": "リグーリア（Liguria）",
+    "slug": "pansoti",
+    "source_url": "https://ricette.giallozafferano.it/Pansoti.html",
+    "steps_ja": [
+      "クルミソース（salsa di noci）を作る。固いパンの皮を取り、白い中身を粗くちぎって牛乳に浸し、手でつぶして吸わせ、クリーミーで粒の残る状態にして取っておく。",
+      "にんにく（aglio）の芯を取り、すり鉢（mortaio）でクリーム状につぶす。殻を取ったクルミ200gを加えて均一になるまでつぶし、パンを加えてさらに練る。マヨラナの葉、オイルを少しずつ加え、パルミジャーノを加えて練り、塩ひとつまみで調える。クリーミーで少し粒の残る固さにし、使うまで取っておく。",
+      "生パスタを作る。台に小麦粉（farina 00）をのせて中央にくぼみを作り、卵と塩ひとつまみを入れて手でこねはじめる。卵が吸われたら白ワイン（vino bianco）を加え、少し混ぜてから、水を少しずつ加えながらこねる（粉の吸い具合で水の量を加減する）。数分力強くこねて、布巾やボウルをかぶせて室温で約30分休ませる。",
+      "詰め物（ripieno）を作る。伝統的には、季節ごとに摘む野草の混合（リグーリア方言でプレボッジョン）を使う。野草（またはボリッジとビエトラ）の硬い茎を切って洗い、3〜4分ゆでて氷水に取り、色を保つ。水気をよく絞って細かく刻む。",
+      "ボウルに刻んだ葉野菜、プレシンセーア（prescinseua）、すりおろしたパルミジャーノ、卵、すりおろしたナツメグ（noce moscata）、生のマヨラナ、塩ひとつまみを入れて混ぜる。",
+      "生地をパスタマシンで薄い帯状にのばし、刃の滑らかなパスタカッターで一辺8〜10cmの正方形に切る。中央に詰め物を小さじ1のせ、縁に水を軽く塗って三角に折り、先端を折り返して両端を合わせて閉じ、トルテッロのような形にする。",
+      "沸騰湯に塩を入れ、約7分ゆでる。クルミソースをゆで汁で少しのばし、湯切りしたパンソッティをソースのボウルに直接入れて混ぜる。生のマヨラナを飾って供する。"
+    ],
+    "title_it": "Pansoti",
+    "title_ja": "パンソッティ（リグーリアの三角詰め物パスタ クルミソース）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "antipasto",
+    "image_key": "recipes/panzanella.webp",
+    "ingredients": [
+      {
+        "amount_label": "350 g",
+        "canonical": "pane-raffermo",
+        "required": true
+      },
+      {
+        "amount_label": "220 g",
+        "canonical": "pomodoro-fresco",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "cetrioli",
+        "required": true
+      },
+      {
+        "amount_label": "90 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "basilico",
+        "required": true
+      },
+      {
+        "amount_label": "250 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "aceto-di-vino",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "本場ではきゅうりを入れない流派もあり、具材にはさまざまなバリエーションがあります。"
+    ],
+    "region": "トスカーナ（Toscana）",
+    "slug": "panzanella",
+    "source_url": "https://ricette.giallozafferano.it/Panzanella.html",
+    "steps_ja": [
+      "トスカーナパン（pane raffermo）をスライスして粗い角切りにし、ボウルに入れて、水とワインビネガー（aceto di vino）を加える。パンが均一に吸うようによく混ぜ、取っておく。",
+      "トマトを4等分にしてからさらに小さく切る。きゅうり（cetrioli）は皮をむいて両端を切り、縦半分にして薄切りにする。赤玉ねぎ（cipolla）は半分に切って薄切りにする。",
+      "パンのボウルをもう一度混ぜ、玉ねぎときゅうり、トマトを加えて全体を混ぜる。バジル（basilico）の葉を手でちぎって加える。",
+      "塩、こしょう、オリーブオイルで味付けし、もう一度混ぜる。供するまで冷蔵庫で冷やしておく。"
+    ],
+    "title_it": "Panzanella",
+    "title_ja": "パンツァネッラ（トスカーナのパンとトマトのサラダ）"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "secondo",
+    "image_key": "recipes/parmigiana-di-melanzane.webp",
+    "ingredients": [
+      {
+        "amount_label": "1,7 kg",
+        "canonical": "melanzane",
+        "required": true
+      },
+      {
+        "amount_label": "1 kg",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "mozzarella",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "basilico",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-di-semi",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "層を重ねる前に、揚げたナスをキッチンペーパーで挟んで余分な油を吸わせるとべたつかない。"
     ],
     "region": "カンパニア（Campania）",
     "slug": "parmigiana-di-melanzane",
-    "source_url": "https://it.wikipedia.org/wiki/Parmigiana",
+    "source_url": "https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html",
     "steps_ja": [
-      "なすを縦に5mm厚さにスライスし、塩をして水気を出し拭き取る。",
-      "油で揚げて油を切る。",
-      "玉ねぎ（cipolla）とオリーブオイルでトマトソースを作り、バジル（basilico）を加える。",
-      "耐熱皿にソース、なす、モッツァレラ（mozzarella）、パルミジャーノの順に重ねる。",
-      "これを繰り返し、180℃のオーブンで約30分、表面に焼き色がつくまで焼く。"
+      "玉ねぎ（cipolla）をみじん切りにし、底が隠れる量のオイルを熱した鍋で2分ほど炒める。トマトパッサータ（passata）を加え、塩とバジル（basilico）の葉を入れ、容器を少量の水ですすいで鍋に加え、弱火で45〜50分煮てソースを作る。",
+      "煮込んでいる間にモッツァレッラ（mozzarella）を角切りにする。",
+      "ナスを洗ってヘタを落とし、縦に厚さ4〜5mmにスライスして、キッチンペーパーでよく水気を拭く。",
+      "170℃に熱した揚げ油にナスを少しずつ入れて揚げ、うっすら色づいたらキッチンペーパーを敷いたバットに上げて油を切る。",
+      "20×30cmの耐熱皿の底にソースを少量敷き、ナス、ソース、モッツァレッラの角切り、すりおろしたパルミジャーノ（Parmigiano Reggiano）、バジルの葉の順に重ねる。",
+      "同じ要領で最後のナスの層まで重ね、残りのモッツァレッラとパルミジャーノをのせる。",
+      "予熱した200℃のオーブン（forno statico）で約30分焼き、15〜20分休ませてから切り分ける。"
     ],
     "title_it": "Parmigiana di melanzane",
-    "title_ja": "パルミジャーナ・ディ・メランツァーネ"
+    "title_ja": "ナスのパルミジャーナ"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "zuppa",
+    "image_key": "recipes/passatelli-in-brodo.webp",
+    "ingredients": [
+      {
+        "amount_label": "120 g",
+        "canonical": "pangrattato",
+        "required": true
+      },
+      {
+        "amount_label": "120 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "170 g",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "limone",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "noce-moscata",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "1 l",
+        "canonical": "brodo-di-carne",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "専用の道具がなければ、穴の大きなポテトマッシャーで代用される。"
+    ],
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "slug": "passatelli-in-brodo",
+    "source_url": "https://ricette.giallozafferano.it/Passatelli-in-brodo.html",
+    "steps_ja": [
+      "肉のブロード（brodo di carne）をあらかじめ用意する。",
+      "大きめのボウルにパン粉（pangrattato）とすりおろしたパルミジャーノ・レッジャーノ（Parmigiano Reggiano）を入れ、ナツメグ（noce moscata）とすりおろしたレモン（limone）の皮を加えて香りをつける。",
+      "溶いた卵を加えてフォークで混ぜ、塩で味を調える。",
+      "手でしっかりこね、締まって成形できる生地にする。ラップをかけて冷蔵庫で15〜30分休ませる。",
+      "ブロードを静かに沸騰させ、生地を少しずつ穴の径5mm以上のポテトマッシャーに入れる。",
+      "ブロードの上で直接押し出し、ナイフで5〜6cmの長さに切り落とす。",
+      "浮き上がるまで煮る。ブロードが激しく沸くと崩れるので注意し、すぐに供する。"
+    ],
+    "title_it": "Passatelli in brodo",
+    "title_ja": "パッサテッリ・イン・ブロード"
   },
   {
     "authenticity_score": 5,
@@ -635,112 +2498,71 @@
         "required": true
       },
       {
-        "amount_label": "150 g",
+        "amount_label": "250 g",
         "canonical": "guanciale",
         "required": true
       },
       {
-        "amount_label": "80 g",
+        "amount_label": "60 g",
         "canonical": "pecorino-romano",
         "required": true
       },
       {
-        "amount_label": "適量",
-        "canonical": "pepe-nero",
+        "amount_label": "q.b.",
+        "canonical": "sale",
         "required": true
       },
       {
-        "amount_label": "湯の塩分用",
-        "canonical": "sale-grosso",
-        "required": false
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
       }
     ],
-    "notes_alt": [
-      "グアンチャーレが手に入らない場合はパンチェッタで代用されることがありますが、風味は別物になります。"
-    ],
+    "notes_alt": [],
     "region": "ラツィオ（Lazio）",
     "slug": "pasta-alla-gricia",
-    "source_url": "https://it.wikipedia.org/wiki/Pasta_alla_gricia",
+    "source_url": "https://ricette.giallozafferano.it/Pasta-alla-gricia.html",
     "steps_ja": [
-      "グアンチャーレ（guanciale）を皮を除いて5mm角の拍子木に切る。",
-      "冷たいフライパンにグアンチャーレを入れ、弱火でゆっくり脂を出しながらカリッとなるまで炒める。粗挽きの黒胡椒（pepe nero）を加えて香りを立てる。",
-      "多めの湯に粗塩を入れ、リガトーニ（rigatoni）を表示時間より1分短く茹でてアルデンテ（al dente）の手前で上げる。",
-      "フライパンに茹で汁をお玉1杯ほど加え、パスタを移して強火で煽りながら乳化させる。",
-      "火を止めてペコリーノ・ロマーノ（Pecorino Romano）をすりおろして加え、マンテカーレ（mantecare）して全体をクリーム状に仕上げる。"
+      "グアンチャーレ（guanciale）を厚さ約5mmにスライスし、皮（cotenna）を除いて短冊切りにする。",
+      "塩を加えた湯を沸かす。よく熱したフライパンにグアンチャーレを入れ、中強火で約10分、焦がさないようよく混ぜながら炒める。",
+      "うっすら色づいたらグアンチャーレを取り出して取り分け、脂はフライパンに残す。",
+      "リガトーニ（rigatoni）を表示時間より2〜3分短く茹でる。ペコリーノは目の細かいおろし金ですりおろしておく。",
+      "グアンチャーレの脂が熱いフライパンにパスタの茹で汁（acqua di cottura）をお玉1杯入れ、回して乳化（emulsione）させる。",
+      "茹でたリガトーニをフライパンに移し、混ぜながら炒め煮にして、デンプンと脂でとろみをつけアルデンテ（al dente）に仕上げる。",
+      "火を止め、ペコリーノを雨のように振り入れ、熱い茹で汁を少量加えて手早く混ぜ、流れるようなクリーム状にする。",
+      "取り分けたグアンチャーレを戻して軽く混ぜ、すぐに盛り付けて黒胡椒（pepe nero）を挽きかける。"
     ],
     "title_it": "Pasta alla gricia",
     "title_ja": "パスタ・アッラ・グリーチャ"
   },
   {
-    "authenticity_score": 5,
+    "authenticity_score": 4,
     "category": "primo",
-    "image_key": "recipes/pasta-alla-norma.webp",
+    "image_key": "recipes/pasta-con-le-sarde.webp",
     "ingredients": [
       {
-        "amount_label": "320 g",
-        "canonical": "rigatoni",
-        "required": true
-      },
-      {
-        "amount_label": "2本",
-        "canonical": "melanzane",
-        "required": true
-      },
-      {
         "amount_label": "400 g",
-        "canonical": "pomodoro-pelato",
+        "canonical": "spaghetti",
         "required": true
       },
       {
-        "amount_label": "80 g",
-        "canonical": "ricotta-salata",
+        "amount_label": "300 g",
+        "canonical": "sarde",
         "required": true
       },
       {
-        "amount_label": "数枚",
-        "canonical": "basilico",
+        "amount_label": "100 g",
+        "canonical": "cipollotto",
         "required": true
       },
       {
-        "amount_label": "1片",
+        "amount_label": "q.b.",
         "canonical": "aglio",
         "required": true
       },
       {
-        "amount_label": "適量",
-        "canonical": "olio-evo",
-        "required": true
-      },
-      {
-        "amount_label": "適量",
-        "canonical": "sale",
-        "required": false
-      }
-    ],
-    "notes_alt": [
-      "リコッタ・サラータがなければ、塩気のあるハードタイプの羊乳チーズを使うことが多いです。"
-    ],
-    "region": "シチリア（Sicilia）",
-    "slug": "pasta-alla-norma",
-    "source_url": "https://it.wikipedia.org/wiki/Pasta_alla_Norma",
-    "steps_ja": [
-      "なすを1cm角に切って塩をふり、水気を出して拭き取る。",
-      "180℃の油で揚げて、キッチンペーパーで油を切る。",
-      "オリーブオイルでにんにく（aglio）を炒め、ホールトマト（pomodori pelati）を潰して加え、約15分煮る。",
-      "リガトーニ（rigatoni）を茹で、ソースと和え、なすの半量とバジル（basilico）を加える。",
-      "皿に盛り、残りのなす、バジル、リコッタ・サラータ（ricotta salata）を削って仕上げる。"
-    ],
-    "title_it": "Pasta alla Norma",
-    "title_ja": "パスタ・アッラ・ノルマ"
-  },
-  {
-    "authenticity_score": 5,
-    "category": "primo",
-    "image_key": "recipes/pesto-alla-genovese.webp",
-    "ingredients": [
-      {
-        "amount_label": "50 g（約2束）",
-        "canonical": "basilico",
+        "amount_label": "25 g",
+        "canonical": "uvetta",
         "required": true
       },
       {
@@ -749,61 +2571,535 @@
         "required": true
       },
       {
-        "amount_label": "1/2片",
-        "canonical": "aglio",
+        "amount_label": "6 filetti",
+        "canonical": "acciughe",
+        "required": false
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "peperoncino",
         "required": true
       },
       {
-        "amount_label": "40 g",
-        "canonical": "parmigiano",
-        "required": true
-      },
-      {
-        "amount_label": "20 g",
-        "canonical": "pecorino-sardo",
-        "required": true
-      },
-      {
-        "amount_label": "80 ml",
+        "amount_label": "q.b.／40 g",
         "canonical": "olio-evo",
         "required": true
       },
       {
-        "amount_label": "ひとつまみ",
-        "canonical": "sale-grosso",
+        "amount_label": "q.b.",
+        "canonical": "sale",
         "required": true
       },
       {
-        "amount_label": "320 g",
-        "canonical": "spaghetti",
+        "amount_label": "150 g",
+        "canonical": "finocchietto-selvatico",
+        "required": true
+      },
+      {
+        "amount_label": "3 l／200 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "0,5 g",
+        "canonical": "zafferano",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "pangrattato",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "origano",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "prezzemolo",
         "required": false
       }
     ],
     "notes_alt": [
-      "ミキサーを使うと刃の熱でバジルが変色します。乳鉢が伝統の道具です。"
+      "ここでのパン粉は「貧者のチーズ」として仕上げに使う。"
     ],
+    "region": "シチリア（Sicilia）",
+    "slug": "pasta-con-le-sarde",
+    "source_url": "https://ricette.giallozafferano.it/Pasta-con-le-sarde.html",
+    "steps_ja": [
+      "野生フェンネル（finocchietto selvatico）の硬い茎を取り除く。3リットルの湯を沸かして、柔らかいものは3〜4分、遅く育ったものは10〜12分茹でる。",
+      "フェンネルをざるに上げ、茹で汁は取っておく。ざるで押して水気を絞り、その汁も茹で汁に戻し、フェンネルを刻む。",
+      "サフラン（zafferano）のめしべを小鍋で2分ほど乾煎りし、水を加えて沸かす。沸いたら火を止め、15〜20分置く。",
+      "カリカリのパン粉（pangrattato）を作る：ミキサーにトマトソース、オイル、みじん切りのにんにく（aglio）、オレガノ（origano）、唐辛子（peperoncino）、パセリを入れて均一にし、パン粉と混ぜる。粗目のざるでほぐし、塩を加えてフライパンで乾いてカリッとなるまで煎る。",
+      "イワシ（sarde）は氷水で洗いながら頭とヒレを落とし、開いて中骨を除く。氷水で洗って水気を拭き、1尾を3つに粗く切る。",
+      "青ねぎ（cipollotto）をみじん切りにし、オイル、みじん切りのにんにく、アンチョビ（acciughe）とともに鍋で炒め（soffritto）、アンチョビが崩れてきたら缶のオイルと唐辛子を加える。",
+      "サフラン水、松の実（pinoli）、干しぶどう、フェンネル、イワシの順に加えて混ぜ、塩で味を調える。イワシがひたるよう必要なら水を足す。",
+      "フェンネルの茹で汁を沸かして塩を加え、スパゲットーニ（spaghettoni）を表示時間どおりに茹で、ソースの鍋に移してオイルを回しかけ、1分以内でやさしく炒め合わせる。",
+      "カリカリのパン粉（mollica）をかけてすぐに供する。"
+    ],
+    "title_it": "Pasta con le sarde",
+    "title_ja": "イワシのパスタ（パスタ・コン・レ・サルデ）"
+  },
+  {
+    "authenticity_score": 3,
+    "category": "primo",
+    "image_key": "recipes/pasta-e-ceci.webp",
+    "ingredients": [
+      {
+        "amount_label": "320 g",
+        "canonical": "pipe-rigate",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "ceci",
+        "required": true
+      },
+      {
+        "amount_label": "250 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "pancetta",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "1 costa",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "1 cucchiaino",
+        "canonical": "concentrato-di-pomodoro",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "1 rametto",
+        "canonical": "rosmarino",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "1 pizzico",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "ひよこ豆は乾燥豆を戻して使う場合もある。",
+      "パンチェッタは燻製タイプが使われている。"
+    ],
+    "region": "ラツィオ（Lazio）",
+    "slug": "pasta-e-ceci",
+    "source_url": "https://ricette.giallozafferano.it/Pasta-e-ceci.html",
+    "steps_ja": [
+      "にんじん、玉ねぎ（cipolla）、セロリ（sedano）をみじん切りにして、ソフリット（soffritto）用に準備する。パンチェッタ（pancetta）は皮を外して取り置き、残りを短冊切りにする。ローズマリー（rosmarino）も刻む。",
+      "鍋にオイルを熱して野菜を炒め、数分したら皮を加え、パンチェッタとローズマリーを入れてしっかり色づける。",
+      "白ワイン（vino bianco）を注いでアルコールを完全に飛ばし、塩と胡椒をする。",
+      "下茹でしたひよこ豆（ceci）とトマトパッサータを加えて混ぜ、約15分煮る。",
+      "その間に塩を入れた湯を沸かし、パイプ型のパスタ（pipe rigate）をかなりアルデンテ（al dente）に茹でる。",
+      "ソースにトマトペースト（concentrato di pomodoro）を加え、茹で汁をお玉1杯加えてのばす。",
+      "パンチェッタの皮を取り除き、豆の約3分の1をボウルに取ってハンドミキサーでクリーム状にし、鍋に戻して混ぜ合わせる。",
+      "パスタをソースに移し、必要なら熱湯を足しながら鍋で仕上げる。ローズマリーの葉を散らし、胡椒を挽いてすぐに供する。"
+    ],
+    "title_it": "Pasta e ceci",
+    "title_ja": "パスタ・エ・チェーチ（ひよこ豆のパスタ）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "secondo",
+    "image_key": "recipes/peposo.webp",
+    "ingredients": [
+      {
+        "amount_label": "1400 g",
+        "canonical": "manzo",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "vino-rosso",
+        "required": true
+      },
+      {
+        "amount_label": "10",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "4 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "トスカーナ（Toscana）",
+    "slug": "peposo",
+    "source_url": "https://ricette.giallozafferano.it/Peposo.html",
+    "steps_ja": [
+      "黒胡椒（pepe nero）の粒をガーゼに包み、タコ糸で口を閉じて小さな包みにする。",
+      "牛肉（cappello del prete）を厚さ約3cmに切り、さらに長さ4cmの短冊に切る。脂は余分でなければ取り除かない。",
+      "できれば鋳鉄の鍋に肉、皮をむいたにんにく（aglio）、胡椒の包みを入れ、混ぜながら10分以上しっかり焼き付ける。",
+      "赤ワイン（vino rosso）を注いで蓋をし、弱火で2時間煮る。",
+      "蓋を外して塩を加え、混ぜながらさらに2時間、ときどき混ぜつつ弱火で煮る。",
+      "煮汁が詰まったら胡椒の包みを取り出し、肉の火入れを確かめ、必要なら塩で調えて供する。"
+    ],
+    "title_it": "Peposo",
+    "title_ja": "ペポーゾ（インプルネータ風牛肉の黒胡椒煮込み）"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/pesto-alla-genovese.webp",
+    "ingredients": [
+      {
+        "amount_label": "70 g",
+        "canonical": "basilico",
+        "required": true
+      },
+      {
+        "amount_label": "70 g",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "pecorino-sardo",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "pinoli",
+        "required": true
+      },
+      {
+        "amount_label": "2 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "3 g",
+        "canonical": "sale-grosso",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
     "region": "リグーリア（Liguria）",
     "slug": "pesto-alla-genovese",
-    "source_url": "https://it.wikipedia.org/wiki/Pesto",
+    "source_url": "https://ricette.giallozafferano.it/Pesto-alla-Genovese.html",
     "steps_ja": [
-      "バジル（basilico）の葉を冷水で手早く洗い、水気を完全に拭き取る。",
-      "大理石の乳鉢ににんにく（aglio）と粗塩を入れ、潰してペースト状にする。",
-      "バジルを少しずつ加え、乳棒で円を描くようにすり潰す。",
-      "松の実（pinoli）を加えて潰し、パルミジャーノとペコリーノ・サルド（Pecorino Sardo）を混ぜる。",
-      "オリーブオイルを細く垂らしながら混ぜて乳化させる。",
-      "茹で上げたパスタを茹で汁少々でソースと和える。"
+      "バジル（basilico）の葉を枝から外してざるに入れ、冷たい流水で軽くすすぐ。布巾にのせてやさしく押さえるように水気を拭き、葉のくぼみの水まで完全に乾かす。",
+      "大理石のすり鉢（mortaio）に、芯を除いて半分に切ったにんにく（aglio）を入れ、木のすりこぎでクリーム状につぶす。",
+      "松の実（pinoli）を加え、同じようにペースト状につぶす。",
+      "バジルの葉と粗塩を加え、まず叩きつぶすように、次に回転させるようにすりこぎを動かす。内側に付いた材料はスプーンで集めて均一にする。",
+      "クリーム状でなめらかになったら、小さく切ったペコリーノ・サルド（Pecorino）を加えて同様につぶし込み、続けてパルミジャーノ・レッジャーノ（stravecchio）も加えて混ぜる。",
+      "すべてが一体になったらオイルを注ぎ、すりこぎを数回まわして仕上げる。"
     ],
     "title_it": "Pesto alla genovese",
     "title_ja": "ペスト・アッラ・ジェノヴェーゼ"
   },
   {
-    "authenticity_score": 5,
+    "authenticity_score": 4,
+    "category": "lievitato",
+    "image_key": "recipes/piadina-romagnola-fatta-in-casa.webp",
+    "ingredients": [
+      {
+        "amount_label": "500 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "strutto",
+        "required": true
+      },
+      {
+        "amount_label": "220 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "10 g",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "1 pizzico",
+        "canonical": "bicarbonato",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "甘い具にも塩味の具にも合う。"
+    ],
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "slug": "piadina-romagnola-fatta-in-casa",
+    "source_url": "https://ricette.giallozafferano.it/Piadina-Romagnola.html",
+    "steps_ja": [
+      "ボウルに小麦粉（farina 00）、塩、重曹、ラード（strutto）を入れる。",
+      "手でこねながら、ぬるま湯を少しずつ加える。",
+      "粉が水を吸うまでボウルの中でこね、台に移して表面がなめらかで均一になるまでこねる。",
+      "ボウルをかぶせて30分休ませる。",
+      "スケッパー（tarocco）で生地を6等分し、台の上で回しながら丸める。再びおおって数分休ませる。",
+      "フライパンを温めておき、打ち粉をした台で生地を手でつぶし、麺棒で厚さ2〜3mm、直径22〜24cmの円形にのばす。",
+      "よく熱したフライパンにのせて広げ、手で回しながら均一に焼く。約3分でヘラで裏返し、反対側もきれいな焼き色がつくまで2分ほど焼く。",
+      "皿かまな板に移し、残りも順に焼いて重ねていく。"
+    ],
+    "title_it": "Piadina romagnola",
+    "title_ja": "ピアディーナ・ロマニョーラ"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "primo",
+    "image_key": "recipes/pici-all-aglione.webp",
+    "ingredients": [
+      {
+        "amount_label": "525 g",
+        "canonical": "farina-0",
+        "required": true
+      },
+      {
+        "amount_label": "1 pizzico／q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "270 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "1 cucchiaio／q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "3 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "basilico",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "アリオーネが手に入らない場合は、通常のにんにくを多めに使うことがある。"
+    ],
+    "region": "トスカーナ（Toscana）",
+    "slug": "pici-all-aglione",
+    "source_url": "https://ricette.giallozafferano.it/Pici-all-aglione.html",
+    "steps_ja": [
+      "ボウルに小麦粉（farina 0）と塩を入れ、木べらで混ぜながら水とオイルを注ぎ、残りの水も加えて吸わせる。",
+      "台に移して手首を使い、生地を押し出すようにしっかりこね、なめらかな塊にする。ボウルをかぶせて10分休ませ、再度こねてさらに30分休ませる。",
+      "アリオーネ（aglione）の房を外して皮をむき、ごく細かく刻むかすりおろす。",
+      "大きめのフライパンにオイルを少し熱し、すりおろしたにんにく（aglio）を入れて弱火で数分香りを出し、火を強めて白ワイン（vino bianco）を注ぎアルコールを飛ばす。",
+      "パッサータを加えて混ぜ、蓋をして弱火で約15分煮る。",
+      "休ませた生地をスケッパー（tarocco）で小さく切り、台の上で外側へ軽く圧をかけながら転がして、茹でると膨らむことを見越して細長くのばし、ピチ（pici）を作る。",
+      "たっぷりの沸騰した塩湯に入れて2〜3分茹で、ソースに塩を加え、バジル（basilico）をたっぷり入れて混ぜる。",
+      "ピチを湯切りしてソースに移し、お玉1杯の茹で汁を加えて混ぜ、皿に盛ってソースとバジルを添える。"
+    ],
+    "title_it": "Pici all'aglione",
+    "title_ja": "ピチ・アッラリオーネ"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "lievitato",
+    "image_key": "recipes/pizza-napoletana.webp",
+    "ingredients": [
+      {
+        "amount_label": "800 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "25 g／q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "25 g／4 g",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "10 g",
+        "canonical": "zucchero",
+        "required": true
+      },
+      {
+        "amount_label": "1 g",
+        "canonical": "lievito-di-birra",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
+        "canonical": "pomodoro-pelato",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
+        "canonical": "mozzarella",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "parmigiano",
+        "required": false
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "basilico",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "家庭では、生地を等分に分けて分割する方法が手軽。",
+      "パルミジャーノはナポリ式では必須でなく、好みでのせる。"
+    ],
+    "region": "カンパニア（Campania）",
+    "slug": "pizza-napoletana",
+    "source_url": "https://ricette.giallozafferano.it/Pizza-napoletana.html",
+    "steps_ja": [
+      "マディア（madia）に水を入れ、塩と砂糖を加えて完全に溶かし、粉の半分強を加える。",
+      "生フレッシュイースト（lievito di birra）を粉の山に手でほぐしながら振り入れ、片手で混ぜて水を粉に吸わせる。",
+      "残りの粉を少しずつ加えながら片手で混ぜ、全量のオイルを加えて完全に吸収させる。",
+      "台に移して両手で20〜25分こね、なめらかでべたつかない生地にする。丸めてマディアをかぶせ、15分休ませる。",
+      "軽くこね直して丸め（pirlare）、マディアに戻して蓋をし、40分休ませる。",
+      "生地を250〜260gずつに分割（staglio）し、台の上で回して底を閉じ、球状にする。間隔をあけてマディアに並べ、18〜24℃で8〜12時間発酵させる。",
+      "トッピング：ホールトマト（pomodori pelati）を手でつぶして塩、オイル、手でちぎったバジル（basilico）で味つけする。フィオルディ・ラッテ（fiordilatte）は短冊に切る。",
+      "オーブンに耐火石を入れ、最高温度で30〜40分予熱する。",
+      "生地（paniello）に両面粉をつけ、中心から縁に向かって手で押して空気を縁へ送り、コルニチョーネ（cornicione）を作る。ひっくり返しながら3回ずつ繰り返し、半分ほどの大きさまでのばす。",
+      "トマトをらせん状に塗り、縁は空けておく。フィオルディ・ラッテ、すりおろしたパルミジャーノ、バジル、オイルをのせる。",
+      "ピール（pala）で耐火石の上に移し、最高温度で5〜7分焼いて、すぐに供する。"
+    ],
+    "title_it": "Pizza napoletana",
+    "title_ja": "ピッツァ・ナポレターナ"
+  },
+  {
+    "authenticity_score": 3,
+    "category": "primo",
+    "image_key": "recipes/polenta-taragna.webp",
+    "ingredients": [
+      {
+        "amount_label": "500 g",
+        "canonical": "farina-per-polenta",
+        "required": true
+      },
+      {
+        "amount_label": "2 l",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "fontina",
+        "required": true
+      },
+      {
+        "amount_label": "5 g",
+        "canonical": "olio-evo",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "チーズはフォンティーナ（fontina）のほか、カゼーラ（Casera）やブランツィ（Branzi）も使われる。",
+      "本来はそば粉とトウモロコシ粉を鍋で長く煮る。ここでは速炊きタイプの粉を使用。"
+    ],
+    "region": "ロンバルディア（Lombardia）",
+    "slug": "polenta-taragna",
+    "source_url": "https://ricette.giallozafferano.it/Polenta-taragna.html",
+    "steps_ja": [
+      "チーズの皮を除き、細切りから角切りにして取り分ける。柔らかくしたバター（burro）も小角に切る。",
+      "縁の高い鍋で水を沸かし、塩とオイルを加える。",
+      "強火にして泡立て器で混ぜながら、粉を雨のように振り入れ、ダマにならないよう力強く混ぜ続ける。",
+      "ほどよく濃度がつき火が通るまで（約5分、粉の袋の表示に従う）混ぜ続ける。焦げつかないよう絶えず混ぜる。",
+      "火を最小にして、バターとチーズを同時に加え、2〜3分混ぜてすっかり溶かす。",
+      "温かいうちに皿に盛る。"
+    ],
+    "title_it": "Polenta taragna",
+    "title_ja": "ポレンタ・タラーニャ"
+  },
+  {
+    "authenticity_score": 4,
     "category": "primo",
     "image_key": "recipes/ragu-alla-bolognese.webp",
     "ingredients": [
       {
-        "amount_label": "300 g",
+        "amount_label": "400 g",
         "canonical": "manzo-macinato",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "passata",
         "required": true
       },
       {
@@ -812,62 +3108,68 @@
         "required": true
       },
       {
-        "amount_label": "1個",
-        "canonical": "cipolla",
-        "required": true
-      },
-      {
-        "amount_label": "1本",
+        "amount_label": "60 g",
         "canonical": "carota",
         "required": true
       },
       {
-        "amount_label": "1本",
+        "amount_label": "60 g",
         "canonical": "sedano",
         "required": true
       },
       {
-        "amount_label": "大さじ2",
+        "amount_label": "60 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1 cucchiaio",
         "canonical": "concentrato-di-pomodoro",
         "required": true
       },
       {
-        "amount_label": "100 ml",
+        "amount_label": "1 bicchiere",
         "canonical": "vino-rosso",
         "required": true
       },
       {
-        "amount_label": "100 ml",
-        "canonical": "latte",
+        "amount_label": "200 g",
+        "canonical": "brodo-vegetale",
         "required": true
       },
       {
-        "amount_label": "約300 ml",
-        "canonical": "brodo-di-carne",
+        "amount_label": "3 cucchiai",
+        "canonical": "olio-evo",
         "required": true
       },
       {
-        "amount_label": "400 g",
-        "canonical": "tagliatelle",
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
         "required": true
       }
     ],
     "notes_alt": [
-      "ボローニャでは伝統的にスパゲッティではなくタリアテッレを合わせます。"
+      "タリアッテッレやラザーニャのソースに使う。"
     ],
     "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
     "slug": "ragu-alla-bolognese",
-    "source_url": "https://it.wikipedia.org/wiki/Rag%C3%B9_alla_bolognese",
+    "source_url": "https://ricette.giallozafferano.it/Ragu-alla-bolognese.html",
     "steps_ja": [
-      "パンチェッタ（pancetta）を細かく刻み、鍋でゆっくり脂を出す。",
-      "玉ねぎ（cipolla）、人参、セロリ（sedano）をみじん切りにしてソフリット（soffritto）を作る。",
-      "牛挽き肉（manzo macinato）を加えてほぐし、水分が飛ぶまで炒める。",
-      "赤ワイン（vino rosso）を加えて煮詰め、トマトペースト（concentrato di pomodoro）とブロード（brodo di carne）を加える。",
-      "牛乳を加え、弱火で2〜3時間、時々混ぜながら煮込む。",
-      "茹でたタリアテッレ（tagliatelle）をラグー（ragù）で和え、すぐに供する。"
+      "玉ねぎ（cipolla）、セロリ（sedano）、にんじんをみじん切りにし（soffritto）、パンチェッタ（pancetta）もみじん切りにする。",
+      "焦げ付きにくい鍋にオイルを熱し、パンチェッタを入れて脂が溶け出してパチパチするまで炒める。",
+      "野菜のみじん切りを加え、中弱火でゆっくりしんなりさせる。玉ねぎを焦がさないよう木べらで混ぜ続ける。",
+      "火を強めて牛ひき肉を加え、よく混ぜながら10分ほど炒める。",
+      "赤ワイン（vino rosso）を注いでアルコールを飛ばし、ダブルのトマトペースト（concentrato di pomodoro）、パッサータ、温かいブロードを加える。",
+      "蓋をして中弱火で2時間煮込む。ときどき混ぜ、半ばで塩と胡椒で味を調える。",
+      "煮詰まりすぎたらブロードを足す。濃いオレンジ色でなめらかにまとまったら完成。味を見て塩と胡椒で調える。"
     ],
     "title_it": "Ragù alla bolognese",
-    "title_ja": "ラグー・アッラ・ボロネーゼ"
+    "title_ja": "ボローニャ風ミートソース（ラグー・アッラ・ボロニェーゼ）"
   },
   {
     "authenticity_score": 5,
@@ -876,65 +3178,175 @@
     "ingredients": [
       {
         "amount_label": "400 g",
+        "canonical": "fagioli-cannellini",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "pane-raffermo",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "verza",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
         "canonical": "cavolo-nero",
         "required": true
       },
       {
         "amount_label": "300 g",
-        "canonical": "fagioli-cannellini",
+        "canonical": "bietola",
         "required": true
       },
       {
-        "amount_label": "200 g",
-        "canonical": "pane-raffermo",
+        "amount_label": "300 g",
+        "canonical": "patate",
         "required": true
       },
       {
-        "amount_label": "1個",
-        "canonical": "cipolla",
+        "amount_label": "300 g",
+        "canonical": "pomodoro-pelato",
         "required": true
       },
       {
-        "amount_label": "1本",
+        "amount_label": "100 g",
         "canonical": "carota",
         "required": true
       },
       {
-        "amount_label": "1本",
+        "amount_label": "100 g",
         "canonical": "sedano",
         "required": true
       },
       {
-        "amount_label": "1個",
-        "canonical": "patate",
-        "required": false
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
       },
       {
-        "amount_label": "200 g",
-        "canonical": "pomodoro-pelato",
-        "required": false
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
       },
       {
-        "amount_label": "適量",
+        "amount_label": "q.b.",
+        "canonical": "timo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
         "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": false
+      }
+    ],
+    "notes_alt": [],
+    "region": "トスカーナ（Toscana）",
+    "slug": "ribollita",
+    "source_url": "https://ricette.giallozafferano.it/Ribollita.html",
+    "steps_ja": [
+      "白いんげん豆を一晩冷水に浸す。水を切ってすすぎ、たっぷりの冷たい無塩の水で沸騰させ、1時間茹でる。",
+      "セロリ（sedano）とにんじんを3〜4mmの角切り、玉ねぎ（cipolla）とにんにく（aglio）をみじん切りにする。じゃがいも（patata）は2cm角、ちりめんキャベツ（verza）は1〜2cm幅の細切り、ビエトラ（bietola）は小さく、黒キャベツ（cavolo nero）は硬い根元を除いて細切りにする。ホールトマト（pomodori pelati）はフォークでつぶす。",
+      "茹で上がった豆の半量を取り分け、残りを茹で汁ごとハンドミキサーでペースト状にする。",
+      "大きな鍋にオイルを熱し、玉ねぎ、セロリ、にんじん、にんにくを入れ、タイム（pepolino）で香りづけして弱火で約10分、ゆっくり炒める（soffritto）。",
+      "じゃがいもと葉野菜を加え、塩と胡椒をして数分蒸し煮にする。",
+      "トマトと豆のピュレ（brodo di fagioli）を加え、野菜がかぶるよう水を足し、沸騰させて中弱火で45分煮る。",
+      "取り分けた豆を加え、スライスしたトスカーナのパン（pane）を鍋に沈めて蓋をし、室温まで冷ましたら冷蔵庫で2時間、できれば一晩置く。",
+      "鍋を取り出して混ぜ、再び火にかけて沸騰させ、必要なら水で濃度を調える。皿に盛り、生のオイルを回しかけ、胡椒とタイムを添えて熱いうちに供する。"
+    ],
+    "title_it": "Ribollita",
+    "title_ja": "リボッリータ"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/risi-e-bisi.webp",
+    "ingredients": [
+      {
+        "amount_label": "60 g",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "350 g",
+        "canonical": "riso-carnaroli",
+        "required": true
+      },
+      {
+        "amount_label": "1300 ml",
+        "canonical": "brodo-vegetale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "1 kg",
+        "canonical": "piselli",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "pancetta",
+        "required": true
+      },
+      {
+        "amount_label": "40 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "prezzemolo",
         "required": true
       }
     ],
     "notes_alt": [
-      "「再び煮る」が名前の由来で、翌日に温め直すのが伝統です。"
+      "米はヴィアローネ・ナーノ（vialone nano）を使う。"
     ],
-    "region": "トスカーナ（Toscana）",
-    "slug": "ribollita",
-    "source_url": "https://it.wikipedia.org/wiki/Ribollita",
+    "region": "ヴェネト（Veneto）",
+    "slug": "risi-e-bisi",
+    "source_url": "https://ricette.giallozafferano.it/Risi-e-bisi.html",
     "steps_ja": [
-      "白インゲン豆（fagioli cannellini）を一晩水に浸けて柔らかく下茹でし、半量を潰す。",
-      "玉ねぎ（cipolla）、人参、セロリ（sedano）をソフリット（soffritto）にする。",
-      "黒キャベツ（cavolo nero）を加え、トマトと豆、茹で汁を入れて約1時間煮込む。",
-      "硬くなったパンを薄切りにして鍋に重ね、一晩寝かせる。",
-      "翌日に再び温め直し（リボッリータ）、オリーブオイルをかけて供する。"
+      "軽い野菜のブロード（brodo vegetale）を作って冷ます。グリーンピース（piselli）をさやから外し、さやは取っておく。",
+      "さやをよく洗って水気を切り、ブロードの鍋に入れ、蓋をして、再沸騰後60分中火で煮る。",
+      "火を止め、さやをブロードごとハンドミキサーでピュレ状にする。目の細かいこし器でヘラで押しこして、繊維を除き、汁をすべて集めて温かく保つ。",
+      "大きな鍋にバター（burro）の半量を溶かし、みじん切りの玉ねぎ（cipolla）を10〜15分、弱火で黄金色になるまで炒め、パンチェッタ（pancetta）のみじん切りとパセリを加える。",
+      "数分なじませてグリーンピースを加え、オイル大さじ1を入れ、ブロードか湯をお玉2杯注いで5分煮る。",
+      "さやのブロードを加え、塩と胡椒で調えて沸騰させ、米（riso）を入れる。木べらで混ぜながらアルデンテ（al dente）に煮る。仕上がりはスープのようにゆるく、ただし水っぽすぎない状態にする。",
+      "火を止め、残りのバターとすりおろしたチーズでマンテカーレ（mantecare）する。好みでパセリを追加して熱いうちに供する。"
     ],
-    "title_it": "Ribollita",
-    "title_ja": "リボッリータ"
+    "title_it": "Risi e bisi",
+    "title_ja": "リージ・エ・ビージ（グリーンピースのリゾット）"
   },
   {
     "authenticity_score": 5,
@@ -947,75 +3359,18 @@
         "required": true
       },
       {
-        "amount_label": "ひとつまみ",
+        "amount_label": "0,3 g",
         "canonical": "zafferano",
         "required": true
       },
       {
-        "amount_label": "80 g",
-        "canonical": "burro",
-        "required": true
-      },
-      {
-        "amount_label": "1/2個",
-        "canonical": "cipolla",
-        "required": true
-      },
-      {
-        "amount_label": "60 g",
-        "canonical": "parmigiano",
-        "required": true
-      },
-      {
-        "amount_label": "約1.2 L",
-        "canonical": "brodo-di-carne",
-        "required": true
-      },
-      {
-        "amount_label": "80 ml",
-        "canonical": "vino-bianco",
-        "required": false
-      },
-      {
-        "amount_label": "20 g",
+        "amount_label": "50 g",
         "canonical": "midollo",
-        "required": false
-      }
-    ],
-    "notes_alt": [
-      "骨髄は昔ながらの製法で、現代では省くことも多いです。"
-    ],
-    "region": "ロンバルディア（Lombardia）",
-    "slug": "risotto-alla-milanese",
-    "source_url": "https://it.wikipedia.org/wiki/Risotto_alla_milanese",
-    "steps_ja": [
-      "玉ねぎ（cipolla）をみじん切りにし、バター（burro）半量（と骨髄）で透き通るまで弱火で炒める（ソフリット（soffritto））。",
-      "カルナローリ米（riso carnaroli）を加え、油脂を絡めながら米が熱くなって透き通るまで炒める（トスタトゥーラ）。",
-      "白ワイン（vino bianco）を注いで煮詰め、熱いブロード（brodo di carne）をお玉で少しずつ足しながら約16分混ぜ続ける。",
-      "仕上げの数分前にサフラン（zafferano）をブロードで溶いて加える。",
-      "火を止め、冷たいバターとパルミジャーノ・レッジャーノ（Parmigiano Reggiano）を加え、マンテカーレ（mantecare）して少し置いてから供する。"
-    ],
-    "title_it": "Risotto alla milanese",
-    "title_ja": "リゾット・アッラ・ミラネーゼ"
-  },
-  {
-    "authenticity_score": 5,
-    "category": "secondo",
-    "image_key": "recipes/saltimbocca-alla-romana.webp",
-    "ingredients": [
-      {
-        "amount_label": "8枚（約400g）",
-        "canonical": "vitello",
         "required": true
       },
       {
-        "amount_label": "8枚",
-        "canonical": "prosciutto-crudo",
-        "required": true
-      },
-      {
-        "amount_label": "8枚",
-        "canonical": "salvia",
+        "amount_label": "1/2",
+        "canonical": "cipolla",
         "required": true
       },
       {
@@ -1024,36 +3379,289 @@
         "required": true
       },
       {
-        "amount_label": "60 ml",
+        "amount_label": "50 g",
         "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
         "required": false
       },
       {
-        "amount_label": "打ち粉用",
-        "canonical": "farina-00",
-        "required": false
+        "amount_label": "600 g",
+        "canonical": "ossa-di-manzo",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "1,5 l",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "80 g",
+        "canonical": "parmigiano",
+        "required": true
       }
     ],
-    "notes_alt": [
-      "生ハムの塩分が強いため、肉自体にはほとんど塩をしません。"
+    "notes_alt": [],
+    "region": "ロンバルディア（Lombardia）",
+    "slug": "risotto-alla-milanese",
+    "source_url": "https://ricette.giallozafferano.it/Risotto-alla-milanese.html",
+    "steps_ja": [
+      "まずブロードから。骨から骨髄（midollo）を取り分け、野菜を粗く切る。",
+      "大きな鍋にオイルを熱し、骨を3〜4分中強火で焼き、野菜を加えてさらに3〜4分炒める。水を注ぎ、沸騰させたら蓋をして中弱火で約2時間煮る。",
+      "広めの鍋にバター（burro）と骨髄を入れ、弱火で混ぜて溶かす。玉ねぎ（cipolla）を加えて蒸し煮にし、米（riso）を加えて中火で3〜4分、混ぜながら炒める（tostare）。",
+      "米が熱くなったら白ワイン（vino bianco）で香りづけして、アルコールを完全に飛ばす。",
+      "こしたブロードをお玉1杯入れ、吸収されるたびに足しながら、約16〜18分炊く。",
+      "サフラン（zafferano）を少量のブロードで溶いておき、炊き上がる5分前に加えてむらなく混ぜる。",
+      "火を止め、冷たいバターとすりおろしたパルミジャーノでマンテカーレ（mantecare）し、ブロードをひとさじ足して混ぜ、盛り付ける。"
     ],
+    "title_it": "Risotto alla milanese",
+    "title_ja": "ミラノ風リゾット"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "secondo",
+    "image_key": "recipes/saltimbocca-alla-romana.webp",
+    "ingredients": [
+      {
+        "amount_label": "560 g",
+        "canonical": "vitello",
+        "required": true
+      },
+      {
+        "amount_label": "80 g",
+        "canonical": "prosciutto-crudo",
+        "required": true
+      },
+      {
+        "amount_label": "8 foglie",
+        "canonical": "salvia",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "olio-evo",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
     "region": "ラツィオ（Lazio）",
     "slug": "saltimbocca-alla-romana",
-    "source_url": "https://it.wikipedia.org/wiki/Saltimbocca",
+    "source_url": "https://ricette.giallozafferano.it/Saltimbocca-alla-Romana.html",
     "steps_ja": [
-      "仔牛薄切り肉を肉叩きで薄く伸ばす。",
-      "各肉の上に生ハム（prosciutto crudo）とセージ（salvia）を1枚ずつのせ、爪楊枝で留める。生ハムの面にだけ軽く打ち粉をする。",
-      "フライパンにバター（burro）を溶かし、生ハムの面を下にして強めの火で手早く焼く。",
-      "裏返して数十秒焼き、肉を取り出して保温する。",
-      "同じフライパンに白ワイン（vino bianco）を注いで煮詰め、バターでモンテして肉にかける。"
+      "仔牛もも肉（noce di vitello）の薄切りを、厚さ5mmほどになるよう軽く叩いてのばし、やわらかくする。",
+      "それぞれの肉に生ハム（prosciutto crudo）1枚とセージ（salvia）1枚をのせ、楊枝で刺して留める。",
+      "大きめのフッ素加工フライパンにバター（burro）を溶かし、オリーブオイルを加える。",
+      "肉の生ハムをのせていない側だけに小麦粉（farina）をまぶし、余分な粉をはたき落とす。",
+      "生ハムの面を上にして肉をフライパンに並べ、中強火で3分、触らずに焼く。",
+      "焼き色がついたら裏返し、さらに1分焼く。",
+      "白ワイン（vino bianco）を注いでアルコールを飛ばし（sfumare）、火を止める。",
+      "皿に盛り、フライパンの焼き汁をかけ、黒胡椒（pepe nero）をひく。"
     ],
     "title_it": "Saltimbocca alla romana",
     "title_ja": "サルティンボッカ・アッラ・ロマーナ"
   },
   {
+    "authenticity_score": 5,
+    "category": "antipasto",
+    "image_key": "recipes/sarde-in-saor.webp",
+    "ingredients": [
+      {
+        "amount_label": "1 kg",
+        "canonical": "sarde",
+        "required": true
+      },
+      {
+        "amount_label": "1,5 kg",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "110 g",
+        "canonical": "aceto-di-vino",
+        "required": true
+      },
+      {
+        "amount_label": "2 foglie",
+        "canonical": "alloro",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "25 g",
+        "canonical": "pinoli",
+        "required": true
+      },
+      {
+        "amount_label": "25 g",
+        "canonical": "uvetta",
+        "required": true
+      },
+      {
+        "amount_label": "150 g／q.b.",
+        "canonical": "olio-di-semi",
+        "required": true
+      },
+      {
+        "amount_label": "00 q.b.",
+        "canonical": "farina-00",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "ポレンタを添えて供するのが一般的。",
+      "一晩以上冷蔵庫で休ませると味がなじむ。"
+    ],
+    "region": "ヴェネト（Veneto）",
+    "slug": "sarde-in-saor",
+    "source_url": "https://ricette.giallozafferano.it/Sarde-in-saor.html",
+    "steps_ja": [
+      "イワシ（sarde）は頭を落とし、腹を開いてはらわたを除き、縁をハサミで整えて流水で洗う。身は開ききらず、丸ごとの形を保つ。",
+      "鍋に揚げ油をたっぷり入れて熱し、その間にイワシに小麦粉（farina 00）をまぶしてバットに並べる。",
+      "油が約175℃になったら、イワシを少しずつ入れ、数分間きつね色になるまで揚げる。",
+      "キッチンペーパーを敷いたバットにあげて油をきり、塩をふって冷ます。",
+      "玉ねぎ（cipolla）の皮をむいて薄切りにする。",
+      "鍋に種子油（olio di semi）を熱して玉ねぎを入れ、ワインビネガー（aceto di vino）、レーズン（uvetta）、松の実（pinoli）、ローリエ（alloro）を加える。塩・胡椒をし、蓋をして約20分、玉ねぎがやわらかくなるまで煮る。",
+      "耐熱容器にサオール（saor＝甘酸っぱい玉ねぎの漬け汁）を一層敷き、揚げイワシの一部をのせ、さらにサオールで覆う。これを繰り返し、最後の層はサオールにする。",
+      "ラップをかけて冷蔵庫で休ませる。ポレンタ（polenta）を添えて供する。"
+    ],
+    "title_it": "Sarde in saor",
+    "title_ja": "サルデ・イン・サオール"
+  },
+  {
     "authenticity_score": 4,
+    "category": "antipasto",
+    "image_key": "recipes/sciatt.webp",
+    "ingredients": [
+      {
+        "amount_label": "150 g",
+        "canonical": "farina-00",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "farina-di-grano-saraceno",
+        "required": true
+      },
+      {
+        "amount_label": "250 g",
+        "canonical": "birra",
+        "required": true
+      },
+      {
+        "amount_label": "70 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "20 g",
+        "canonical": "grappa",
+        "required": true
+      },
+      {
+        "amount_label": "15 g／q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "casera",
+        "required": true
+      },
+      {
+        "amount_label": "1 l",
+        "canonical": "olio-di-semi",
+        "required": true
+      },
+      {
+        "amount_label": "70 g",
+        "canonical": "cicorino",
+        "required": true
+      },
+      {
+        "amount_label": "4 cucchiai",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "2 cucchiai",
+        "canonical": "aceto-di-vino",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "ロンバルディア（Lombardia）",
+    "slug": "sciatt",
+    "source_url": "https://ricette.giallozafferano.it/Sciatt.html",
+    "steps_ja": [
+      "衣を作る。冷えた液体を使うこと。ボウルに薄力粉（farina 00）とそば粉（grano saraceno）を入れ、泡立て器で混ぜ、塩と胡椒を加えてなめらかに混ぜる。",
+      "ビール（birra）と水のほぼ全量を加える。水を少し残しておき、濃度を見ながら足す。",
+      "グラッパ（grappa）を加え、表面にツヤのある、なめらかで流れる生地にする。",
+      "生地はフリーザーに入れてよく冷やしておく。",
+      "チコリーノ（cicorino）は洗って水気を拭き、ごく細い短冊に切る。",
+      "揚げ油を鍋に入れて170℃に熱する。その間にカゼーラ（Casera）の外皮を除き、2〜2.5cm角に切る。",
+      "冷やした生地にチーズの角切りを入れてからめ、スプーン2本で1個ずつすくい、生地を落としすぎずに油へ入れる。温度が下がらないよう一度に4〜5個ずつ、約50秒、ときどき返しながら均一に色づくまで揚げる。",
+      "網じゃくしで引き上げ、キッチンペーパーを敷いたバットで油をきる。",
+      "ヴィネグレット（vinaigrette）を作る。ボウルに酢と塩ひとつまみを混ぜ、オリーブオイルを加えて乳化するまで混ぜ、胡椒を加える。チコリーノをあえ、皿に盛り、熱々のシアットをのせる。"
+    ],
+    "title_it": "Sciatt",
+    "title_ja": "シアット"
+  },
+  {
+    "authenticity_score": 5,
     "category": "primo",
-    "image_key": "recipes/spaghetti-aglio-olio-e-peperoncino.webp",
+    "image_key": "recipes/spaghetti-all-amatriciana.webp",
     "ingredients": [
       {
         "amount_label": "320 g",
@@ -1061,46 +3669,54 @@
         "required": true
       },
       {
-        "amount_label": "3片",
-        "canonical": "aglio",
+        "amount_label": "400 g",
+        "canonical": "pomodoro-pelato",
         "required": true
       },
       {
-        "amount_label": "1本",
+        "amount_label": "150 g",
+        "canonical": "guanciale",
+        "required": true
+      },
+      {
+        "amount_label": "75 g",
+        "canonical": "pecorino-romano",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "1",
         "canonical": "peperoncino",
         "required": true
-      },
-      {
-        "amount_label": "60 ml",
-        "canonical": "olio-evo",
-        "required": true
-      },
-      {
-        "amount_label": "少々",
-        "canonical": "prezzemolo",
-        "required": false
-      },
-      {
-        "amount_label": "湯の塩分用",
-        "canonical": "sale-grosso",
-        "required": false
       }
     ],
     "notes_alt": [
-      "家庭によってはパルミジャーノを使いません。"
+      "ブカティーニ（bucatini）で作ってもよい。"
     ],
-    "region": "カンパニア（Campania）",
-    "slug": "spaghetti-aglio-olio-e-peperoncino",
-    "source_url": "https://it.wikipedia.org/wiki/Spaghetti_aglio,_olio_e_peperoncino",
+    "region": "ラツィオ（Lazio）",
+    "slug": "spaghetti-all-amatriciana",
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-all-Amatriciana.html",
     "steps_ja": [
-      "にんにく（aglio）を薄切りにし、冷たいフライパンにオリーブオイルと唐辛子（peperoncino）と共に入れる。",
-      "弱火でゆっくり加熱し、にんにくが薄く色づいたら火を止める。",
-      "スパゲッティ（spaghetti）をアルデンテ（al dente）に茹で、フライパンに移す。",
-      "茹で汁を加えて強火で煽り、マンテカーレ（mantecare）して乳化させる。",
-      "イタリアンパセリ（prezzemolo）を散らして供する。"
+      "パスタ用の湯を沸かし、沸騰したら塩を加える。",
+      "グアンチャーレ（guanciale）は皮を除き、厚さ約1cmにスライスしてから幅5mmほどの短冊に切る。",
+      "鉄またはステンレスのフライパンで、弱火で7〜8分炒める。脂が透明になり、肉がカリッとするまで、焦がさないようよく混ぜる。",
+      "脂が溶けたら白ワイン（vino bianco）を加えて火を強め、アルコールを飛ばす（sfumare）。グアンチャーレを取り出して皿に取っておく。",
+      "ペコリーノ・ロマーノ（pecorino romano）をおろす。",
+      "同じフライパンの脂に、種を除いた唐辛子（peperoncino）を丸ごと入れ、手でほぐしたホールトマト（pomodori pelati）を加える。中火で約10分煮て、塩で味を調える。",
+      "スパゲッティ（spaghetti）を入れてアルデンテ（al dente）に茹でる。ソースから唐辛子を取り除き、グアンチャーレを戻して混ぜる。",
+      "茹で上がったスパゲッティをソースのフライパンに移し、手早く和える。少し煮汁で火を入れたい場合は茹で汁を少量加える。仕上げにペコリーノ・ロマーノをふる。"
     ],
-    "title_it": "Spaghetti aglio, olio e peperoncino",
-    "title_ja": "スパゲッティ・アーリオ・オーリオ・エ・ペペロンチーノ"
+    "title_it": "Spaghetti all'amatriciana",
+    "title_ja": "スパゲッティ・アッラ・アマトリチャーナ"
   },
   {
     "authenticity_score": 5,
@@ -1118,41 +3734,110 @@
         "required": true
       },
       {
-        "amount_label": "全卵1個＋卵黄3個",
+        "amount_label": "6",
         "canonical": "uova",
         "required": true
       },
       {
-        "amount_label": "60 g",
+        "amount_label": "50 g",
         "canonical": "pecorino-romano",
         "required": true
       },
       {
-        "amount_label": "たっぷり",
+        "amount_label": "q.b.",
         "canonical": "pepe-nero",
         "required": true
-      },
-      {
-        "amount_label": "湯の塩分用",
-        "canonical": "sale-grosso",
-        "required": false
       }
     ],
-    "notes_alt": [
-      "伝統的なレシピではクリームは使いません。パンチェッタで代用する家庭もありますが、ローマの伝統はグアンチャーレです。"
-    ],
+    "notes_alt": [],
     "region": "ラツィオ（Lazio）",
     "slug": "spaghetti-alla-carbonara",
-    "source_url": "https://it.wikipedia.org/wiki/Spaghetti_alla_carbonara",
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-alla-Carbonara.html",
     "steps_ja": [
-      "グアンチャーレ（guanciale）を1cm幅の拍子木に切り、冷たいフライパンで弱火にかけ、脂が透き通りカリッとするまで炒める。火を止める。",
-      "ボウルに卵と卵黄、すりおろしたペコリーノ・ロマーノ（Pecorino Romano）、黒胡椒（pepe nero）を入れて練り、クリーム状のクレマにする。",
-      "スパゲッティ（spaghetti）を粗塩を入れた湯でアルデンテ（al dente）に茹でる。",
-      "茹で上がったパスタをグアンチャーレのフライパンに移し、火から外した状態で手早く和える。",
-      "クレマを加え、パスタの茹で汁（acqua di cottura）を少しずつ足しながら、卵に火を入れすぎないようにマンテカーレ（mantecare）して、すぐに供する。"
+      "パスタ用の塩を入れた湯を火にかける。",
+      "グアンチャーレ（guanciale）の皮を除き、スライスしてから厚さ約1cmの棒状に切る。",
+      "フッ素加工のフライパンにグアンチャーレを入れ、中強火で約10分炒める。焦がすと香りが強くなりすぎるので注意する。",
+      "その間にスパゲッティ（spaghetti）を沸騰した湯に入れ、アルデンテ（al dente）に茹でる。",
+      "ボウルに卵黄（tuorli）を入れ、ペコリーノ（pecorino）と黒胡椒（pepe nero）を加え、泡立て器でなめらかなクリーム状に混ぜる。",
+      "グアンチャーレが焼けたら火を止め、玉じゃくしで取り出して別の小皿に取る。フライパンには脂を残す。",
+      "フライパンにパスタの茹で汁（acqua di cottura）をお玉1杯加え、茹で上がったパスタをフライパンに直接移して軽く炒め、味をなじませる。",
+      "火から下ろして卵とペコリーノのクリームを加え、手早く混ぜる。クリーミーに仕上げるため、必要なら茹で汁を少量足す。グアンチャーレを戻してひと混ぜし、ペコリーノと黒胡椒をふってすぐに供する。"
     ],
     "title_it": "Spaghetti alla carbonara",
     "title_ja": "スパゲッティ・アッラ・カルボナーラ"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/spaghetti-alla-puttanesca.webp",
+    "ingredients": [
+      {
+        "amount_label": "320 g",
+        "canonical": "spaghetti",
+        "required": true
+      },
+      {
+        "amount_label": "800 g",
+        "canonical": "pomodoro-pelato",
+        "required": true
+      },
+      {
+        "amount_label": "25 g",
+        "canonical": "acciughe",
+        "required": true
+      },
+      {
+        "amount_label": "10 g",
+        "canonical": "capperi",
+        "required": true
+      },
+      {
+        "amount_label": "1 mazzetto",
+        "canonical": "prezzemolo",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "olive",
+        "required": true
+      },
+      {
+        "amount_label": "3 spicchi",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "2",
+        "canonical": "peperoncino",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "カンパニア（Campania）",
+    "slug": "spaghetti-alla-puttanesca",
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-alla-puttanesca.html",
+    "steps_ja": [
+      "ケッパー（capperi）は流水で塩を洗い流し、水気を拭いて粗みじんに切る。",
+      "ガエータ産オリーブ（olive di Gaeta）は種を除いて包丁の腹でつぶす。パセリ（prezzemolo）は洗って水気を拭き、みじん切りにする。",
+      "パスタ用の湯を沸かし、塩を加える。",
+      "大きめのフライパンにオリーブオイルを入れ、皮をむいた丸ごとのにんにく（aglio）、刻んだ乾燥唐辛子（peperoncino）、アンチョビ（acciughe）、ケッパーを入れる。中火で5分、よく混ぜながら炒め、アンチョビを溶かして香りを引き出す。",
+      "軽くつぶしたホールトマト（pomodori pelati）を加えて混ぜ、中火でさらに10分煮る。",
+      "その間にスパゲッティ（spaghetti）をアルデンテ（al dente）に茹でる。",
+      "ソースが仕上がったらにんにくを取り除き、つぶしたオリーブを加え、刻んだ生パセリで香りをつける。",
+      "茹で上がったパスタをフライパンに直接あげ、30秒ほど炒め和えてなじませ、熱々で供する。"
+    ],
+    "title_it": "Spaghetti alla puttanesca",
+    "title_ja": "スパゲッティ・アッラ・プッタネスカ"
   },
   {
     "authenticity_score": 5,
@@ -1170,46 +3855,286 @@
         "required": true
       },
       {
-        "amount_label": "2片",
+        "amount_label": "1 spicchio",
         "canonical": "aglio",
         "required": true
       },
       {
-        "amount_label": "ひとつかみ",
+        "amount_label": "1 mazzetto",
         "canonical": "prezzemolo",
         "required": true
       },
       {
-        "amount_label": "1本",
-        "canonical": "peperoncino",
-        "required": true
-      },
-      {
-        "amount_label": "60 ml",
+        "amount_label": "q.b.",
         "canonical": "olio-evo",
         "required": true
       },
       {
-        "amount_label": "60 ml",
-        "canonical": "vino-bianco",
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
         "required": false
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale-grosso",
+        "required": true
       }
     ],
-    "notes_alt": [
-      "伝統的には粉チーズをかけません。トマトを入れる家庭もあります（ロッソ）。"
-    ],
+    "notes_alt": [],
     "region": "カンパニア（Campania）",
     "slug": "spaghetti-alle-vongole",
-    "source_url": "https://it.wikipedia.org/wiki/Spaghetti_alle_vongole",
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-alle-vongole.html",
     "steps_ja": [
-      "アサリ（vongole）を塩水に数時間浸けて砂抜きする。",
-      "フライパンにオリーブオイルとにんにく（aglio）、唐辛子（peperoncino）を入れて弱火で香りを出す。",
-      "アサリを加え、白ワイン（vino bianco）を注いで蓋をし、貝が開くまで加熱する。",
-      "スパゲッティ（spaghetti）をアルデンテ（al dente）の手前で茹で上げ、アサリのフライパンに移す。",
-      "イタリアンパセリ（prezzemolo）を加え、茹で汁を少しずつ足しながら煽って乳化させる。"
+      "アサリ（vongole）を洗い、割れた殻や口の開いたままのものを取り除く。",
+      "シンクかまな板に軽く打ちつけ、砂が入って開くものを除く。健康なものは閉じたままである。",
+      "ボウルに入れてすすぎ、粗塩（sale grosso）を加えて2〜3時間浸し、砂を吐かせる。水気をきってすすぐ。",
+      "鍋にオリーブオイルを熱し、にんにく（aglio）1片を入れて色づかせる。",
+      "熱した鍋にアサリを入れ、蓋をして強火で数分、ときどき鍋をゆすりながら全部が開くまで火を通す。全部開いたらすぐ火を止める（加熱しすぎない）。パセリ（prezzemolo）を細かく刻む。",
+      "スパゲッティ（spaghetti）をたっぷりの軽く塩を加えた湯で、表示時間の半分だけ茹でる。",
+      "アサリを濾して煮汁を別のボウルに集め、にんにくを除き、煮汁をアサリを煮た鍋に戻す。",
+      "スパゲッティが半茹でになったらその鍋に移し、茹で汁をお玉1杯加えて胡椒で調え、必要なら茹で汁を足しながら仕上げる。アサリとパセリを加えて軽く和え、すぐに供する。"
     ],
     "title_it": "Spaghetti alle vongole",
     "title_ja": "スパゲッティ・アッレ・ヴォンゴレ"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/spaghetti-cacio-e-pepe.webp",
+    "ingredients": [
+      {
+        "amount_label": "320 g",
+        "canonical": "spaghetti",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "pecorino-romano",
+        "required": true
+      },
+      {
+        "amount_label": "5 g",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "ラツィオ（Lazio）",
+    "slug": "spaghetti-cacio-e-pepe",
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-Cacio-e-Pepe.html",
+    "steps_ja": [
+      "パスタ用の鍋に、いつもの約半量の水を入れて沸かす。デンプンが濃くなる。",
+      "ペコリーノ・ロマーノ（pecorino romano）をおろし、盛りつけ用を少し残してボウルに入れる。",
+      "沸騰したら控えめに塩を加え、スパゲッティ（spaghetti）を入れる。",
+      "黒胡椒（pepe nero）の粒を肉叩きで砕く（ミルを粗めにして挽いてもよい）。",
+      "大きめのフライパンに胡椒を入れ、弱火で木べらで混ぜながら乾煎りし、茹で汁を2杯ほど加え、弱火で混ぜ続ける。",
+      "スパゲッティを表示時間の2〜3分前にあげ、茹で汁を取っておいてフライパンへ移す。熱い茹で汁を足しながら、トングで混ぜ続け、リゾット（risottare）のように仕上げる。汁気が減ってから次の湯を足す。",
+      "ペコリーノのボウルに熱い茹で汁をお玉1杯加えて泡立て器で強く混ぜ、ペースト状のクリームにする。ペコリーノのクリームは早く作りすぎると固まるので、パスタの仕上がり直前に作る。",
+      "火を止めてペコリーノのクリームを加え、トングでひたすら混ぜてマンテカーレ（mantecare）する。ペコリーノか茹で汁で調整してクリーミーにし、残りのペコリーノと挽きたての黒胡椒をふって供する。"
+    ],
+    "title_it": "Spaghetti cacio e pepe",
+    "title_ja": "スパゲッティ・カーチョ・エ・ペペ"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "antipasto",
+    "image_key": "recipes/suppli-al-telefono.webp",
+    "ingredients": [
+      {
+        "amount_label": "500 g",
+        "canonical": "riso-carnaroli",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "manzo-macinato",
+        "required": true
+      },
+      {
+        "amount_label": "60 g",
+        "canonical": "fegatini-di-pollo",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "mozzarella",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "funghi-secchi",
+        "required": true
+      },
+      {
+        "amount_label": "2",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "1 l",
+        "canonical": "brodo-di-carne",
+        "required": true
+      },
+      {
+        "amount_label": "120 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "30 g",
+        "canonical": "burro",
+        "required": true
+      },
+      {
+        "amount_label": "100 ml",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "2 cucchiai",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pangrattato",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-di-semi",
+        "required": true
+      }
+    ],
+    "notes_alt": [
+      "油の量を減らしたい場合は、小さく深めの鍋かフライヤーを使うとよい。"
+    ],
+    "region": "ラツィオ（Lazio）",
+    "slug": "suppli-al-telefono",
+    "source_url": "https://ricette.giallozafferano.it/Suppli-al-telefono.html",
+    "steps_ja": [
+      "鶏レバー（fegatini di pollo）を粗く刻む。",
+      "鍋にバター（burro）とオリーブオイルを溶かし、みじん切りの玉ねぎ（cipolla）と牛ひき肉を入れて炒め、刻んだ鶏レバーと、戻して絞って刻んだ乾燥きのこ（funghi secchi）を加える。",
+      "さらに5分炒め、白ワイン（vino bianco）を加えて香りを移し、トマトピュレ（passata）を加える。塩・胡椒をして、ソースが煮詰まって濃くなるまで中火で煮る。",
+      "ソースができたら米（riso）を加え、ときどき混ぜながら肉のブロード（brodo di carne）を必要に応じて足し、リゾットが乾いてまとまるまで火を通す。",
+      "火を止めてバターとおろしたグラーナ・パダーノ（grana）を加えてよく混ぜ、溶き卵2個を加えて全体を混ぜ合わせる。大きな平皿に広げ、完全に冷ます。",
+      "モッツァレッラ（mozzarella）は小片か細切りにし、ザルで水気をきる。",
+      "米が冷めたら、手を濡らして少量を楕円形に整え、中央にモッツァレッラを2切れほど入れて、しっかり閉じる。",
+      "溶き卵、パン粉（pangrattato）の順にまぶし、全面にしっかり付ける。180℃以上のたっぷりの油で、何度も転がしながら濃いきつね色に揚げる。キッチンペーパーで油をきり、熱いうちに供する。"
+    ],
+    "title_it": "Supplì al telefono",
+    "title_ja": "スップリ・アル・テレフォノ"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/tiella-barese-riso-patate-e-cozze.webp",
+    "ingredients": [
+      {
+        "amount_label": "300 g",
+        "canonical": "riso-carnaroli",
+        "required": true
+      },
+      {
+        "amount_label": "500 g",
+        "canonical": "cozze",
+        "required": true
+      },
+      {
+        "amount_label": "400 g",
+        "canonical": "patate",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "pecorino-romano",
+        "required": true
+      },
+      {
+        "amount_label": "100",
+        "canonical": "pomodorini",
+        "required": true
+      },
+      {
+        "amount_label": "70 g",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "2 ciuffi",
+        "canonical": "prezzemolo",
+        "required": true
+      },
+      {
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "プーリア（Puglia）",
+    "slug": "tiella-barese-riso-patate-e-cozze",
+    "source_url": "https://ricette.giallozafferano.it/Tiella-barese.html",
+    "steps_ja": [
+      "じゃがいも（patate）の皮をむき、スライサーで厚さ5mmにスライスする。ミニトマト（pomodorini）は半分か4等分に切る。",
+      "玉ねぎ（cipolla）とにんにく（aglio）を薄切りにし、パセリ（prezzemolo）を刻む。",
+      "ムール貝（cozze）は生のまま掃除する。足糸を除いて殻をこすり洗いし、小さなナイフを貝の合わせ目に入れて貝柱を外し、身が片方の殻に付いた状態にして、空の殻は捨てる。出た貝の汁は濾して取っておく。",
+      "直径約28cmの鍋（土鍋や陶器が理想）の底に油を塗り、玉ねぎの半量とにんにくを広げる。",
+      "底にじゃがいもの半量を敷いて第1層とし、ミニトマト少々、ペコリーノ（pecorino）、パセリをふり、塩・胡椒をして、オイルを回しかける。",
+      "第2層として、殻を下にしてムール貝を並べ、ペコリーノ、パセリ、塩・胡椒をふる。",
+      "洗った米（riso）をムール貝の上に均一に広げ、塩・胡椒、残りの玉ねぎ、ミニトマト、オイル、パセリ、ペコリーノをふる。",
+      "最後の層に残りのじゃがいもを全面に並べ、残りのミニトマトとパセリをのせ、たっぷりのペコリーノ、塩・胡椒で覆う。",
+      "濾した貝の汁と水を鍋の縁から注ぎ、最上層のじゃがいもの高さのほぼ手前まで満たす。",
+      "静的オーブン220℃で約50分焼く。焼き色が足りなければ、グリルをつけてさらに5分焼く。表面にこんがり皮ができ、中は水分が飛んだ状態にする。",
+      "焼き上がったらふきんをかぶせて休ませ、味をなじませる。少し冷めた温かさで供する。"
+    ],
+    "title_it": "Tiella barese (riso patate e cozze)",
+    "title_ja": "ティエッラ・バレーゼ（米・じゃがいも・ムール貝）"
   },
   {
     "authenticity_score": 4,
@@ -1217,56 +4142,332 @@
     "image_key": "recipes/tiramisu.webp",
     "ingredients": [
       {
-        "amount_label": "500 g",
+        "amount_label": "1 kg",
         "canonical": "mascarpone",
         "required": true
       },
       {
-        "amount_label": "4個",
+        "amount_label": "8",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "350 g",
+        "canonical": "savoiardi",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "zucchero",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "caffe-espresso",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "cacao-amaro",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "ヴェネト（Veneto）",
+    "slug": "tiramisu",
+    "source_url": "https://ricette.giallozafferano.it/Tiramisu.html",
+    "steps_ja": [
+      "モカでコーヒー（caffè）を淹れ、底の浅い広い器で冷ます。",
+      "卵を卵黄と卵白に分ける。卵白が泡立つよう、卵黄が少しも混ざらないようにする。",
+      "ボウルに卵黄（約120g）と砂糖（zucchero）の半量（100g）を入れ、ハンドミキサーで白くふんわりするまで混ぜる。",
+      "ミキサーを回したままマスカルポーネ（mascarpone）を少しずつ加え、濃くしっかりしたクリームにして取っておく。",
+      "ミキサーをよく洗い、卵白（約360g）に残りの砂糖を加え、しっかりとしたメレンゲ（neve）に泡立てる。",
+      "メレンゲ1さじをマスカルポーネのクリームに混ぜてゆるめ、残りを一度に加え、ゴムべらで下から上へ、そっと混ぜる。",
+      "ガラスの耐熱皿（35×25cm）の底にクリームを大さじ1杯広げる。",
+      "サヴォイアルディ（savoiardi）を冷めたコーヒーに片面ずつ短くくぐらせ、同じ向きに並べて第1層にする。",
+      "クリームの半量で覆い、広げる。その上にコーヒーにくぐらせたサヴォイアルディをもう一層並べ、残りのクリームで覆って表面をならす。",
+      "無糖ココア（cacao amaro）をふり、冷蔵庫で2時間ほど冷やし固める。"
+    ],
+    "title_it": "Tiramisù",
+    "title_ja": "ティラミス"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "primo",
+    "image_key": "recipes/tortellini-in-brodo.webp",
+    "ingredients": [
+      {
+        "amount_label": "300 g",
+        "canonical": "farina-0",
+        "required": true
+      },
+      {
+        "amount_label": "195 g",
         "canonical": "uova",
         "required": true
       },
       {
         "amount_label": "100 g",
-        "canonical": "zucchero",
+        "canonical": "maiale",
         "required": true
       },
       {
-        "amount_label": "250 g",
-        "canonical": "savoiardi",
+        "amount_label": "100 g",
+        "canonical": "mortadella",
         "required": true
       },
       {
-        "amount_label": "約300 ml",
-        "canonical": "caffe-espresso",
+        "amount_label": "100 g",
+        "canonical": "prosciutto-crudo",
         "required": true
       },
       {
-        "amount_label": "適量",
-        "canonical": "cacao-amaro",
+        "amount_label": "150 g",
+        "canonical": "parmigiano",
         "required": true
       },
       {
-        "amount_label": "大さじ2",
-        "canonical": "marsala",
-        "required": false
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "noce-moscata",
+        "required": true
+      },
+      {
+        "amount_label": "1,5 kg",
+        "canonical": "manzo",
+        "required": true
+      },
+      {
+        "amount_label": "1/2",
+        "canonical": "gallina",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "2 coste",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "4 l",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "chiodi-di-garofano",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "エミリア＝ロマーニャ（Emilia-Romagna）",
+    "slug": "tortellini-in-brodo",
+    "source_url": "https://ricette.giallozafferano.it/Tortellini-in-brodo.html",
+    "steps_ja": [
+      "詰め物を作る（長く寝かせる必要がある）。モルタデッラ（mortadella）、生ハム（prosciutto crudo）、豚ロース（lonza）を、硬い外側を除いて小さく切る。",
+      "ミンサーの中目のプレートで挽き、ボウルに取る。ミンサーは再び使うので片付けない。",
+      "挽き肉におろしたパルミジャーノ（parmigiano）、塩、胡椒、卵1個、ナツメグ（noce moscata）をひとつまみ加え、手でよく混ぜる。",
+      "再びミンサーの細目のプレートで挽き、手で締めてラップをし、冷蔵庫で12時間休ませる。",
+      "食べる約4時間前にブロード（brodo）を作る。玉ねぎ（cipolla）を半分に切り、それぞれにクローブ（chiodi di garofano）を3本刺し、熱したフライパンで焼き色をつける。",
+      "大鍋に雌鶏（gallina）、牛バラ肉（biancostato di manzo）、セロリ（sedano）、にんじんを入れ、焼いた玉ねぎも加える。冷水4リットルと塩ひとつまみを加え、中火にかけ、沸騰してから約4時間煮る。ときどきアクを網じゃくしで取る。",
+      "その間に卵入り生地を作る。作業台に粉（farina）を山にして中央をくぼませ、軽く溶いた卵を入れてフォークで混ぜ、手でこねてなめらかな塊にする。ラップに包み、室温で休ませる。",
+      "生地を手で平たくし、麺棒で非常に薄くのばす（sfoglia）。ルーレットカッターで小さな正方形に切る。",
+      "各正方形の中央に詰め物をひとつ置き、三角形に折って縁を軽く押さえる。両端を指に巻きつけるようにして、2つの角をつまんで閉じ、トルテッリーノ（tortellino）に成形する。布を敷いたバットに並べる。",
+      "ブロードができたら、肉と野菜を網じゃくしで取り出し、塩加減を見て濾し、2つの鍋に分ける。1つを沸騰させてトルテッリーニを入れ、浮いてきたら数分で網じゃくしで皿にとり、もう1つの鍋の熱いブロードを注ぐ（澄んだ仕上がりになる）。全員分同様にして供する。"
+    ],
+    "title_it": "Tortellini in brodo",
+    "title_ja": "トルテッリーニ・イン・ブロード"
+  },
+  {
+    "authenticity_score": 5,
+    "category": "secondo",
+    "image_key": "recipes/trippa-alla-romana.webp",
+    "ingredients": [
+      {
+        "amount_label": "1,5 kg",
+        "canonical": "trippa",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pecorino-romano",
+        "required": true
+      },
+      {
+        "amount_label": "1 kg",
+        "canonical": "pomodoro-pelato",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "1/2",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "70 g",
+        "canonical": "vino-bianco",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "menta",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "50 g",
+        "canonical": "prosciutto-crudo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale-grosso",
+        "required": true
+      }
+    ],
+    "notes_alt": [],
+    "region": "ラツィオ（Lazio）",
+    "slug": "trippa-alla-romana",
+    "source_url": "https://ricette.giallozafferano.it/Trippa-alla-romana.html",
+    "steps_ja": [
+      "下処理済みのトリッパ（trippa）を細切りにする。",
+      "鍋に入れて水をかぶるまで注ぎ、粗塩（sale grosso）、にんじん1本、玉ねぎ（cipolla）半個を加え、蓋をして中弱火で30〜40分茹でる。",
+      "その間にソースを作る。別の鍋にオイルを回し入れ、生ハム（prosciutto crudo）の脂身（grasso di prosciutto）を入れて炒める。",
+      "ホールトマト（pomodori pelati）を加え、塩をして20分煮る。",
+      "トリッパが煮えたら湯をきり、にんじんと玉ねぎを取り除く。",
+      "オイルと白ワイン（vino bianco）を加え、乾燥ミント（menta）で香りをつけ、混ぜながらしばらくジュッと炒める。",
+      "ソースから生ハムの脂身を取り除き、ソースをトリッパに加えて混ぜ、さらに20分煮る。",
+      "別のフライパンで黒胡椒（pepe nero）の粒を乾煎りして乳鉢で砕く。トリッパを皿に盛り、おろしたペコリーノ・ロマーノ（pecorino romano）、ローマンミントの葉、炒った胡椒を添えて供する。"
+    ],
+    "title_it": "Trippa alla romana",
+    "title_ja": "トリッパ・アッラ・ローマ"
+  },
+  {
+    "authenticity_score": 4,
+    "category": "primo",
+    "image_key": "recipes/vincisgrassi.webp",
+    "ingredients": [
+      {
+        "amount_label": "500 g",
+        "canonical": "lasagne-all-uovo",
+        "required": true
+      },
+      {
+        "amount_label": "350 g",
+        "canonical": "fegatini-di-pollo",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "cipolla",
+        "required": true
+      },
+      {
+        "amount_label": "1",
+        "canonical": "carota",
+        "required": true
+      },
+      {
+        "amount_label": "1 costa",
+        "canonical": "sedano",
+        "required": true
+      },
+      {
+        "amount_label": "300 g",
+        "canonical": "passata",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "parmigiano",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "maiale",
+        "required": true
+      },
+      {
+        "amount_label": "200 g",
+        "canonical": "manzo",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "pancetta",
+        "required": true
+      },
+      {
+        "amount_label": "200 ml",
+        "canonical": "brodo-di-carne",
+        "required": true
       }
     ],
     "notes_alt": [
-      "卵を加熱殺菌する流儀もあります。マルサラ酒を加える家庭も多いです。"
+      "ラザーニャの生地は市販品でも、手打ちでもよい。"
     ],
-    "region": "ヴェネト（Veneto）",
-    "slug": "tiramisu",
-    "source_url": "https://it.wikipedia.org/wiki/Tiramis%C3%B9",
+    "region": "マルケ（Marche）",
+    "slug": "vincisgrassi",
+    "source_url": "https://ricette.giallozafferano.it/Vincisgrassi.html",
     "steps_ja": [
-      "卵を卵黄と卵白に分け、卵黄に砂糖の半量を加えて白っぽくなるまで混ぜる。",
-      "マスカルポーネ（mascarpone）を加えて滑らかにする。",
-      "卵白を残りの砂糖で固く泡立て、マスカルポーネ生地にさっくり混ぜる。",
-      "サヴォイアルディ（savoiardi）をエスプレッソ（caffè espresso）にさっと浸して容器に敷き、クリームを重ねる。",
-      "これを繰り返し、冷蔵庫で6時間以上冷やして、仕上げにビターココア（cacao amaro）をふる。"
+      "パンチェッタ（pancetta）を細切りにし、豚肉、牛肉、鶏の内臓肉を小さく切る。",
+      "セロリ（sedano）、にんじん、玉ねぎ（cipolla）を細かく刻み、オリーブオイルとパンチェッタとともに鍋で5分炒める。",
+      "数分味をなじませたら牛肉と豚肉を加え、十分ほど、茶色になるまで炒める。",
+      "トマトピュレ（passata）を加え、塩・胡椒で調える。",
+      "鶏の内臓肉を加えて木べらで混ぜ、蓋をして約1時間半、ときどき混ぜながら煮る。乾くようならブロード（brodo）を足す。ラグー（ragù）がよく煮えて濃くなったら完成。",
+      "深さのある耐熱皿に、底にソースを数さじ入れ、卵入りラザーニャ（lasagne）を一層敷き、ラグーを大さじ山盛りと、おろしたパルミジャーノ（parmigiano）を大さじ1のせる。",
+      "これを少なくとも10層になるまで重ね（ヴィンチスグラッシの特徴）、最後はラグーとたっぷりのパルミジャーノで仕上げる。",
+      "180℃のオーブンで30分、表面にこんがりした皮ができたら取り出し、すぐ供する。"
     ],
-    "title_it": "Tiramisù",
-    "title_ja": "ティラミス"
+    "title_it": "Vincisgrassi",
+    "title_ja": "ヴィンチスグラッシ"
   },
   {
     "authenticity_score": 4,
@@ -1279,73 +4480,99 @@
         "required": true
       },
       {
-        "amount_label": "160 g",
-        "canonical": "tonno",
-        "required": true
-      },
-      {
-        "amount_label": "4枚",
-        "canonical": "acciughe",
-        "required": true
-      },
-      {
-        "amount_label": "30 g",
-        "canonical": "capperi",
-        "required": true
-      },
-      {
-        "amount_label": "2個",
-        "canonical": "uova",
-        "required": true
-      },
-      {
-        "amount_label": "150 ml",
-        "canonical": "olio-evo",
-        "required": true
-      },
-      {
-        "amount_label": "1/2個",
-        "canonical": "limone",
-        "required": true
-      },
-      {
-        "amount_label": "1本",
+        "amount_label": "1 costa",
         "canonical": "sedano",
         "required": true
       },
       {
-        "amount_label": "1本",
+        "amount_label": "1",
         "canonical": "carota",
         "required": true
       },
       {
-        "amount_label": "1個",
+        "amount_label": "1",
         "canonical": "cipolla",
         "required": true
       },
       {
-        "amount_label": "200 ml",
+        "amount_label": "1 spicchio",
+        "canonical": "aglio",
+        "required": true
+      },
+      {
+        "amount_label": "250 g",
         "canonical": "vino-bianco",
         "required": true
       },
       {
-        "amount_label": "2枚",
+        "amount_label": "1,5 l",
+        "canonical": "acqua",
+        "required": true
+      },
+      {
+        "amount_label": "1 foglia",
         "canonical": "alloro",
-        "required": false
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "chiodi-di-garofano",
+        "required": true
+      },
+      {
+        "amount_label": "3 cucchiai",
+        "canonical": "olio-evo",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "pepe-nero",
+        "required": true
+      },
+      {
+        "amount_label": "q.b.",
+        "canonical": "sale",
+        "required": true
+      },
+      {
+        "amount_label": "2",
+        "canonical": "uova",
+        "required": true
+      },
+      {
+        "amount_label": "100 g",
+        "canonical": "tonno",
+        "required": true
+      },
+      {
+        "amount_label": "3 filetti",
+        "canonical": "acciughe",
+        "required": true
+      },
+      {
+        "amount_label": "5 g／q.b.",
+        "canonical": "capperi",
+        "required": true
+      },
+      {
+        "amount_label": "150 g",
+        "canonical": "brodo-di-carne",
+        "required": true
       }
     ],
-    "notes_alt": [
-      "伝統では冷製で供し、ツナ入りのソースを使うのは後世の発展とされます。"
-    ],
+    "notes_alt": [],
     "region": "ピエモンテ（Piemonte）",
     "slug": "vitello-tonnato",
-    "source_url": "https://it.wikipedia.org/wiki/Vitello_tonnato",
+    "source_url": "https://ricette.giallozafferano.it/Vitello-tonnato.html",
     "steps_ja": [
-      "仔牛もも肉を紐で縛り、野菜、白ワイン（vino bianco）、ローリエ（alloro）と共に水からゆっくり茹で、そのまま冷ます。",
-      "マヨネーズを卵黄、オリーブオイル、レモン（limone）汁で作る。",
-      "ツナ、アンチョビ（acciughe）、ケッパー（capperi）を滑らかになるまで混ぜ、マヨネーズと合わせる。",
-      "仔牛肉（vitello）を薄くスライスして皿に並べ、ソースをたっぷりかける。",
-      "ケッパーを飾り、冷やして供する。"
+      "野菜を準備する。にんじんは皮をむいて端を落とし、セロリ（sedano）は端を落とし、どちらもぶつ切りにする。玉ねぎ（cipolla）は皮をむいて半分に切り、にんにく（aglio）は丸ごと使う。",
+      "仔牛肉（vitello）は軟骨と脂身を除く。",
+      "大鍋に仔牛肉のかたまり、切った野菜、にんにく、ローリエ（alloro）、クローブ（chiodi di garofano）、黒胡椒（pepe nero）の粒を入れる。白ワイン（vino bianco）と、全体がかぶる量の水を注ぎ、塩とオリーブオイルを加える。",
+      "火にかけ、沸騰したらアクを取り、蓋をして火を少し弱め、約40〜45分（500gにつき約30分）煮る。中心温度が65℃を超えないようにする。",
+      "肉を取り出して完全に冷まし、煮汁（brodo）を濾す。約150g使う。",
+      "ゆで卵を作る。水からゆで、沸騰してから9分茹で、冷水で冷まして殻をむき、4等分にする。",
+      "ピッチャーに卵、水気をきったツナ（tonno）、アンチョビ（acciughe）、塩抜きしたケッパー（capperi）を入れ、煮汁を少しずつ加えながらハンドブレンダーでなめらかなクリームにする。",
+      "肉が完全に冷めたら、刃のなめらかな包丁で薄くスライスして皿に並べ、中央にソースをかける。ケッパーの実を、丸ごとと半分に切ったものとで飾る。"
     ],
     "title_it": "Vitello tonnato",
     "title_ja": "ヴィテッロ・トンナート"

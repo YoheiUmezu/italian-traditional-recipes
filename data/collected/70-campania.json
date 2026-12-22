@@ -1,0 +1,430 @@
+[
+  {
+    "slug": "gateau-di-patate",
+    "title_ja": "ガトー・ディ・パターテ（ナポリ風じゃがいものガットー）",
+    "title_it": "Gateau di patate",
+    "region": "カンパニア（Campania）",
+    "category": "secondo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Gateau-di-patate.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il gateau di patate, o gattò, è un pasticcio tipico della cucina campana, arricchito con salumi, formaggi e una dorata crosticina.",
+    "ingredients": [
+      {
+        "name": "Patate gialle vecchie",
+        "required": true,
+        "amount_label": "1,5 kg"
+      },
+      {
+        "name": "Prosciutto cotto",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Mozzarella di bufala affumicata",
+        "required": true,
+        "amount_label": "250"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "70 g"
+      },
+      {
+        "name": "Uova medie",
+        "required": true,
+        "amount_label": "3"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pangrattato",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "じゃがいもを大鍋に入れ、たっぷりの水をかぶせる。沸騰してから40〜50分、中心にフォークがすっと通るまでゆでる。",
+      "水気を切り、熱いうちに半分に切って皮を上にしてポテトマッシャーに入れ、つぶす。皮は途中で取り除く。",
+      "じゃがいもが冷めるあいだに、ハム（prosciutto cotto）と燻製モッツァレッラ（provola/mozzarella affumicata）を約1.5cmの角切りにする。",
+      "人肌程度に冷めたじゃがいもに、卵、すりおろしたパルミジャーノ、ハムとチーズの角切り、塩、こしょうを加え、手でよく混ぜ合わせる。硬さはミルクかチーズで調整する。",
+      "30×22cmの耐熱皿にバターを塗ってパン粉（pangrattato）をふり、生地を入れて表面をならす。上からパン粉とバターの小片をたっぷりのせる。",
+      "予熱した200℃のオーブン（静置式）で約40分焼き、グリルに切り替えてさらに5分焼き色をつける。取り出して約10分休ませてから供する。"
+    ],
+    "notes_alt": [
+      "生地が乾きすぎるときはミルクを、やわらかすぎるときはすりおろしチーズを足して調整します。"
+    ],
+    "image_key": "recipes/gateau-di-patate.webp",
+    "image_source": "images/ricette-giallozafferano-it-gateau-di-patate-html-53b16f97/1.jpg"
+  },
+  {
+    "slug": "impepata-di-cozze",
+    "title_ja": "インペパータ・ディ・コッツェ（ムール貝の黒胡椒蒸し）",
+    "title_it": "Impepata di cozze",
+    "region": "カンパニア（Campania）",
+    "category": "antipasto",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Impepata-di-cozze.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "L'impepata di cozze è una ricetta tipica della cucina campana realizzata con pochissimi ingredienti, ottima come antipasto.",
+    "ingredients": [
+      {
+        "name": "Cozze da pulire",
+        "required": true,
+        "amount_label": "2 kg"
+      },
+      {
+        "name": "Pepe nero da macinare al momento",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Prezzemolo",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Limoni",
+        "required": false,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "ムール貝（cozze）がすべて閉じていることを確かめ、割れたものや開いたものは捨てる。小ナイフで足糸（ひげ）を取り除き、新しいたわしで汚れをこすり落として、よく洗う。",
+      "大きな鍋を熱し、ムール貝を入れてすぐに挽きたての黒胡椒をたっぷりふる。",
+      "蓋をして貝がすっかり開くまで、ときどき鍋を揺すって混ぜながら3〜4分加熱する。",
+      "蓋を取り、器に盛って、くし形のレモンと刻んだパセリを好みで添える。"
+    ],
+    "notes_alt": [
+      "黒胡椒は挽きたてを使うと香りがより強く出ます。",
+      "好みでレモンとパセリを添えます。"
+    ],
+    "image_key": "recipes/impepata-di-cozze.webp",
+    "image_source": "images/ricette-giallozafferano-it-impepata-di-cozze-html-a9c4e72f/1.jpg"
+  },
+  {
+    "slug": "parmigiana-di-melanzane",
+    "title_ja": "ナスのパルミジャーナ",
+    "title_it": "Parmigiana di melanzane",
+    "region": "カンパニア（Campania）",
+    "category": "secondo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Una delle ricette italiane più famose e amate: strati di melanzane fritte, sugo di pomodoro, mozzarella e Parmigiano.",
+    "ingredients": [
+      {
+        "name": "Melanzane ovali nere",
+        "required": true,
+        "amount_label": "1,7 kg"
+      },
+      {
+        "name": "Passata di pomodoro",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Mozzarella",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Basilico",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio di semi di arachide",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "玉ねぎをみじん切りにし、底が隠れる量のオイルを熱した鍋で2分ほど炒める。トマトパッサータ（passata）を加え、塩とバジルの葉を入れ、容器を少量の水ですすいで鍋に加え、弱火で45〜50分煮てソースを作る。",
+      "煮込んでいる間にモッツァレッラ（mozzarella）を角切りにする。",
+      "ナスを洗ってヘタを落とし、縦に厚さ4〜5mmにスライスして、キッチンペーパーでよく水気を拭く。",
+      "170℃に熱した揚げ油にナスを少しずつ入れて揚げ、うっすら色づいたらキッチンペーパーを敷いたバットに上げて油を切る。",
+      "20×30cmの耐熱皿の底にソースを少量敷き、ナス、ソース、モッツァレッラの角切り、すりおろしたパルミジャーノ（Parmigiano Reggiano）、バジルの葉の順に重ねる。",
+      "同じ要領で最後のナスの層まで重ね、残りのモッツァレッラとパルミジャーノをのせる。",
+      "予熱した200℃のオーブン（forno statico）で約30分焼き、15〜20分休ませてから切り分ける。"
+    ],
+    "notes_alt": [
+      "層を重ねる前に、揚げたナスをキッチンペーパーで挟んで余分な油を吸わせるとべたつかない。"
+    ],
+    "image_key": "recipes/parmigiana-di-melanzane.webp",
+    "image_source": "images/ricette-giallozafferano-it-parmigiana-di-melanzane-html-396ee0a5/1.jpg"
+  },
+  {
+    "slug": "pizza-napoletana",
+    "title_ja": "ピッツァ・ナポレターナ",
+    "title_it": "Pizza napoletana",
+    "region": "カンパニア（Campania）",
+    "category": "lievitato",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Pizza-napoletana.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Tutti i segreti per preparare la pizza napoletana a casa, con la ricetta del maestro Davide Civitiello.",
+    "ingredients": [
+      {
+        "name": "Farina 00 W 280",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "500 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "25 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "25 g"
+      },
+      {
+        "name": "Zucchero",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "Lievito di birra fresco",
+        "required": true,
+        "amount_label": "1 g"
+      },
+      {
+        "name": "Pomodori pelati tipo San Marzano",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Fiordilatte",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Parmigiano Reggiano DOP da grattugiare",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Basilico spezzettato a mano",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "4 g"
+      }
+    ],
+    "steps_ja": [
+      "マディア（madia）に水を入れ、塩と砂糖を加えて完全に溶かし、粉の半分強を加える。",
+      "生フレッシュイースト（lievito di birra）を粉の山に手でほぐしながら振り入れ、片手で混ぜて水を粉に吸わせる。",
+      "残りの粉を少しずつ加えながら片手で混ぜ、全量のオイルを加えて完全に吸収させる。",
+      "台に移して両手で20〜25分こね、なめらかでべたつかない生地にする。丸めてマディアをかぶせ、15分休ませる。",
+      "軽くこね直して丸め（pirlare）、マディアに戻して蓋をし、40分休ませる。",
+      "生地を250〜260gずつに分割（staglio）し、台の上で回して底を閉じ、球状にする。間隔をあけてマディアに並べ、18〜24℃で8〜12時間発酵させる。",
+      "トッピング：ホールトマトを手でつぶして塩、オイル、手でちぎったバジルで味つけする。フィオルディ・ラッテ（fiordilatte）は短冊に切る。",
+      "オーブンに耐火石を入れ、最高温度で30〜40分予熱する。",
+      "生地（paniello）に両面粉をつけ、中心から縁に向かって手で押して空気を縁へ送り、コルニチョーネ（cornicione）を作る。ひっくり返しながら3回ずつ繰り返し、半分ほどの大きさまでのばす。",
+      "トマトをらせん状に塗り、縁は空けておく。フィオルディ・ラッテ、すりおろしたパルミジャーノ、バジル、オイルをのせる。",
+      "ピール（pala）で耐火石の上に移し、最高温度で5〜7分焼いて、すぐに供する。"
+    ],
+    "notes_alt": [
+      "家庭では、生地を等分に分けて分割する方法が手軽。",
+      "パルミジャーノはナポリ式では必須でなく、好みでのせる。"
+    ],
+    "image_key": "recipes/pizza-napoletana.webp",
+    "image_source": "images/ricette-giallozafferano-it-pizza-napoletana-html-92caa459/1.jpg"
+  },
+  {
+    "slug": "spaghetti-alla-puttanesca",
+    "title_ja": "スパゲッティ・アッラ・プッタネスカ",
+    "title_it": "Spaghetti alla puttanesca",
+    "region": "カンパニア（Campania）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-alla-puttanesca.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Gli spaghetti alla puttanesca sono un gustoso primo piatto campano con pomodoro, olive, alici e capperi.",
+    "ingredients": [
+      {
+        "name": "Spaghetti grossi quadrati",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Pomodori pelati",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Acciughe sott'olio",
+        "required": true,
+        "amount_label": "25 g"
+      },
+      {
+        "name": "Capperi sotto sale",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": true,
+        "amount_label": "1 mazzetto"
+      },
+      {
+        "name": "Olive di Gaeta",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "3 spicchi"
+      },
+      {
+        "name": "Peperoncino secco",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "30 g"
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "ケッパー（capperi）は流水で塩を洗い流し、水気を拭いて粗みじんに切る。",
+      "ガエータ産オリーブ（olive di Gaeta）は種を除いて包丁の腹でつぶす。パセリ（prezzemolo）は洗って水気を拭き、みじん切りにする。",
+      "パスタ用の湯を沸かし、塩を加える。",
+      "大きめのフライパンにオリーブオイルを入れ、皮をむいた丸ごとのにんにく（aglio）、刻んだ乾燥唐辛子（peperoncino）、アンチョビ（acciughe）、ケッパーを入れる。中火で5分、よく混ぜながら炒め、アンチョビを溶かして香りを引き出す。",
+      "軽くつぶしたホールトマト（pomodori pelati）を加えて混ぜ、中火でさらに10分煮る。",
+      "その間にスパゲッティをアルデンテ（al dente）に茹でる。",
+      "ソースが仕上がったらにんにくを取り除き、つぶしたオリーブを加え、刻んだ生パセリで香りをつける。",
+      "茹で上がったパスタをフライパンに直接あげ、30秒ほど炒め和えてなじませ、熱々で供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/spaghetti-alla-puttanesca.webp",
+    "image_source": "images/ricette-giallozafferano-it-spaghetti-alla-puttanesca-html-98f1d73e/1.jpg"
+  },
+  {
+    "slug": "spaghetti-alle-vongole",
+    "title_ja": "スパゲッティ・アッレ・ヴォンゴレ",
+    "title_it": "Spaghetti alle vongole",
+    "region": "カンパニア（Campania）",
+    "category": "primo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Spaghetti-alle-vongole.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Spaghetti alle vongole, uno dei grandi classici della cucina italiana: un primo piatto di origini campane.",
+    "ingredients": [
+      {
+        "name": "Spaghetti grossi",
+        "required": true,
+        "amount_label": "320 g"
+      },
+      {
+        "name": "Vongole",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Prezzemolo",
+        "required": true,
+        "amount_label": "1 mazzetto"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale grosso per le vongole",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "アサリ（vongole）を洗い、割れた殻や口の開いたままのものを取り除く。",
+      "シンクかまな板に軽く打ちつけ、砂が入って開くものを除く。健康なものは閉じたままである。",
+      "ボウルに入れてすすぎ、粗塩（sale grosso）を加えて2〜3時間浸し、砂を吐かせる。水気をきってすすぐ。",
+      "鍋にオリーブオイルを熱し、にんにく（aglio）1片を入れて色づかせる。",
+      "熱した鍋にアサリを入れ、蓋をして強火で数分、ときどき鍋をゆすりながら全部が開くまで火を通す。全部開いたらすぐ火を止める（加熱しすぎない）。パセリ（prezzemolo）を細かく刻む。",
+      "スパゲッティをたっぷりの軽く塩を加えた湯で、表示時間の半分だけ茹でる。",
+      "アサリを濾して煮汁を別のボウルに集め、にんにくを除き、煮汁をアサリを煮た鍋に戻す。",
+      "スパゲッティが半茹でになったらその鍋に移し、茹で汁をお玉1杯加えて胡椒で調え、必要なら茹で汁を足しながら仕上げる。アサリとパセリを加えて軽く和え、すぐに供する。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/spaghetti-alle-vongole.webp",
+    "image_source": "images/ricette-giallozafferano-it-spaghetti-alle-vongole-html-838955f1/1.jpg"
+  }
+]

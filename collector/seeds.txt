@@ -1,67 +1,99 @@
 # =============================================================================
-# seeds.txt — INITIAL SEEDS (curated starting list, NOT exhaustive, NOT yet verified live)
+# seeds.txt — one-off collection seeds (GialloZafferano traditional regional classics)
 #
 # Format
 #   - one URL per line; blank lines and lines starting with "#" are ignored
-#   - "#! key=value ..." sets metadata for the URLs that follow it, until the next "#!"
-#       source = human readable source name       tier = reference | editorial | blog
+#   - "#! key=value ..." sets metadata for the URLs that follow it
 # Notes
-#   - These are plausible starting points for authentic Italian traditional recipes.
-#     Every URL must be re-checked at collection time (pages move; some sites restrict
-#     access by country, which is why collection runs through an Italian VPN exit).
-#   - Respect each site's terms and robots.txt (the collector checks robots.txt and waits
-#     between requests). Collect once; re-runs skip URLs already present in raw/manifest.json.
-#   - Add more seeds by appending lines; only new URLs will be fetched.
+#   - Accademia Italiana della Cucina (login wall) and Il Cucchiaio d'Argento (HTTP 403)
+#     were removed after the 2026-12-22 trial. Every URL below was checked to resolve
+#     (HTTP 200, redirects followed) on 2026-12-22.
+#   - Only traditional preparations; no veloce / light / senza / furba variants.
+#   - Collect once; re-runs skip URLs already present in raw/manifest.json.
 # =============================================================================
 
-# ---- Accademia Italiana della Cucina (codified traditional recipes) ----------
-#! source=Accademia Italiana della Cucina tier=reference
-https://www.accademiaitalianadellacucina.it/it/ricette
-https://www.accademiaitalianadellacucina.it/it/ricetta/ragu-alla-bolognese
-https://www.accademiaitalianadellacucina.it/it/ricetta/tortellini-in-brodo
-
-# ---- Il Cucchiaio d'Argento (editorial, regional classics) ------------------
-#! source=Il Cucchiaio d'Argento tier=editorial
-https://www.cucchiaio.it/ricetta/pasta-alla-gricia/
-https://www.cucchiaio.it/ricetta/spaghetti-alla-carbonara/
-https://www.cucchiaio.it/ricetta/cacio-e-pepe/
-https://www.cucchiaio.it/ricetta/bucatini-all-amatriciana/
-https://www.cucchiaio.it/ricetta/risotto-alla-milanese/
-https://www.cucchiaio.it/ricetta/ossobuco-alla-milanese/
-https://www.cucchiaio.it/ricetta/pesto-alla-genovese/
-https://www.cucchiaio.it/ricetta/pasta-alla-norma/
-https://www.cucchiaio.it/ricetta/ribollita/
-https://www.cucchiaio.it/ricetta/saltimbocca-alla-romana/
-
-# ---- GialloZafferano: traditional classics ----------------------------------
 #! source=GialloZafferano tier=editorial
-https://ricette.giallozafferano.it/Pasta-alla-Gricia.html
-https://ricette.giallozafferano.it/Spaghetti-alla-Carbonara.html
-https://ricette.giallozafferano.it/Cacio-e-pepe.html
-https://ricette.giallozafferano.it/Bucatini-all-Amatriciana.html
-https://ricette.giallozafferano.it/Ragu-alla-bolognese.html
-https://ricette.giallozafferano.it/Risotto-alla-milanese.html
-https://ricette.giallozafferano.it/Pesto-alla-genovese.html
-https://ricette.giallozafferano.it/Pasta-alla-Norma.html
-https://ricette.giallozafferano.it/Ribollita.html
-https://ricette.giallozafferano.it/Saltimbocca-alla-romana.html
-https://ricette.giallozafferano.it/Ossobuco-alla-milanese.html
-https://ricette.giallozafferano.it/Caponata-siciliana.html
-https://ricette.giallozafferano.it/Orecchiette-alle-cime-di-rapa.html
-https://ricette.giallozafferano.it/Spaghetti-alle-vongole.html
-https://ricette.giallozafferano.it/Focaccia-genovese.html
-https://ricette.giallozafferano.it/Tiramisu.html
-https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html
-https://ricette.giallozafferano.it/Pappa-al-pomodoro.html
-https://ricette.giallozafferano.it/Bagna-cauda.html
-https://ricette.giallozafferano.it/Vitello-tonnato.html
 
-# ---- Regional / consortium sources (DOP/IGP, regional traditions) -----------
-#! source=Parmigiano Reggiano (Consorzio) tier=reference
-https://www.parmigianoreggiano.com/it/ricette
-#! source=Consorzio del Pecorino Romano tier=reference
-https://www.pecorinoromano.com/it/ricette/
-#! source=Regione Liguria – cucina tradizionale tier=reference
-https://www.lamialiguria.it/it/cucina
-#! source=Regione Puglia – ricette tipiche tier=reference
-https://www.viaggiareinpuglia.it/it/gusto
+# ---- Lazio ----
+https://ricette.giallozafferano.it/Pasta-alla-gricia.html
+https://ricette.giallozafferano.it/Spaghetti-alla-Carbonara.html
+https://ricette.giallozafferano.it/Spaghetti-Cacio-e-Pepe.html
+https://ricette.giallozafferano.it/Spaghetti-all-Amatriciana.html
+https://ricette.giallozafferano.it/Saltimbocca-alla-Romana.html
+https://ricette.giallozafferano.it/Carciofi-alla-romana.html
+https://ricette.giallozafferano.it/Carciofi-alla-giudia.html
+https://ricette.giallozafferano.it/Coda-alla-vaccinara.html
+https://ricette.giallozafferano.it/Trippa-alla-romana.html
+https://ricette.giallozafferano.it/Suppli-al-telefono.html
+https://ricette.giallozafferano.it/Abbacchio-A-Scottadito.html
+
+# ---- Emilia-Romagna ----
+https://ricette.giallozafferano.it/Ragu-alla-bolognese.html
+https://ricette.giallozafferano.it/Lasagne-alla-Bolognese.html
+https://ricette.giallozafferano.it/Tortellini-in-brodo.html
+https://ricette.giallozafferano.it/Passatelli-in-brodo.html
+https://ricette.giallozafferano.it/Piadina-Romagnola.html
+
+# ---- Lombardia ----
+https://ricette.giallozafferano.it/Risotto-alla-milanese.html
+https://ricette.giallozafferano.it/Cotoletta-alla-milanese.html
+https://ricette.giallozafferano.it/Polenta-taragna.html
+https://ricette.giallozafferano.it/Sciatt.html
+
+# ---- Piemonte ----
+https://ricette.giallozafferano.it/Bagna-caoda.html
+https://ricette.giallozafferano.it/Vitello-tonnato.html
+https://ricette.giallozafferano.it/Agnolotti.html
+https://ricette.giallozafferano.it/Brasato-al-Barolo.html
+
+# ---- Liguria ----
+https://ricette.giallozafferano.it/Pesto-alla-Genovese.html
+https://ricette.giallozafferano.it/Farinata-di-ceci.html
+https://ricette.giallozafferano.it/Focaccia-col-formaggio.html
+https://ricette.giallozafferano.it/Pansoti.html
+https://ricette.giallozafferano.it/Minestrone-alla-genovese.html
+
+# ---- Toscana ----
+https://ricette.giallozafferano.it/Ribollita.html
+https://ricette.giallozafferano.it/Panzanella.html
+https://ricette.giallozafferano.it/Acquacotta.html
+https://ricette.giallozafferano.it/Pici-all-aglione.html
+https://ricette.giallozafferano.it/Cacciucco-alla-livornese.html
+https://ricette.giallozafferano.it/Lampredotto.html
+https://ricette.giallozafferano.it/Peposo.html
+https://ricette.giallozafferano.it/Cantucci.html
+
+# ---- Campania ----
+https://ricette.giallozafferano.it/Pizza-napoletana.html
+https://ricette.giallozafferano.it/Parmigiana-di-melanzane.html
+https://ricette.giallozafferano.it/Spaghetti-alle-vongole.html
+https://ricette.giallozafferano.it/Spaghetti-alla-puttanesca.html
+https://ricette.giallozafferano.it/Impepata-di-cozze.html
+https://ricette.giallozafferano.it/Gateau-di-patate.html
+https://ricette.giallozafferano.it/Pasta-e-ceci.html
+
+# ---- Sicilia ----
+https://ricette.giallozafferano.it/Caponata.html
+https://ricette.giallozafferano.it/Arancini-di-riso.html
+https://ricette.giallozafferano.it/Pasta-con-le-sarde.html
+https://ricette.giallozafferano.it/Cannoli-siciliani.html
+
+# ---- Puglia ----
+https://ricette.giallozafferano.it/Orecchiette-con-le-cime-di-rapa.html
+https://ricette.giallozafferano.it/Tiella-barese.html
+https://ricette.giallozafferano.it/Ciceri-e-tria.html
+
+# ---- Veneto ----
+https://ricette.giallozafferano.it/Baccala-alla-vicentina.html
+https://ricette.giallozafferano.it/Bigoli-in-salsa.html
+https://ricette.giallozafferano.it/Sarde-in-saor.html
+https://ricette.giallozafferano.it/Risi-e-bisi.html
+https://ricette.giallozafferano.it/Fegato-alla-veneziana.html
+
+# ---- Marche / Sardegna ----
+https://ricette.giallozafferano.it/Vincisgrassi.html
+https://ricette.giallozafferano.it/Malloreddus.html
+https://ricette.giallozafferano.it/Fregola-con-arselle.html
+
+# ---- Dolci ----
+https://ricette.giallozafferano.it/Tiramisu.html

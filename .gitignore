@@ -34,3 +34,6 @@ __pycache__/
 
 # generated extraction drafts (need human/LLM review before entering data/source)
 data/extracted/
+
+# copied source photos from raw/images (scraped originals stay out of git; generated WebP is committed)
+media/originals/

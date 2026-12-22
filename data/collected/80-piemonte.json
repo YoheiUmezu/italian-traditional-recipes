@@ -1,0 +1,442 @@
+[
+  {
+    "slug": "agnolotti",
+    "title_ja": "アニョロッティ（ピエモンテ風肉詰めパスタ）",
+    "title_it": "Agnolotti",
+    "region": "ピエモンテ（Piemonte）",
+    "category": "primo",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Agnolotti.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Gli agnolotti sono uno dei piatti tipici della cucina piemontese: pasta all'uovo ripiena di carne brasata.",
+    "ingredients": [
+      {
+        "name": "Farina 00",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "210 g"
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "2 spicchi"
+      },
+      {
+        "name": "Brodo di carne",
+        "required": true,
+        "amount_label": "1,5 l"
+      },
+      {
+        "name": "Vitello polpa",
+        "required": true,
+        "amount_label": "200 g"
+      },
+      {
+        "name": "Manzo polpa",
+        "required": true,
+        "amount_label": "400 g"
+      },
+      {
+        "name": "Lonza di maiale",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Uova medio",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Verza",
+        "required": true,
+        "amount_label": "2 foglie"
+      },
+      {
+        "name": "Noce moscata",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Parmigiano Reggiano DOP da grattugiare",
+        "required": true,
+        "amount_label": "60 g"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "40 g"
+      },
+      {
+        "name": "Rosmarino",
+        "required": true,
+        "amount_label": "6 rametti"
+      }
+    ],
+    "steps_ja": [
+      "卵入りの生地（pasta all'uovo）を作る。ボウルに小麦粉をふるい入れ、塩ひとつまみと卵を加え、Kビーターで中高速で均一になめらかにまとめる。台に取り出して丸め、ラップで包んで冷蔵庫で1時間以上休ませる。",
+      "その間に肉のブロード（brodo di carne）を用意する。",
+      "玉ねぎとにんにくをみじん切りにし、大きめの鍋で小さく切ったバターを弱火で溶かして炒める。ブロードをお玉1〜2杯加え、焦がさないようにとろけさせる。",
+      "ローズマリーと牛肉を加えて両面に焼き色をつけ、続けて仔牛肉、豚ロース肉を加える。塩・胡椒をし、全面を焼き固め、時々ブロードを足しながら蓋をして約3時間煮込む。",
+      "肉を煮汁から取り出し、煮汁は取っておく（アニョロッティの味付けに使う）。ちりめんキャベツの葉2枚をごく短時間ゆで、水気を切る。",
+      "肉とキャベツをミキサーで均一なみじん状にし、溶き卵、すりおろしたナツメグ、パルミジャーノ・レッジャーノを混ぜ合わせたボウルに加えて、なめらかな詰め物にする。絞り袋（sac-à-poche）に詰める。",
+      "生地を2等分して薄くのばす。アニョロッティ用の型に1枚をのせ、各くぼみに詰め物を絞り出す。詰め物のない部分に水を刷毛で塗り、もう1枚の生地をかぶせて軽く押さえて密着させ、カッターで切り分ける。",
+      "沸騰したブロードで約2分ゆで、浮いてきたら網じゃくしですくう。皿に盛り、取っておいたブラザート（brasato）の煮汁をかけ、熱々で供する。"
+    ],
+    "notes_alt": [
+      "型がない場合は、生地を打ち粉をした台にのばし、ギザギザの波刃カッターで切り分けてもよいとされています。",
+      "煮汁をかけず、ブロードに入れたスープ仕立てで供する地域もあります。"
+    ],
+    "image_key": "recipes/agnolotti.webp",
+    "image_source": "images/ricette-giallozafferano-it-agnolotti-html-d5ca66b0/1.jpg"
+  },
+  {
+    "slug": "bagna-caoda",
+    "title_ja": "バーニャ・カウダ",
+    "title_it": "Bagna caoda",
+    "region": "ピエモンテ（Piemonte）",
+    "category": "antipasto",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Bagna-caoda.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "La bagna caoda è una tipica preparazione piemontese utilizzata come intingolo per le verdure della stagione autunnale.",
+    "ingredients": [
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "570 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "600 g"
+      },
+      {
+        "name": "Acciughe sotto sale rosse di Spagna",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Vino rosso",
+        "required": true,
+        "amount_label": "125 g"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "570 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "150 g"
+      },
+      {
+        "name": "Latte intero",
+        "required": true,
+        "amount_label": "350 g"
+      },
+      {
+        "name": "Acciughe sotto sale rosse di Spagna",
+        "required": true,
+        "amount_label": "300 g"
+      },
+      {
+        "name": "Peperoni",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Barbabietole",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Cipolle",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Cipollotto fresco",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Barbera",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Patate",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Cardi gobbo di Nizza",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "（オリーブオイルと赤ワインで仕上げる基本のバーニャ・カウダ）にんにくの皮をむいて半分に割り、芽を取り除いて薄切りにする。",
+      "塩漬けアンチョビを冷水に2〜3時間浸し、頻繁に水を替えて塩抜きする。崩れないよう優しく扱う。やわらかくなったら水気を切り、半分に開いて内臓と中骨を取り、流水で洗う。キッチンペーパーの上で水気を拭き、赤ワインで優しく洗ってから再度拭く。",
+      "鍋ににんにくとオリーブオイル100gを入れ、ごく弱火で色づけないように木べらで混ぜながら火を通す。",
+      "アンチョビを加えて優しく混ぜ、残りのオイルを注ぐ。ソースが揚がらないよう、弱火で30分ほど煮てアンチョビを溶かす。",
+      "添える野菜を用意する。玉ねぎは皮付きのままオーブンで焼いてくし形に切る。じゃがいもは湯でゆで、崩れない程度の固さでくし形に切る。ビーツはオーブンで焼いて同様に切る。パプリカもオーブンで焼いてくし形に切る。",
+      "生野菜は、カルドの端と外側の筋を取り除いて縦半分に切り、ネギ類（cipollotto）はワイン（できればバルベーラ）に浸す。",
+      "バーニャ・カウダを伝統的な土鍋「フヨット（fujot）」に入れ、野菜を添えて供する。",
+      "（牛乳を使うバーニャ・カウダ・アル・ラッテ）にんにくを同様に下処理し、牛乳とともに小鍋に入れて沸騰させ、ごく弱火で15〜20分、にんにくがやわらかくなるまで煮る。",
+      "別の鍋にオイル半カップを温めて塩抜きしたアンチョビを加え、揚げないよう弱火で木べらで混ぜて溶かす。クリーム状になったら牛乳煮のにんにくを加えて混ぜ、残りのオイルを加えて弱火で20〜30分、なめらかなクリーム状になるまで煮る。フヨットで野菜とともに供する。"
+    ],
+    "notes_alt": [
+      "伝統的にはカルド（cardo gobbo di Nizza）やジャガイモ、ビーツなど秋の野菜を添えます。",
+      "牛乳を使うバージョン（bagna caoda al latte）は、にんにくの香りがよりやわらかく仕上がります。"
+    ],
+    "image_key": "recipes/bagna-caoda.webp",
+    "image_source": "images/ricette-giallozafferano-it-bagna-caoda-html-e516e0e0/1.jpg"
+  },
+  {
+    "slug": "brasato-al-barolo",
+    "title_ja": "ブラザート・アル・バローロ（バローロ煮込み）",
+    "title_it": "Brasato al Barolo",
+    "region": "ピエモンテ（Piemonte）",
+    "category": "secondo",
+    "authenticity_score": 5,
+    "source_url": "https://ricette.giallozafferano.it/Brasato-al-Barolo.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il brasato al Barolo è un tipico secondo piatto piemontese: la marinatura e la lunga cottura rendono la carne morbidissima e saporita.",
+    "ingredients": [
+      {
+        "name": "Cappello del prete",
+        "required": true,
+        "amount_label": "1 kg"
+      },
+      {
+        "name": "Concentrato di pomodoro",
+        "required": true,
+        "amount_label": "1 cucchiaio"
+      },
+      {
+        "name": "Burro",
+        "required": true,
+        "amount_label": "10 g"
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Rosmarino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Barolo",
+        "required": true,
+        "amount_label": "750 ml"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1 costa"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Rosmarino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Salvia",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Chiodi di garofano",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Cannella in stecche",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Pepe nero in grani",
+        "required": true,
+        "amount_label": "q.b."
+      }
+    ],
+    "steps_ja": [
+      "人参、セロリ、玉ねぎを洗って切る。シナモンスティックとクローブをガーゼに包み、ローズマリーとセージを束ねて香草の束（mazzetto aromatico）を作る。",
+      "牛肉（cappello del prete）を掃除して大きなボウルに入れ、野菜、にんにく、粒胡椒、スパイスのガーゼ包み、香草の束を加える。",
+      "バローロ750mlを注いでラップをかけ、冷蔵庫で8〜12時間マリネする。",
+      "マリネ液を漉して野菜とともに取り分け、肉の水気をキッチンペーパーで拭く。",
+      "鍋でバターを溶かし、肉に塩をして全面に焼き色をつける（計4〜5分）。肉を取り出し、野菜を入れてオリーブオイルを回しかけ約3分炒める。",
+      "肉を戻してマリネ液とトマトのコンセントレートを加え、混ぜて蓋をする。沸騰させたら弱火で2時間20分、途中で肉を返しながら煮る。",
+      "肉を取り出し、スパイスとハーブを取り除く。火を止めて煮汁をハンドミキサーでなめらかにし、蓋を外して火を強め、半量に煮詰める。",
+      "肉を約1cmの厚さに切って皿に盛り、ソースをかけてローズマリーの葉先を添える。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/brasato-al-barolo.webp",
+    "image_source": "images/ricette-giallozafferano-it-brasato-al-barolo-html-a17fe30d/1.jpg"
+  },
+  {
+    "slug": "vitello-tonnato",
+    "title_ja": "ヴィテッロ・トンナート",
+    "title_it": "Vitello tonnato",
+    "region": "ピエモンテ（Piemonte）",
+    "category": "antipasto",
+    "authenticity_score": 4,
+    "source_url": "https://ricette.giallozafferano.it/Vitello-tonnato.html",
+    "source_name": "GialloZafferano",
+    "source_tier": "editorial",
+    "text_it": "Il vitello tonnato è una ricetta tipica del Piemonte: un antipasto molto semplice da preparare, con carne di vitello e salsa tonnata.",
+    "ingredients": [
+      {
+        "name": "Vitello",
+        "required": true,
+        "amount_label": "800 g"
+      },
+      {
+        "name": "Sedano",
+        "required": true,
+        "amount_label": "1 costa"
+      },
+      {
+        "name": "Carote",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Cipolle dorate",
+        "required": true,
+        "amount_label": "1"
+      },
+      {
+        "name": "Aglio",
+        "required": true,
+        "amount_label": "1 spicchio"
+      },
+      {
+        "name": "Vino bianco",
+        "required": true,
+        "amount_label": "250 g"
+      },
+      {
+        "name": "Acqua",
+        "required": true,
+        "amount_label": "1,5 l"
+      },
+      {
+        "name": "Alloro",
+        "required": true,
+        "amount_label": "1 foglia"
+      },
+      {
+        "name": "Chiodi di garofano",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Olio extravergine d'oliva",
+        "required": true,
+        "amount_label": "3 cucchiai"
+      },
+      {
+        "name": "Pepe nero in grani",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Sale fino",
+        "required": true,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Uova",
+        "required": true,
+        "amount_label": "2"
+      },
+      {
+        "name": "Tonno sott'olio sgocciolato",
+        "required": true,
+        "amount_label": "100 g"
+      },
+      {
+        "name": "Acciughe sott'olio",
+        "required": true,
+        "amount_label": "3 filetti"
+      },
+      {
+        "name": "Capperi sotto sale",
+        "required": true,
+        "amount_label": "5 g"
+      },
+      {
+        "name": "Frutti di cappero per decorare",
+        "required": false,
+        "amount_label": "q.b."
+      },
+      {
+        "name": "Brodo di carne",
+        "required": true,
+        "amount_label": "150 g"
+      }
+    ],
+    "steps_ja": [
+      "野菜を準備する。にんじんは皮をむいて端を落とし、セロリ（sedano）は端を落とし、どちらもぶつ切りにする。玉ねぎ（cipolla）は皮をむいて半分に切り、にんにく（aglio）は丸ごと使う。",
+      "仔牛肉（vitello）は軟骨と脂身を除く。",
+      "大鍋に仔牛肉のかたまり、切った野菜、にんにく、ローリエ（alloro）、クローブ（chiodi di garofano）、黒胡椒の粒を入れる。白ワイン（vino bianco）と、全体がかぶる量の水を注ぎ、塩とオリーブオイルを加える。",
+      "火にかけ、沸騰したらアクを取り、蓋をして火を少し弱め、約40〜45分（500gにつき約30分）煮る。中心温度が65℃を超えないようにする。",
+      "肉を取り出して完全に冷まし、煮汁（brodo）を濾す。約150g使う。",
+      "ゆで卵を作る。水からゆで、沸騰してから9分茹で、冷水で冷まして殻をむき、4等分にする。",
+      "ピッチャーに卵、水気をきったツナ（tonno）、アンチョビ（acciughe）、塩抜きしたケッパー（capperi）を入れ、煮汁を少しずつ加えながらハンドブレンダーでなめらかなクリームにする。",
+      "肉が完全に冷めたら、刃のなめらかな包丁で薄くスライスして皿に並べ、中央にソースをかける。ケッパーの実を、丸ごとと半分に切ったものとで飾る。"
+    ],
+    "notes_alt": [],
+    "image_key": "recipes/vitello-tonnato.webp",
+    "image_source": "images/ricette-giallozafferano-it-vitello-tonnato-html-9d7c6ed9/1.jpg"
+  }
+]

@@ -6,7 +6,8 @@
 #
 # Mode (b) — gluetun container holds the NordVPN WireGuard tunnel; the collector shares ITS network namespace
 #            (network_mode: service:gluetun). The host's routes, default gateway and Tailscale are never touched.
-#   cp collector/.env.example collector/.env   # fill in WIREGUARD_PRIVATE_KEY (file is gitignored)
+#   eval "$(node collector/fetch-nord-it-peer.mjs --prefer it510.nordvpn.com --export)"   # live Italy peer (public info)
+#   WIREGUARD_PRIVATE_KEY must be in the shell environment (or collector/.env, gitignored)
 #   docker compose -f collector/docker-compose.yml --profile gluetun up --abort-on-container-exit collector-gluetun
 #   docker compose -f collector/docker-compose.yml --profile gluetun down
 #
@@ -45,9 +46,17 @@ services:
         required: false
     environment:
       WIREGUARD_PRIVATE_KEY: ${WIREGUARD_PRIVATE_KEY:-}   # passed from the shell environment; never written to a tracked file
-      VPN_SERVICE_PROVIDER: nordvpn
+      # Default: custom WireGuard pinned to a LIVE Italy peer from NordVPN's public API
+      #   eval "$(node collector/fetch-nord-it-peer.mjs --prefer it510.nordvpn.com --export)"
+      # Alternative: VPN_SERVICE_PROVIDER=nordvpn SERVER_COUNTRIES=Italy uses gluetun's bundled (possibly stale) server list.
+      VPN_SERVICE_PROVIDER: ${VPN_SERVICE_PROVIDER:-custom}
       VPN_TYPE: wireguard
-      SERVER_COUNTRIES: ${SERVER_COUNTRIES:-Italy}
+      VPN_ENDPOINT_IP: ${VPN_ENDPOINT_IP:-}
+      VPN_ENDPOINT_PORT: ${VPN_ENDPOINT_PORT:-51820}
+      WIREGUARD_PUBLIC_KEY: ${WIREGUARD_PUBLIC_KEY:-}
+      WIREGUARD_ADDRESSES: ${WIREGUARD_ADDRESSES:-10.5.0.2/32}
+      WIREGUARD_MTU: ${WIREGUARD_MTU:-1320}
+      # SERVER_COUNTRIES is intentionally not set: provider 'custom' rejects it. For provider 'nordvpn' gluetun defaults to all countries; set SERVER_COUNTRIES=Italy via env if needed.
       TZ: Europe/Rome
     restart: "no"
     # no published ports: the collector does not need inbound traffic

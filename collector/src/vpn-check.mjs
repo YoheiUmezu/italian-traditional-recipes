@@ -9,7 +9,7 @@
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 
-export const DEFAULT_ENDPOINTS = ['https://ipinfo.io/country', 'https://ifconfig.co/country-iso', 'https://ipapi.co/country/'];
+export const DEFAULT_ENDPOINTS = ['https://ipinfo.io/country', 'https://ipwho.is/', 'https://ipapi.co/country/'];
 
 export function parseCountry(body) {
   const t = String(body ?? '').trim();

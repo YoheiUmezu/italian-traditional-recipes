@@ -40,8 +40,11 @@ services:
     profiles: ["gluetun"]
     cap_add: [NET_ADMIN]
     devices: ["/dev/net/tun:/dev/net/tun"]
-    env_file: [.env]            # WIREGUARD_PRIVATE_KEY lives here (gitignored); see .env.example
+    env_file:
+      - path: .env              # optional: gitignored file (see .env.example); shell env works without it
+        required: false
     environment:
+      WIREGUARD_PRIVATE_KEY: ${WIREGUARD_PRIVATE_KEY:-}   # passed from the shell environment; never written to a tracked file
       VPN_SERVICE_PROVIDER: nordvpn
       VPN_TYPE: wireguard
       SERVER_COUNTRIES: ${SERVER_COUNTRIES:-Italy}

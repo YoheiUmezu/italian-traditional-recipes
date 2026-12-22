@@ -5,6 +5,8 @@
 //   node media/upload-r2.mjs --local-out <dir>    copy to a local directory for preview (no network)
 //   node media/upload-r2.mjs --live               real upload; needs R2_ACCOUNT_ID, R2_ACCESS_KEY_ID,
 //                                                 R2_SECRET_ACCESS_KEY, R2_BUCKET in the environment
+//   node media/upload-r2.mjs --wrangler [--bucket italian-recipe] [--concurrency 6] [--base-url https://...r2.dev]
+//                                                 real upload via the logged-in `wrangler` CLI (bucket falls back to R2_BUCKET_NAME)
 //
 // Idempotency: key = relative path under web/public/media. Each object carries metadata sha256 + size.
 // A HEAD request is made first; the object is skipped when sha256 metadata (or ContentLength+ETag md5) matches.
@@ -91,16 +93,65 @@ async function liveUpload(items, env, log) {
   return stats;
 }
 
+
+/** Upload via the authenticated `wrangler` CLI (no S3 keys needed). Idempotent: skips objects whose public URL already serves identical bytes. */
+async function wranglerUpload(items, o, env, log) {
+  const { spawn } = await import('node:child_process');
+  const bucket = o.bucket || env.R2_BUCKET_NAME || env.R2_BUCKET;
+  if (!bucket) { log('refusing wrangler upload: bucket not given (--bucket or R2_BUCKET_NAME)'); return { uploaded: 0, skipped: 0, failed: 1 }; }
+  const base = (o['base-url'] || env.R2_BASE_URL || '').replace(/\/$/, '');
+  const stats = { uploaded: 0, skipped: 0, failed: 0 };
+  const put = (it) => new Promise((resolve) => {
+    const child = spawn('wrangler', ['r2', 'object', 'put', `${bucket}/${it.key}`, '--file', it.file, '--content-type', 'image/webp', '--cache-control', 'public, max-age=31536000', '--remote'], { stdio: ['ignore', 'ignore', 'pipe'] });
+    let err = '';
+    child.stderr.on('data', (d) => { err += d; });
+    child.on('close', (code) => resolve({ code, err }));
+    child.on('error', () => resolve({ code: -1, err: 'spawn failed' }));
+  });
+  const same = async (it) => {
+    if (!base) return false;
+    try {
+      const r = await fetch(`${base}/${it.key}`, { method: 'GET', signal: AbortSignal.timeout(15000), headers: { 'cache-control': 'no-cache' } });
+      if (r.status !== 200) return false;
+      const buf = Buffer.from(await r.arrayBuffer());
+      return crypto.createHash('sha256').update(buf).digest('hex') === it.sha256;
+    } catch { return false; }
+  };
+  let idx = 0;
+  const worker = async () => {
+    while (idx < items.length) {
+      const it = items[idx++];
+      if (await same(it)) { stats.skipped++; log(`  = skip     ${it.key}`); continue; }
+      const r = await put(it);
+      if (r.code === 0) { stats.uploaded++; log(`  ↑ uploaded ${it.key}`); }
+      else { stats.failed++; log(`  ✖ failed   ${it.key} (exit ${r.code})`); }
+    }
+  };
+  const n = Math.max(1, Math.min(16, Number(o.concurrency) || 6));
+  await Promise.all(Array.from({ length: n }, worker));
+  return stats;
+}
+
 export async function main(argv = process.argv.slice(2), env = process.env, log = console.log) {
   const { values: o } = parseArgs({ args: argv, options: {
     dir: { type: 'string', default: path.join(ROOT, 'web/public/media') },
     'dry-run': { type: 'boolean', default: false },
     live: { type: 'boolean', default: false },
     'local-out': { type: 'string' },
+    wrangler: { type: 'boolean', default: false },
+    bucket: { type: 'string' },
+    concurrency: { type: 'string', default: '6' },
+    'base-url': { type: 'string' },
   } });
   if (!fs.existsSync(o.dir)) { log(`media directory not found: ${o.dir} (run media/generate.mjs first)`); return 1; }
   const items = listMedia(o.dir);
   const bytes = items.reduce((a, i) => a + i.size, 0);
+  if (o.wrangler && !o['dry-run']) {
+    log(`WRANGLER upload (${items.length} objects, concurrency ${o.concurrency})`);
+    const s = await wranglerUpload(items, o, env, log);
+    log(`done: uploaded=${s.uploaded} skipped=${s.skipped} failed=${s.failed}`);
+    return s.failed ? 1 : 0;
+  }
   if (o['local-out']) {
     const r = copyLocal(items, path.resolve(o['local-out']));
     log(`local-out: ${r.copied} copied, ${r.skipped} unchanged → ${o['local-out']} (no network)`);
